@@ -11,9 +11,12 @@ interface Props {
   description: string;
   path?: string;
   noindex?: boolean;
+  guidePage?: boolean;
+  shareImage?: string;
 }
 
-const { title, description, path = '', noindex = false } = Astro.props;
+const { title, description, path = '', noindex = false, guidePage = false, shareImage } = Astro.props;
+const defaultImage = 'https://dongpirangvillage.com/gallery/dongpirang-mural-village-1.jpg';
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path);
@@ -112,16 +115,16 @@ const jsonLd = {
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content="https://dongpirangvillage.com/gallery/dongpirang-mural-village-1.jpg" />
-    <meta property="og:image:alt" content={messages.meta.title} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content={shareImage ?? defaultImage} />
+    <meta property="og:image:alt" content={shareImage ? title : messages.meta.title} />
+    {!shareImage && <meta property="og:image:width" content="1200" />}
+    {!shareImage && <meta property="og:image:height" content="630" />}
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
     {languagesList.filter((l) => l !== lang).map((l) => (
       <meta property="og:locale:alternate" content={ogLocale[l] ?? l} />
     ))}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://dongpirangvillage.com/gallery/dongpirang-mural-village-1.jpg" />
+    <meta name="twitter:image" content={shareImage ?? defaultImage} />
 
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#0f2015" />
@@ -130,8 +133,8 @@ const jsonLd = {
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
+    {!guidePage && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>}
+    {!guidePage && <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>}
 
     <script is:inline>
       (function () {

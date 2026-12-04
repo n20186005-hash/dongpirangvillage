@@ -44,7 +44,7 @@ const webPageLd = {
 };
 ---
 
-<BaseLayout title={content.title} description={content.subtitle} path="tongyeong-attractions">
+<BaseLayout title={content.title} description={content.subtitle} path="tongyeong-attractions" guidePage>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(webPageLd)}></script>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)}></script>

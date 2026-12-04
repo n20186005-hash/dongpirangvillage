@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { buildAlternates, languagesList } from '../../../i18n/ui';
+import { nearbyLabels, nearbyPlaces } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) => nearbyPlaces.map((place) => ({
+    params: { lang, slug: place.slug },
+    props: { lang, place },
+  })));
+}
+
+const { lang, place } = Astro.props as {
+  lang: (typeof languagesList)[number];
+  place: (typeof nearbyPlaces)[number];
+};
+const copy = nearbyLabels[lang];
+const [name, introduction, management, hours, cost, transport, route, photos, stay, reviews] = place.copy[lang];
+const path = `tongyeong-attractions/${place.slug}`;
+const canonical = buildAlternates(path)[lang];
+const hub = `/${lang}/tongyeong-attractions/`;
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.ko}, ${place.address}`)}`;
+const facts = [[copy.address, place.address], [copy.hours, hours], [copy.cost, cost]];
+const sections = [[copy.transport, transport], [copy.route, route], [copy.photos, photos], [copy.stay, stay]];
+const faq = [[copy.q1, place.address], [copy.q2, hours], [copy.q3, cost], [copy.q4, transport], [copy.q5, route]];
+const attraction = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': `${canonical}#attraction`,
+  name,
+  alternateName: place.ko,
+  description: introduction,
+  url: canonical,
+  image: place.photo,
+  hasMap: map,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: place.address,
+    addressLocality: 'Tongyeong',
+    addressRegion: 'Gyeongsangnam-do',
+    addressCountry: 'KR',
+  },
+};
+const breadcrumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: copy.nearby, item: new URL(hub, canonical).href },
+    { '@type': 'ListItem', position: 2, name, item: canonical },
+  ],
+};
+---
+
+<BaseLayout title={name} description={introduction} path={path} guidePage shareImage={place.photo}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(attraction)}></script>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbs)}></script>
+  <article class="section-padding" style="background: var(--bg-secondary); color: var(--text-primary);">
+    <div class="max-w-4xl mx-auto px-4 space-y-10">
+      <header>
+        <a class="text-sm underline" style="color: var(--accent);" href={hub}>{copy.nearby}</a>
+        <h1 class="font-display text-3xl sm:text-5xl font-semibold mt-3 mb-4">{name}</h1>
+        <p class="text-lg leading-relaxed">{introduction}</p>
+        <p class="mt-3">{hours}</p>
+        {place.rating && <p class="mt-2"><a class="underline" href="#visitor-reviews">{place.rating}</a></p>}
+        <a class="inline-block mt-4 underline" href={map}>{copy.map}</a>
+      </header>
+      <section class="rounded-2xl border p-5" style="background: var(--card-bg); border-color: var(--border-color);">
+        <h2 class="font-display text-xl font-semibold mb-2">{copy.management}</h2>
+        <p>{management}</p>
+      </section>
+      <figure>
+        <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.photo} alt={name} decoding="async" />
+        <figcaption class="text-sm mt-2"><a class="underline" href={place.credit}>{copy.credit}</a></figcaption>
+      </figure>
+      <section>
+        <h2 class="font-display text-2xl font-semibold mb-3">{copy.source}</h2>
+        <dl class="rounded-2xl border p-5 space-y-3" style="background: var(--card-bg); border-color: var(--border-color);">
+          {facts.map(([label, value]) => (
+            <div class="grid gap-1 sm:grid-cols-[10rem_1fr]">
+              <dt class="font-semibold">{label}</dt><dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+        <a class="inline-block underline mt-3" href={place.source}>{copy.source}</a>
+      </section>
+      {sections.map(([heading, body]) => (
+        <section>
+          <h2 class="font-display text-2xl font-semibold mb-3">{heading}</h2>
+          <p class="leading-relaxed">{body}</p>
+        </section>
+      ))}
+      <section id="visitor-reviews">
+        <h2 class="font-display text-2xl font-semibold mb-3">{copy.reviews}</h2>
+        {place.rating && <p class="mb-2"><a class="underline" href="https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB">{place.rating} · {copy.rating}</a></p>}
+        <p>{reviews}</p>
+        <a class="inline-block underline mt-3" href={map}>{copy.map}</a>
+      </section>
+      <section>
+        <h2 class="font-display text-2xl font-semibold mb-3">{copy.faq}</h2>
+        {faq.map(([question, answer]) => (
+          <details class="border-b py-3" style="border-color: var(--border-color);">
+            <summary class="font-semibold cursor-pointer">{question}</summary>
+            <p class="mt-2">{answer}</p>
+          </details>
+        ))}
+      </section>
+      <nav aria-label={copy.nearby}>
+        <h2 class="font-display text-2xl font-semibold mb-3">{copy.nearby}</h2>
+        <ul class="space-y-2">
+          {nearbyPlaces.filter((item) => item.slug !== place.slug).map((item) => (
+            <li><a class="underline" href={`${hub}${item.slug}/`}>{item.copy[lang][0]}</a></li>
+          ))}
+          <li><a class="underline" href={hub}>{copy.nearby}</a></li>
+        </ul>
+      </nav>
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,272 @@
+export type NearbyLanguage = 'zh' | 'en' | 'ja' | 'ko';
+
+export const nearbyLabels = {
+  "zh": {
+    "nearby": "周边景点专页",
+    "management": "管理与联络",
+    "address": "地址",
+    "hours": "开放时间",
+    "cost": "费用",
+    "transport": "交通方式",
+    "route": "游览路线",
+    "photos": "拍照与游览须知",
+    "stay": "住宿建议",
+    "reviews": "游客评价",
+    "map": "打开 Google 地图",
+    "source": "景点资料",
+    "credit": "照片来源",
+    "faq": "常见问题",
+    "q1": "在哪里？",
+    "q2": "几点开放？",
+    "q3": "需要购票吗？",
+    "q4": "怎么去？",
+    "q5": "从哪里开始逛？",
+    "rating": "Google 公开评分，查阅于 2026-12-04"
+  },
+  "en": {
+    "nearby": "Nearby attraction guides",
+    "management": "Management and contact",
+    "address": "Address",
+    "hours": "Hours",
+    "cost": "Cost",
+    "transport": "Getting there",
+    "route": "Suggested route",
+    "photos": "Photos and visitor tips",
+    "stay": "Where to stay",
+    "reviews": "Visitor reviews",
+    "map": "Open in Google Maps",
+    "source": "Visitor information",
+    "credit": "Photo source",
+    "faq": "Frequently asked questions",
+    "q1": "Where is it?",
+    "q2": "When is it open?",
+    "q3": "Is there a charge?",
+    "q4": "How do I get there?",
+    "q5": "Where should I start?",
+    "rating": "Public Google rating, checked 2026-12-04"
+  },
+  "ja": {
+    "nearby": "周辺スポットガイド",
+    "management": "管理・問い合わせ",
+    "address": "所在地",
+    "hours": "営業時間",
+    "cost": "料金",
+    "transport": "アクセス",
+    "route": "散策ルート",
+    "photos": "撮影・見学のコツ",
+    "stay": "宿泊の目安",
+    "reviews": "口コミ",
+    "map": "Google マップで開く",
+    "source": "施設案内",
+    "credit": "写真の出典",
+    "faq": "よくある質問",
+    "q1": "どこにありますか？",
+    "q2": "何時に開いていますか？",
+    "q3": "料金はかかりますか？",
+    "q4": "どうやって行きますか？",
+    "q5": "どこから見学しますか？",
+    "rating": "Google の公開評価、2026-12-04閲覧"
+  },
+  "ko": {
+    "nearby": "주변 명소 가이드",
+    "management": "관리 및 문의",
+    "address": "주소",
+    "hours": "운영 시간",
+    "cost": "요금",
+    "transport": "교통",
+    "route": "추천 동선",
+    "photos": "촬영 및 관람 팁",
+    "stay": "숙박",
+    "reviews": "방문 후기",
+    "map": "Google 지도 열기",
+    "source": "방문 정보",
+    "credit": "사진 출처",
+    "faq": "자주 묻는 질문",
+    "q1": "어디에 있나요?",
+    "q2": "언제 문을 여나요?",
+    "q3": "요금이 있나요?",
+    "q4": "어떻게 가나요?",
+    "q5": "어디서부터 둘러보나요?",
+    "rating": "Google 공개 평점, 2026-12-04 조회"
+  }
+};
+
+export const nearbyPlaces = [
+  {
+    "slug": "jungang-market",
+    "ko": "통영중앙전통시장",
+    "address": "경상남도 통영시 중앙시장1길 14-16",
+    "photo": "https://image.bnews.vn/MediaUpload/Org/2022/08/16/122823-han-quoc-thanh-pho-tongyeong.jpg",
+    "credit": "https://bnews.vn/photo/kham-pha-thanh-pho-tongyeong-han-quoc/151557/trang-1.html",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+    "rating": "4.0 / 5 (11,362)",
+    "copy": {
+      "zh": [
+        "统营中央传统市场",
+        "从东皮郎下坡，沿中央市场一街走进摊位区。靠近江邱安渔港的地理位置塑造了市场的商品特色，活鱼和干货各有专门街段。还可以找找螺钿漆器和统营蜂蜜面包。",
+        "统营中央传统市场商人会 · +82 55-649-5225",
+        "营业时间和休息日由各摊位决定",
+        "按商品和餐饮消费",
+        "从东皮郎沿巷道下坡到市场；从江邱安港沿岸步行至中央市场一街。市场有停车设施和洗手间。",
+        "先逛活鱼摊，再比较干货摊，最后买一份蜂蜜面包带到港边。点餐时先问清鱼价、加工费和配菜是否分开结算。",
+        "从通道边缘拍摊位招牌和鱼缸列线，给购物者和送货车留出空间。拍摄摊主前先征询同意。",
+        "想早逛市场，可选江邱安或中央洞一带住宿。",
+        "可从评价里比较各摊位的鱼鲜选择和现场加工体验。"
+      ],
+      "en": [
+        "Tongyeong Jungang Market",
+        "Walk downhill from Dongpirang to the stalls on Jungangsijang 1-gil. The fishing harbor has shaped the market’s specialties, with dedicated stretches for live and dried seafood. Look for mother-of-pearl lacquerware and Tongyeong honey bread, too.",
+        "Tongyeong Jungang Market Merchants’ Association · +82 55-649-5225",
+        "Hours and days off vary by stall",
+        "Pay for purchases and meals",
+        "Walk downhill from Dongpirang or follow the Gangguan waterfront to Jungangsijang 1-gil. Parking and restrooms are available.",
+        "Start with the live fish stalls, compare dried seafood, then take a honey bun down to the harbor. Before ordering, ask how the fish, preparation and side dishes are priced.",
+        "Frame the signs and rows of tanks from the edge of the aisle, leaving room for shoppers and deliveries. Ask vendors before taking their portraits.",
+        "Stay near Gangguan or Jungang-dong for an early market visit.",
+        "Browse reviews for visitors’ experiences choosing seafood and having it prepared on site."
+      ],
+      "ja": [
+        "統営中央伝統市場",
+        "東ピランから坂を下り、中央市場1ギルの露店へ。漁港に隣接する市場には、活魚や干物の専門通りがあります。螺鈿細工や統営名物のクルパンも探してみましょう。",
+        "統営中央伝統市場商人会 · +82 55-649-5225",
+        "営業時間・定休日は店舗ごとに異なります",
+        "買い物・飲食代は店舗ごとに精算",
+        "東ピランから坂を下るか、江邱安港の水辺から中央市場1ギルへ。駐車場とトイレがあります。",
+        "活魚の店から干物の店へ進み、最後にクルパンを買って港へ。注文前に魚代・調理代・付け合わせの料金を聞きましょう。",
+        "通路の端から看板と水槽が並ぶ様子を撮影。通行の邪魔にならないようにし、店員を撮る前には声をかけましょう。",
+        "朝から市場を歩くなら江邱安港や中央洞周辺が便利です。",
+        "口コミでは、魚の選び方やその場で調理してもらった体験を比較できます。"
+      ],
+      "ko": [
+        "통영중앙전통시장",
+        "동피랑에서 언덕을 내려와 중앙시장1길 좌판 사이로 들어갑니다. 강구안 어항 가까이에 자리해 활어와 건어물 전문 거리가 발달했습니다. 나전칠기와 통영 꿀빵도 찾아보세요.",
+        "통영중앙전통시장 상인회 · +82 55-649-5225",
+        "영업시간과 휴무일은 점포마다 다릅니다",
+        "상품과 음식값은 점포에서 결제",
+        "동피랑에서 걸어 내려오거나 강구안 물가를 따라 중앙시장1길로 갑니다. 주차장과 화장실이 있습니다.",
+        "활어 골목에서 시작해 건어물 가게를 둘러보고 꿀빵을 사서 항구로 나가세요. 주문 전에 생선값과 손질비, 상차림 비용을 물어보세요.",
+        "통로 가장자리에서 간판과 수조가 나란히 선 모습을 담으세요. 보행자와 배달 차량에 길을 내주고 상인을 찍기 전에는 먼저 물어보세요.",
+        "이른 시간에 시장을 돌려면 강구안이나 중앙동 주변에 숙소를 잡으세요.",
+        "후기에서 활어 선택과 현장 손질 경험을 비교해 보세요."
+      ]
+    }
+  },
+  {
+    "slug": "undersea-tunnel",
+    "ko": "통영 해저터널",
+    "address": "경상남도 통영시 도천1길 1",
+    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/ad/35/b8/caption.jpg?h=1200&s=1&w=1200",
+    "credit": "https://www.tripadvisor.es/Attraction_Review-g844468-d7954492-Reviews-Undersea_Tunnel-Tongyeong_Gyeongsangnam_do.html",
+    "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=4413802010000&pageNo=1_1_1_1",
+    "rating": "4.0 / 5 (975)",
+    "copy": {
+      "zh": [
+        "统营海底隧道",
+        "从堂洞入口下坡，走过这条1932年完工的混凝土通道。全长483米，连接堂洞和美修洞。入口的「龙门达阳」题字点明了通道连接岛岸的用途。",
+        "统营市 · +82 55-650-4683",
+        "全天开放",
+        "步行免费",
+        "导航到道泉1街1号的堂洞入口；开车可找海底隧道公营停车场。",
+        "先在堂洞端看入口匾额，再沿缓坡穿过通道，到美修洞端回望入口。只计划往返隧道的话，从同一入口出发和返回。",
+        "白天站在堂洞入口侧边取景，把石拱、匾额和向下延伸的通道放进同一画面，避开通行线。",
+        "同一天还要走东皮郎和中央市场，可住在江邱安港附近。",
+        "查看步行游客的评价，了解入口坡道和往返时间。混凝土通道内的看点是工程与历史展板。"
+      ],
+      "en": [
+        "Tongyeong Undersea Tunnel",
+        "Descend from Dang-dong into a 483-meter concrete passage completed in 1932. It connects Dang-dong and Misu-dong. Above the entrance, the inscription Yongmundalyang refers to the link between the island and the mainland.",
+        "City of Tongyeong · +82 55-650-4683",
+        "Open 24 hours",
+        "Free pedestrian access",
+        "Use the Dang-dong entrance at 1 Docheon 1-gil. Drivers can use the Undersea Tunnel Public Parking Lot.",
+        "Read the entrance plaque at Dang-dong, follow the sloping passage and look back at the Misu-dong portal. For an out-and-back walk, start and finish at the same entrance.",
+        "In daylight, stand beside the Dang-dong portal to frame the stone arch, plaque and descending corridor while keeping the footpath clear.",
+        "Stay near Gangguan if Dongpirang and Jungang Market are on the same day’s itinerary.",
+        "Read walking reviews for the approach slopes and time needed. Inside the concrete passage, look for the engineering and history displays."
+      ],
+      "ja": [
+        "統営海底トンネル",
+        "堂洞側から坂を下ると、1932年完成のコンクリート通路に入ります。全長483メートルで堂洞と美修洞を結びます。入口に掲げられた「龍門達陽」の文字は、島と陸を結ぶ通路を表します。",
+        "統営市 · +82 55-650-4683",
+        "24時間通行可",
+        "歩行者は無料",
+        "道泉1ギル1の堂洞側入口へ。車の場合は海底トンネル公営駐車場を利用できます。",
+        "堂洞側の扁額を見てから坂を下り、美修洞側まで歩いて入口を振り返ります。往復する場合は出発した入口へ戻りましょう。",
+        "日中に堂洞側入口の脇から石のアーチ、扁額、坂を一枚に収めましょう。通路をふさがない位置から撮影できます。",
+        "同じ日に東ピランと中央市場も訪ねるなら、江邱安港周辺の宿が便利です。",
+        "口コミでは入口の坂や往復の所要時間を確認できます。コンクリート通路の中では工法や歴史の展示も見てみましょう。"
+      ],
+      "ko": [
+        "통영 해저터널",
+        "당동 입구에서 내려가면 1932년에 완공된 콘크리트 통로가 나옵니다. 길이 483m로 당동과 미수동을 잇습니다. 입구의 ‘용문달양’ 현판은 섬과 육지를 잇는 이 통로의 역할을 보여줍니다.",
+        "통영시 · +82 55-650-4683",
+        "24시간 개방",
+        "도보 통행 무료",
+        "도천1길 1의 당동 입구로 가세요. 차는 해저터널 공영주차장에 댈 수 있습니다.",
+        "당동 입구의 현판을 보고 경사 통로를 걸어 미수동 입구를 돌아보세요. 왕복 일정이면 들어왔던 입구로 되돌아오면 됩니다.",
+        "낮에 당동 입구 옆에서 돌 아치, 현판, 아래로 이어지는 통로를 한 화면에 담으세요. 통행로는 비워 둡니다.",
+        "동피랑과 중앙시장도 같은 날 둘러본다면 강구안 근처 숙소가 편합니다.",
+        "도보 방문 후기를 읽고 진입 경사와 왕복 시간을 가늠하세요. 콘크리트 통로에서는 공법과 역사 안내판을 볼 수 있습니다."
+      ]
+    }
+  },
+  {
+    "slug": "dpirang",
+    "ko": "디피랑",
+    "address": "경상남도 통영시 남망공원길 29",
+    "photo": "https://chinese.visitkorea.or.kr/public/contents/travel/mustvisit100/093.jpg",
+    "credit": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=148088",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=33205",
+    "rating": null,
+    "copy": {
+      "zh": [
+        "DPIRANG 夜间数字艺术公园",
+        "南望山公园里的夜游步道全长约1.3公里。灯光和投影把东皮郎、西皮郎曾经的壁画编成故事。白天先看村里的画，晚上上山找找熟悉的图案。",
+        "统营观光开发公社 · 1544-3303",
+        "夜间分季节开放，末次入场见运营公告",
+        "按年龄分档购票，票价和售票时段见运营方",
+        "从江邱安港步行到南望公园路29号，按现场指示走到夜游入口；园区设停车设施。",
+        "先在入口看当天的入场时段，沿灯光指示走完整条步道，在投影区停一停，再从指定出口下山。",
+        "在投影区的步道边拍树影与光色，避免闪光灯干扰投影。山坡游线有暗处，穿便于走路的鞋。",
+        "夜游后想步行回去，可在东湖洞或江邱安港周边选住宿。",
+        "通过专属地图查看夜游评价，重点比较排队、暗处行走和同行儿童的体验。"
+      ],
+      "en": [
+        "DPIRANG Nighttime Digital Art Park",
+        "The after-dark trail in Nammangsan Park runs for about 1.3 kilometres. Light and projection retell the stories of former murals from Dongpirang and Seopirang. Visit the village in daylight, then look for familiar motifs on the night trail.",
+        "Tongyeong Tourism Development Corporation · 1544-3303",
+        "Night opening varies by season. Check the operator’s latest admission time.",
+        "Age-based tickets. See the operator for prices and sales hours.",
+        "Walk from Gangguan to 29 Nammanggongwon-gil and follow the signs to the night trail entrance. Parking is available.",
+        "Check the admission window at the gate, follow the illuminated path, pause at the projections and take the marked exit downhill.",
+        "Frame colour and tree shadows from the side of the trail. Keep flash off at projections and wear shoes suitable for the dark stretches of hillside path.",
+        "Stay in Dongho-dong or near Gangguan for a walk back after the show.",
+        "Open the site’s map listing for recent night-trail reviews about queues, dark stretches and visiting with children."
+      ],
+      "ja": [
+        "ディピラン夜間デジタルアートパーク",
+        "南望山公園にある夜の散策路は約1.3キロ。東ピランと西ピランにかつてあった壁画が、光と映像で物語になります。昼に壁画村を歩き、夜は見覚えのあるモチーフを探しましょう。",
+        "統営観光開発公社 · 1544-3303",
+        "夜間開園。季節別の最終入場時刻は運営元の案内を確認",
+        "年齢別の入場券。料金と販売時間は運営元の案内を確認",
+        "江邱安港から南望公園ギル29へ歩き、夜間コースの入口案内に従います。駐車場もあります。",
+        "入口で入場枠を確認し、光の道を進みます。映像の前で立ち止まって鑑賞し、指定出口から坂を下ります。",
+        "道の脇から木々の影と光を撮影。映像のそばではフラッシュを使わず、暗い坂道を歩きやすい靴で行きましょう。",
+        "夜の散策後に歩いて戻るなら、東湖洞や江邱安港周辺の宿が便利です。",
+        "地図の口コミで、待ち時間、暗い区間の歩きやすさ、子ども連れの体験を確認できます。"
+      ],
+      "ko": [
+        "디피랑 야간 디지털 테마파크",
+        "남망산공원의 약 1.3km 야간 산책로에서 동피랑과 서피랑의 사라진 벽화가 빛과 영상으로 되살아납니다. 낮에 벽화마을을 둘러본 뒤 밤길에서 익숙한 그림을 찾아보세요.",
+        "통영관광개발공사 · 1544-3303",
+        "계절별 야간 운영. 입장 마감 시간은 운영 공지에서 확인",
+        "연령별 입장권 구매. 요금과 판매 시간은 운영사 안내 참고",
+        "강구안에서 남망공원길 29까지 걸어가 야간 관람 입구 안내를 따르세요. 주차장이 있습니다.",
+        "입구에서 입장 시간을 살핀 뒤 조명이 이어지는 길을 걷고 영상 구간에서 잠시 멈춰 보세요. 지정 출구로 내려옵니다.",
+        "산책로 옆에서 나무 그림자와 빛을 함께 담아 보세요. 영상 구간에서는 플래시를 끄고, 어두운 언덕길을 걸을 신발을 준비하세요.",
+        "야간 관람을 마치고 걸어서 돌아가려면 동호동이나 강구안 근처 숙소가 편합니다.",
+        "지도에서 대기 줄, 어두운 구간, 아이와 함께한 관람 후기를 살펴보세요."
+      ]
+    }
+  }
+];
