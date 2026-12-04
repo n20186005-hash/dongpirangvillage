@@ -1,3 +1,5 @@
+import { additionalNearbyPlaces } from './nearby-expansion';
+
 export type NearbyLanguage = 'zh' | 'en' | 'ja' | 'ko';
 
 export const nearbyLabels = {
@@ -96,7 +98,7 @@ export const nearbyPlaces = [
     "slug": "jungang-market",
     "ko": "통영중앙전통시장",
     "address": "경상남도 통영시 중앙시장1길 14-16",
-    "photo": "https://image.bnews.vn/MediaUpload/Org/2022/08/16/122823-han-quoc-thanh-pho-tongyeong.jpg",
+    "photo": "/gallery/tongyeong/jungang-market.webp",
     "credit": "https://bnews.vn/photo/kham-pha-thanh-pho-tongyeong-han-quoc/151557/trang-1.html",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
     "rating": "4.0 / 5 (11,362)",
@@ -157,7 +159,7 @@ export const nearbyPlaces = [
     "slug": "undersea-tunnel",
     "ko": "통영 해저터널",
     "address": "경상남도 통영시 도천1길 1",
-    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/ad/35/b8/caption.jpg?h=1200&s=1&w=1200",
+    "photo": "/gallery/tongyeong/undersea-tunnel.webp",
     "credit": "https://www.tripadvisor.es/Attraction_Review-g844468-d7954492-Reviews-Undersea_Tunnel-Tongyeong_Gyeongsangnam_do.html",
     "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=4413802010000&pageNo=1_1_1_1",
     "rating": "4.0 / 5 (975)",
@@ -218,7 +220,7 @@ export const nearbyPlaces = [
     "slug": "dpirang",
     "ko": "디피랑",
     "address": "경상남도 통영시 남망공원길 29",
-    "photo": "https://chinese.visitkorea.or.kr/public/contents/travel/mustvisit100/093.jpg",
+    "photo": "/gallery/tongyeong/dpirang.webp",
     "credit": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=148088",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=33205",
     "rating": null,
@@ -279,7 +281,7 @@ export const nearbyPlaces = [
     "slug": "gangguan-port",
     "ko": "강구안",
     "address": "경상남도 통영시 통영해안로 328",
-    "photo": "https://tong.visitkorea.or.kr/cms/resource/67/2484267_image2_1.jpg",
+    "photo": "/gallery/tongyeong/gangguan-port.webp",
     "credit": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77863",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77863",
     "rating": null,
@@ -340,7 +342,7 @@ export const nearbyPlaces = [
     "slug": "seopirang-park",
     "ko": "서피랑공원",
     "address": "경상남도 통영시 충렬로 22",
-    "photo": "https://cdn.welfarehello.com/naver-blog/production/tongyeongsi/2023-05/223084372019/tongyeongsi_223084372019_24.jpg?f=webp&q=80&w=800",
+    "photo": "/gallery/tongyeong/seopirang-park.webp",
     "credit": "https://www.welfarehello.com/community/hometownNews/295059d3-895c-47b7-9157-6660fd98f58d",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=219097",
     "rating": "4.6 / 5 (7)",
@@ -396,7 +398,7 @@ export const nearbyPlaces = [
       ]
     },
     "extraPhoto": {
-      "url": "https://contents-cdn.viewus.co.kr/image/2023/10/CP-2022-0205/image-28f6412e-6284-40ae-bca0-1d87a07c961f.jpeg",
+      "url": "/gallery/tongyeong/seopirang-park-stairs.webp",
       "credit": "https://view.nate.com/travel/view/89939/",
       "alt": {
         "zh": "西皮郎公园彩绘 99 阶",
@@ -410,7 +412,7 @@ export const nearbyPlaces = [
     "slug": "chungnyeolsa-shrine",
     "ko": "통영 충렬사",
     "address": "경상남도 통영시 여황로 251",
-    "photo": "https://cdn.welfarehello.com/naver-blog/production/tongyeongsi/2023-11/223259027475/tongyeongsi_223259027475_11.jpg",
+    "photo": "/gallery/tongyeong/chungnyeolsa-shrine.webp",
     "credit": "https://www.welfarehello.com/community/hometownNews/158bb64d-1640-4800-9b08-8d1edaf5ce94",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77574",
     "rating": null,
@@ -471,7 +473,7 @@ export const nearbyPlaces = [
     "slug": "sebyeonggwan-hall",
     "ko": "통영 세병관",
     "address": "경상남도 통영시 세병로 27",
-    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/8e/9e/b2/caption.jpg?h=-1&s=1&w=1200",
+    "photo": "/gallery/tongyeong/sebyeonggwan-hall.webp",
     "credit": "https://www.tripadvisor.com/Attraction_Review-g844468-d7244534-Reviews-Sebyeonggwan_Hall-Tongyeong_Gyeongsangnam_do.html",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=79447",
     "rating": "4.4 / 5 (597)",
@@ -527,5 +529,6 @@ export const nearbyPlaces = [
       ]
     },
     "extraPhoto": null
-  }
+  },
+  ...additionalNearbyPlaces,
 ];

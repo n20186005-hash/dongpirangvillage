@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { buildAlternates, languagesList } from '../../../i18n/ui';
 import { nearbyLabels, nearbyPlaces } from '../../../data/nearby';
+import { nearbyGroups } from '../../../data/nearby-expansion';
 
 export function getStaticPaths() {
   return languagesList.flatMap((lang) => nearbyPlaces.map((place) => ({
@@ -18,6 +19,9 @@ const copy = nearbyLabels[lang];
 const [name, introduction, management, hours, cost, transport, route, photos, stay, reviews] = place.copy[lang];
 const path = `tongyeong-attractions/${place.slug}`;
 const canonical = buildAlternates(path)[lang];
+const shareImage = new URL(place.photo, canonical).href;
+const group = nearbyGroups.find(({ slugs }) => slugs.includes(place.slug));
+const related = nearbyPlaces.filter(({ slug }) => slug !== place.slug && group?.slugs.includes(slug));
 const hub = `/${lang}/tongyeong-attractions/`;
 const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.ko}, ${place.address}`)}`;
 const facts = [[copy.address, place.address], [copy.hours, hours], [copy.cost, cost]];
@@ -31,7 +35,7 @@ const attraction = {
   alternateName: place.ko,
   description: introduction,
   url: canonical,
-  image: place.photo,
+  image: shareImage,
   hasMap: map,
   address: {
     '@type': 'PostalAddress',
@@ -51,7 +55,7 @@ const breadcrumbs = {
 };
 ---
 
-<BaseLayout title={name} description={introduction} path={path} guidePage shareImage={place.photo}>
+<BaseLayout title={name} description={introduction} path={path} guidePage shareImage={shareImage}>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(attraction)}></script>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbs)}></script>
   <article class="section-padding" style="background: var(--bg-secondary); color: var(--text-primary);">
@@ -117,7 +121,7 @@ const breadcrumbs = {
       <nav aria-label={copy.nearby}>
         <h2 class="font-display text-2xl font-semibold mb-3">{copy.nearby}</h2>
         <ul class="space-y-2">
-          {nearbyPlaces.filter((item) => item.slug !== place.slug).map((item) => (
+          {related.map((item) => (
             <li><a class="underline" href={`${hub}${item.slug}/`}>{item.copy[lang][0]}</a></li>
           ))}
           <li><a class="underline" href={hub}>{copy.nearby}</a></li>

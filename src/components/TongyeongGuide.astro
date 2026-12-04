@@ -2,6 +2,7 @@
 import type { TongyeongContent } from '../data/tongyeong';
 
 import { nearbyPlaces, nearbyLabels, type NearbyLanguage } from '../data/nearby';
+import { nearbyGroups } from '../data/nearby-expansion';
 
 interface Props {
   lang: string;
@@ -58,13 +59,18 @@ const homeHref = `/${lang}/`;
         ))}
       </ol>
     </div>
-    <ul class="grid gap-3 sm:grid-cols-2">
-      {nearbyPlaces.map((place) => (
-        <li class="rounded-2xl border p-5" style="background: var(--card-bg); border-color: var(--border-color);">
-          <a class="font-semibold underline" href={`/${lang}/tongyeong-attractions/${place.slug}/`}>{place.copy[locale][0]}</a>
-        </li>
-      ))}
-    </ul>
+    {nearbyGroups.map((group) => (
+      <section class="mb-8">
+        <h3 class="font-display text-xl font-semibold mb-3" style="color: var(--text-primary);">{group.title[locale]}</h3>
+        <ul class="grid gap-3 sm:grid-cols-2">
+          {nearbyPlaces.filter((place) => group.slugs.includes(place.slug)).map((place) => (
+            <li class="rounded-2xl border p-5" style="background: var(--card-bg); border-color: var(--border-color);">
+              <a class="font-semibold underline" href={`/${lang}/tongyeong-attractions/${place.slug}/`}>{place.copy[locale][0]}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
 
     <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-12 mb-4" style="color: var(--text-primary);">{content.islandsTitle}</h2>
     <p class="text-base leading-relaxed mb-3" style="color: var(--text-secondary);">{content.islands.join(' · ')}</p>
