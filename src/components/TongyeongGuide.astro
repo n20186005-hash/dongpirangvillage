@@ -1,11 +1,23 @@
 ---
 import type { TongyeongContent } from '../data/tongyeong';
 
+import { nearbyPlaces, nearbyLabels, type NearbyLanguage } from '../data/nearby';
+import { nearbyGroups } from '../data/nearby-expansion';
+
 interface Props {
   lang: string;
   content: TongyeongContent;
 }
 const { lang, content } = Astro.props;
+const locale = lang as NearbyLanguage;
+const walkingRouteTitles = {
+  zh: '统营旧城水军史与港湾步行线',
+  en: 'Tongyeong Old Town Naval History and Harbour Walk',
+  ja: '統営旧市街の水軍史と港を巡る散策',
+  ko: '통영 구도심 수군 역사와 항구 도보 코스',
+};
+const walkingRoute = ['gangguan-port', 'sebyeonggwan-hall', 'seopirang-park', 'chungnyeolsa-shrine']
+  .flatMap((slug) => nearbyPlaces.filter((place) => place.slug === slug));
 const homeHref = `/${lang}/`;
 ---
 
@@ -37,6 +49,28 @@ const homeHref = `/${lang}/`;
         </li>
       ))}
     </ol>
+
+    <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-12 mb-4" style="color: var(--text-primary);">{nearbyLabels[locale].nearby}</h2>
+    <div class="rounded-2xl border p-5 mb-6" style="background: var(--card-bg); border-color: var(--border-color);">
+      <h3 class="font-display text-xl font-semibold mb-3">{walkingRouteTitles[locale]}</h3>
+      <ol class="list-decimal space-y-2 pl-6">
+        {walkingRoute.map((place) => (
+          <li><a class="underline" href={`/${lang}/tongyeong-attractions/${place.slug}/`}>{place.copy[locale][0]}</a></li>
+        ))}
+      </ol>
+    </div>
+    {nearbyGroups.map((group) => (
+      <section class="mb-8">
+        <h3 class="font-display text-xl font-semibold mb-3" style="color: var(--text-primary);">{group.title[locale]}</h3>
+        <ul class="grid gap-3 sm:grid-cols-2">
+          {nearbyPlaces.filter((place) => group.slugs.includes(place.slug)).map((place) => (
+            <li class="rounded-2xl border p-5" style="background: var(--card-bg); border-color: var(--border-color);">
+              <a class="font-semibold underline" href={`/${lang}/tongyeong-attractions/${place.slug}/`}>{place.copy[locale][0]}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
 
     <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-12 mb-4" style="color: var(--text-primary);">{content.islandsTitle}</h2>
     <p class="text-base leading-relaxed mb-3" style="color: var(--text-secondary);">{content.islands.join(' · ')}</p>
