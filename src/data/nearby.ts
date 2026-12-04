@@ -149,7 +149,9 @@ export const nearbyPlaces = [
         "이른 시간에 시장을 돌려면 강구안이나 중앙동 주변에 숙소를 잡으세요.",
         "후기에서 활어 선택과 현장 손질 경험을 비교해 보세요."
       ]
-    }
+    },
+    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "extraPhoto": null
   },
   {
     "slug": "undersea-tunnel",
@@ -208,7 +210,9 @@ export const nearbyPlaces = [
         "동피랑과 중앙시장도 같은 날 둘러본다면 강구안 근처 숙소가 편합니다.",
         "도보 방문 후기를 읽고 진입 경사와 왕복 시간을 가늠하세요. 콘크리트 통로에서는 공법과 역사 안내판을 볼 수 있습니다."
       ]
-    }
+    },
+    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "extraPhoto": null
   },
   {
     "slug": "dpirang",
@@ -267,6 +271,261 @@ export const nearbyPlaces = [
         "야간 관람을 마치고 걸어서 돌아가려면 동호동이나 강구안 근처 숙소가 편합니다.",
         "지도에서 대기 줄, 어두운 구간, 아이와 함께한 관람 후기를 살펴보세요."
       ]
+    },
+    "ratingSource": null,
+    "extraPhoto": null
+  },
+  {
+    "slug": "gangguan-port",
+    "ko": "강구안",
+    "address": "경상남도 통영시 통영해안로 328",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/67/2484267_image2_1.jpg",
+    "credit": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77863",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77863",
+    "rating": null,
+    "ratingSource": null,
+    "copy": {
+      "zh": [
+        "江邱安港",
+        "东皮郎山脚下的港湾把渔船、市场和朝鲜时代的水军故事连在一起。沿水边走到文化广场，看看停泊的渔船和纪念李舜臣的龟船复制品。",
+        "统营观光咨询中心 · +82 55-650-0580",
+        "港湾全年可游览，店铺各自营业",
+        "岸边步行免费，附近停车收费",
+        "从东皮郎走下山，穿过中央市场一带抵达统营海岸路328号。附近有收费停车场和洗手间。",
+        "从文化广场看港湾 → 沿岸看渔船和龟船复制品 → 经中央市场上坡前往洗兵馆。",
+        "黄昏从广场一端拍斜向港湾的船列和倒影。留在公共步道内，绕开装卸区。",
+        "想早看渔船、晚上再拍倒影，可住中央洞或海岸路附近。",
+        "查看地图上的近来评价，比较黄昏的倒影、步道体验和用餐选择。"
+      ],
+      "en": [
+        "Gangguan Port",
+        "Below Dongpirang, fishing boats, the market and Joseon naval history meet around one harbour. Walk to Culture Plaza to see the moored fishing fleet and replica turtle ships commemorating Admiral Yi Sun-sin.",
+        "Tongyeong Tourist Information Center · +82 55-650-0580",
+        "Waterfront open year-round. Shop hours vary.",
+        "Free waterfront walk. Nearby parking is paid.",
+        "Walk downhill from Dongpirang and pass the market area to 328 Tongyeonghaean-ro. Paid parking and restrooms are available nearby.",
+        "Start at Culture Plaza → follow the quay past the boats and turtle-ship replicas → head uphill via the market towards Sebyeonggwan Hall.",
+        "At dusk, shoot diagonally across the rows of boats and their reflections from the edge of the plaza. Stay on the public walkway outside loading areas.",
+        "Stay near Jungang-dong or Tongyeonghaean-ro to see the fishing boats in the morning and come back for reflections at night.",
+        "Check recent map reviews for dusk reflections, walking conditions and places to eat."
+      ],
+      "ja": [
+        "江邱安港",
+        "東ピランの麓に広がる港には、漁船、市場、朝鮮時代の水軍の歴史が集まります。文化広場まで歩き、停泊する漁船や李舜臣を記念した亀甲船のレプリカを見てみましょう。",
+        "統営観光案内所 · +82 55-650-0580",
+        "港辺は通年散策可。店舗の営業時間は個別。",
+        "岸辺の散策は無料。周辺駐車場は有料。",
+        "東ピランから坂を下り、市場周辺を通って統営海岸路328へ。近くに有料駐車場とトイレがあります。",
+        "文化広場 → 岸辺の漁船と亀甲船のレプリカ → 中央市場を経て洗兵館へ。",
+        "夕暮れには広場の端から船列と水面の反射を斜めに撮影。荷役区域を避け、公共歩道から撮影します。",
+        "朝の漁船と夜の水面を両方見るなら中央洞や海岸路周辺の宿が便利です。",
+        "地図の新しい口コミで夕景、歩道の様子、食事処を比較できます。"
+      ],
+      "ko": [
+        "강구안",
+        "동피랑 아래 항구에는 어선과 시장, 조선 수군의 역사가 한데 모입니다. 문화마당까지 물가를 따라 걸으며 정박한 어선과 이순신 장군을 기리는 거북선 모형을 살펴보세요.",
+        "통영 관광안내소 · +82 55-650-0580",
+        "항구는 연중 둘러볼 수 있으며 점포별 영업시간은 다릅니다.",
+        "물가 산책 무료, 인근 주차장 유료.",
+        "동피랑에서 내려와 중앙시장 일대를 지나 통영해안로 328로 가세요. 인근에 유료 주차장과 화장실이 있습니다.",
+        "문화마당에서 시작 → 물가에서 어선과 거북선 모형 보기 → 중앙시장을 거쳐 세병관까지 오르기.",
+        "해 질 무렵 광장 끝에서 어선과 반영을 비스듬히 담으세요. 공용 보행로를 이용하고 하역 구역은 비워 둡니다.",
+        "아침 어선과 밤 반영을 모두 보고 싶다면 중앙동이나 해안로 주변에 숙소를 잡으세요.",
+        "지도에서 최근 후기를 읽고 저녁 풍경과 보행로, 식사 선택지를 비교해 보세요."
+      ]
+    },
+    "extraPhoto": null
+  },
+  {
+    "slug": "seopirang-park",
+    "ko": "서피랑공원",
+    "address": "경상남도 통영시 충렬로 22",
+    "photo": "https://cdn.welfarehello.com/naver-blog/production/tongyeongsi/2023-05/223084372019/tongyeongsi_223084372019_24.jpg?f=webp&q=80&w=800",
+    "credit": "https://www.welfarehello.com/community/hometownNews/295059d3-895c-47b7-9157-6660fd98f58d",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=219097",
+    "rating": "4.6 / 5 (7)",
+    "ratingSource": "https://wanderlog.com/place/details/8756724/seopirang-park",
+    "copy": {
+      "zh": [
+        "西皮郎公园",
+        "从港湾西侧上坡，沿彩绘的 99 阶进入西皮郎公园。继续走到山顶的西浦楼，隔着港湾回望东皮郎，把两座山坡和旧城的布局连起来看。",
+        "统营观光咨询中心 · +82 55-650-0580",
+        "全天开放",
+        "免费",
+        "从江邱安港往忠烈路22号方向步行，认准西皮郎 99 阶入口。公园内无停车场。",
+        "从 99 阶底端上坡 → 经过山间步道 → 到西浦楼看江邱安港 → 下坡前往忠烈祠。",
+        "在台阶边拍彩绘立面，到山顶再用西浦楼屋檐框住海湾。雨后踩稳台阶，给邻居留出通行空间。",
+        "想一天走完东西两座山坡，可选江邱安港周边住宿。",
+        "查看评价时留意台阶坡度和山顶视野，带幼儿或推车到访前尤其值得参考。"
+      ],
+      "en": [
+        "Seopirang Park",
+        "Climb the painted 99 Stairs from the west side of the harbour. Continue through the park to Seoporu Pavilion, where you can look across the water towards Dongpirang and see how the two hills frame the old town.",
+        "Tongyeong Tourist Information Center · +82 55-650-0580",
+        "Open 24 hours",
+        "Free",
+        "Walk from Gangguan toward 22 Chungnyeol-ro and look for the 99 Stairs entrance. The park has no on-site parking.",
+        "Climb the 99 Stairs → follow the hillside path → look out from Seoporu → descend towards Chungnyeolsa Shrine.",
+        "Photograph the painted risers from the side, then frame the bay with the pavilion eaves. Take care on wet steps and leave space for residents to pass.",
+        "Stay near Gangguan to visit both hills in one day on foot.",
+        "Check reviews for the gradient and the summit view, especially if you are travelling with young children or a stroller."
+      ],
+      "ja": [
+        "西ピラン公園",
+        "港の西側から彩色された99階段を上り、西ピラン公園へ。山頂の西浦楼まで進むと、港越しに東ピランが見え、二つの丘と旧市街の位置関係がよく分かります。",
+        "統営観光案内所 · +82 55-650-0580",
+        "24時間開放",
+        "無料",
+        "江邱安港から忠烈路22の方向へ歩き、99階段の入口へ。公園内に駐車場はありません。",
+        "99階段 → 丘の散策路 → 西浦楼の眺望 → 坂を下って忠烈祠へ。",
+        "階段の端から彩色を撮り、山頂では西浦楼の軒で湾を切り取ります。雨上がりは足元に気を付け、住民の通り道を空けましょう。",
+        "二つの丘を一日で歩くなら江邱安港周辺の宿が便利です。",
+        "幼児連れやベビーカーで訪れる際は、口コミで階段の勾配と山頂の見晴らしを確認しましょう。"
+      ],
+      "ko": [
+        "서피랑공원",
+        "항구 서쪽에서 색칠된 99계단을 오르면 서피랑공원입니다. 정상 서포루에서 항구 건너 동피랑을 바라보면 두 언덕과 옛 도심의 지형이 한눈에 들어옵니다.",
+        "통영 관광안내소 · +82 55-650-0580",
+        "24시간 개방",
+        "무료",
+        "강구안에서 충렬로 22 방향으로 걸어 99계단 입구를 찾으세요. 공원 내 주차장은 없습니다.",
+        "99계단 오르기 → 언덕길 걷기 → 서포루에서 전망 보기 → 충렬사 쪽으로 내려가기.",
+        "계단 옆에서 색칠된 단을 담고 정상에서는 서포루 처마 너머로 항구를 찍어 보세요. 비 온 뒤에는 발밑을 살피고 주민 통행로는 비워 둡니다.",
+        "하루에 두 언덕을 걸으려면 강구안 주변 숙소가 편합니다.",
+        "어린아이와 함께 가거나 유모차를 가져간다면 후기에서 계단 경사와 정상 전망을 확인하세요."
+      ]
+    },
+    "extraPhoto": {
+      "url": "https://contents-cdn.viewus.co.kr/image/2023/10/CP-2022-0205/image-28f6412e-6284-40ae-bca0-1d87a07c961f.jpeg",
+      "credit": "https://view.nate.com/travel/view/89939/",
+      "alt": {
+        "zh": "西皮郎公园彩绘 99 阶",
+        "en": "The painted 99 Stairs at Seopirang Park",
+        "ja": "西ピラン公園の彩色された99階段",
+        "ko": "서피랑공원 색칠된 99계단"
+      }
     }
+  },
+  {
+    "slug": "chungnyeolsa-shrine",
+    "ko": "통영 충렬사",
+    "address": "경상남도 통영시 여황로 251",
+    "photo": "https://cdn.welfarehello.com/naver-blog/production/tongyeongsi/2023-11/223259027475/tongyeongsi_223259027475_11.jpg",
+    "credit": "https://www.welfarehello.com/community/hometownNews/158bb64d-1640-4800-9b08-8d1edaf5ce94",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77574",
+    "rating": null,
+    "ratingSource": null,
+    "copy": {
+      "zh": [
+        "统营忠烈祠",
+        "走过石阶和门楼，进入祭祀李舜臣的祠院。正殿供奉牌位与画像，东西斋用于准备祭礼。春秋祭典延续了这里的纪念传统。",
+        "统营忠烈祠财团法人 · +82 55-645-3229",
+        "3–10 月 09:00–18:00，11–2 月 09:00–17:00",
+        "成人 ₩1,000，青少年 ₩700，儿童 ₩500",
+        "从西皮郎下坡走到余篁路251号。祠院有收费停车设施和洗手间。",
+        "从门楼上台阶 → 看东西斋与院落布局 → 参观正殿及展厅。碰上祭礼时按现场引导通行。",
+        "从石阶下方拍门楼和两侧石墙。进入祭祀空间后放轻声音，按现场标识拍摄。",
+        "计划步行连游忠烈祠和洗兵馆，可选统营旧城住宿。",
+        "浏览地图上的参观评价，重点看台阶、展厅和春秋祭礼的参观体验。"
+      ],
+      "en": [
+        "Tongyeong Chungnyeolsa Shrine",
+        "Climb the stone steps through the gate into the shrine dedicated to Admiral Yi Sun-sin. His memorial tablet and portrait are housed in the main shrine, and the east and west quarters support the spring and autumn rites.",
+        "Tongyeong Chungnyeolsa Foundation · +82 55-645-3229",
+        "Mar–Oct 09:00–18:00. Nov–Feb 09:00–17:00.",
+        "Adults ₩1,000, teenagers ₩700, children ₩500",
+        "Walk down from Seopirang to 251 Yeohwang-ro. Paid parking and restrooms are available.",
+        "Climb from the gate → read the layout of the east and west quarters → visit the main shrine and exhibition hall. Follow staff directions during ceremonies.",
+        "Photograph the gate and flanking stone walls from below the staircase. Keep voices low in ceremonial spaces and follow posted photography rules.",
+        "Stay in the old town to visit Chungnyeolsa and Sebyeonggwan Hall on foot.",
+        "Use the map’s visitor reviews for accounts of the steps, exhibition hall and seasonal ceremonies."
+      ],
+      "ja": [
+        "統営忠烈祠",
+        "石段と門を抜けると、李舜臣を祭る祠堂に入ります。正殿には位牌と肖像があり、東斎と西斎は祭礼の準備に使われます。春と秋には今も祭礼が行われます。",
+        "財団法人統営忠烈祠 · +82 55-645-3229",
+        "3〜10月 09:00〜18:00、11〜2月 09:00〜17:00",
+        "大人1,000ウォン、青少年700ウォン、子ども500ウォン",
+        "西ピランから坂を下り、余篁路251へ。有料駐車場とトイレがあります。",
+        "門から石段を上る → 東斎と西斎の配置を見る → 正殿と展示室へ。祭礼時は係員の案内に従いましょう。",
+        "石段の下から門と両側の石垣を撮影。祭祀空間では静かに見学し、撮影表示に従いましょう。",
+        "忠烈祠と洗兵館を歩いて巡るなら旧市街の宿が便利です。",
+        "地図の口コミで石段や展示室、春と秋の祭礼の見学体験を確認できます。"
+      ],
+      "ko": [
+        "통영 충렬사",
+        "돌계단과 문루를 지나면 이순신 장군을 모신 사당입니다. 본전에는 위패와 영정이 있고 동재와 서재에서는 제례를 준비합니다. 봄과 가을에는 지금도 제향을 올립니다.",
+        "재단법인 통영충렬사 · +82 55-645-3229",
+        "3~10월 09:00~18:00, 11~2월 09:00~17:00",
+        "어른 1,000원, 청소년 700원, 어린이 500원",
+        "서피랑에서 내려와 여황로 251로 걸어갑니다. 유료 주차장과 화장실이 있습니다.",
+        "문루에서 계단 오르기 → 동재와 서재 배치 살피기 → 본전과 전시관 둘러보기. 제향 중에는 현장 안내를 따르세요.",
+        "계단 아래에서 문루와 양옆 돌담을 담아 보세요. 제향 공간에서는 목소리를 낮추고 촬영 안내를 지킵니다.",
+        "충렬사와 세병관을 도보로 잇고 싶다면 통영 구도심에 숙소를 잡으세요.",
+        "지도 후기에서 돌계단, 전시관, 봄·가을 제향 관람 경험을 살펴볼 수 있습니다."
+      ]
+    },
+    "extraPhoto": null
+  },
+  {
+    "slug": "sebyeonggwan-hall",
+    "ko": "통영 세병관",
+    "address": "경상남도 통영시 세병로 27",
+    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/8e/9e/b2/caption.jpg?h=-1&s=1&w=1200",
+    "credit": "https://www.tripadvisor.com/Attraction_Review-g844468-d7244534-Reviews-Sebyeonggwan_Hall-Tongyeong_Gyeongsangnam_do.html",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=79447",
+    "rating": "4.4 / 5 (597)",
+    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "copy": {
+      "zh": [
+        "统营洗兵馆",
+        "洗兵馆始建于1605年，是三道水军统制营的核心建筑。站在庭院看石台上的排柱、开敞厅身和宽屋檐，再找正面「洗兵館」匾额，读懂建筑名称里战后洗去兵器尘土的寓意。",
+        "统制营参观处 · +82 55-645-3805",
+        "3–10 月 09:00–18:00，11–2 月 09:00–17:00",
+        "统制营及洗兵馆联票，成人 ₩3,000，青少年 ₩2,000，儿童 ₩1,000",
+        "从中央市场一带上坡至洗兵路27号，按三道水军统制营入口入场。设有停车设施。",
+        "从统制营入口进场 → 走到洗兵馆前院看排柱 → 回到馆区公共通道，再往西皮郎公园走。",
+        "在前院一角斜拍石台和成排木柱，或在正面保留整条屋脊。留在开放参观区域。",
+        "搭配江邱安港和忠烈祠，住中央洞一带较方便。",
+        "查阅地图评价了解馆区步行与参观体验，留出时间比较洗兵馆正面和侧面。"
+      ],
+      "en": [
+        "Tongyeong Sebyeonggwan Hall",
+        "First built in 1605, Sebyeonggwan was the principal hall of the naval headquarters for three provinces. From the courtyard, study the rows of timber columns, the open hall and the broad eaves. The name on the plaque evokes washing weapons clean after war.",
+        "Tongjeyeong visitor office · +82 55-645-3805",
+        "Mar–Oct 09:00–18:00. Nov–Feb 09:00–17:00.",
+        "Joint headquarters and hall ticket: adults ₩3,000, teenagers ₩2,000, children ₩1,000",
+        "Walk uphill from Jungang Market to 27 Sebyeong-ro and enter through the Tongjeyeong gate. Parking is available.",
+        "Enter the headquarters → study the column rows from the hall courtyard → return to the marked path and continue west towards Seopirang.",
+        "From a courtyard corner, frame the stone platform and rows of columns, or stand front-on to capture the whole ridge. Stay in the areas open to visitors.",
+        "Jungang-dong is convenient for combining Gangguan, the hall and Chungnyeolsa on foot.",
+        "Use the map reviews for the walking and visiting experience. Allow time to compare the hall from the front and side."
+      ],
+      "ja": [
+        "統営洗兵館",
+        "1605年創建の洗兵館は三道水軍統制営の中心建物です。前庭から石壇に並ぶ木柱と開放的な堂、広い軒を見上げます。正面の「洗兵館」の扁額には、戦の後に武器を洗い清める意味が込められています。",
+        "統制営観覧窓口 · +82 55-645-3805",
+        "3〜10月 09:00〜18:00、11〜2月 09:00〜17:00",
+        "統制営と洗兵館の共通券。大人3,000ウォン、青少年2,000ウォン、子ども1,000ウォン。",
+        "中央市場から坂を上り、洗兵路27の三道水軍統制営の入口へ。駐車場があります。",
+        "統制営の入口 → 前庭から洗兵館の柱列を見る → 公開通路に戻り西ピラン公園方面へ。",
+        "前庭の角から石壇と柱を斜めに撮影するか、正面から屋根全体を収めます。公開区域内から撮影しましょう。",
+        "江邱安港と忠烈祠も歩くなら中央洞周辺の宿が便利です。",
+        "地図の口コミで敷地内の歩き方や見学体験を確認できます。正面と側面の違いも見比べましょう。"
+      ],
+      "ko": [
+        "통영 세병관",
+        "1605년에 처음 지은 세병관은 삼도수군통제영의 중심 건물입니다. 마당에서 돌기단 위 기둥의 열과 열린 대청, 넓은 처마를 살펴보세요. ‘세병관’ 현판에는 전쟁 뒤 무기를 씻는다는 뜻이 담겼습니다.",
+        "삼도수군통제영 관람 문의 · +82 55-645-3805",
+        "3~10월 09:00~18:00, 11~2월 09:00~17:00",
+        "통제영·세병관 통합 관람료: 어른 3,000원, 청소년 2,000원, 어린이 1,000원",
+        "중앙시장 쪽에서 세병로 27까지 오르막을 걸어 삼도수군통제영 입구로 들어갑니다. 주차장이 있습니다.",
+        "통제영 입구 → 세병관 앞마당에서 기둥 열 보기 → 관람로로 돌아 나와 서피랑공원 방면으로 걷기.",
+        "앞마당 구석에서 기단과 기둥을 비스듬히 담거나 정면에서 지붕선을 한 장에 담으세요. 공개 관람 구역을 이용합니다.",
+        "강구안과 충렬사까지 걸어서 둘러보려면 중앙동 주변 숙소가 편합니다.",
+        "지도에서 걷기와 관람 후기를 살펴보고 건물의 정면과 측면을 비교할 시간을 남겨 두세요."
+      ]
+    },
+    "extraPhoto": null
   }
 ];

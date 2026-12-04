@@ -72,6 +72,12 @@ const breadcrumbs = {
         <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.photo} alt={name} decoding="async" />
         <figcaption class="text-sm mt-2"><a class="underline" href={place.credit}>{copy.credit}</a></figcaption>
       </figure>
+      {place.extraPhoto && (
+        <figure>
+          <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.extraPhoto.url} alt={place.extraPhoto.alt[lang]} loading="lazy" decoding="async" />
+          <figcaption class="text-sm mt-2"><a class="underline" href={place.extraPhoto.credit}>{copy.credit}</a></figcaption>
+        </figure>
+      )}
       <section>
         <h2 class="font-display text-2xl font-semibold mb-3">{copy.source}</h2>
         <dl class="rounded-2xl border p-5 space-y-3" style="background: var(--card-bg); border-color: var(--border-color);">
@@ -86,12 +92,16 @@ const breadcrumbs = {
       {sections.map(([heading, body]) => (
         <section>
           <h2 class="font-display text-2xl font-semibold mb-3">{heading}</h2>
-          <p class="leading-relaxed">{body}</p>
+          {heading === copy.route && body.includes(' → ') ? (
+            <ol class="list-decimal space-y-2 pl-6">
+              {body.split(' → ').map((step) => <li>{step}</li>)}
+            </ol>
+          ) : <p class="leading-relaxed">{body}</p>}
         </section>
       ))}
       <section id="visitor-reviews">
         <h2 class="font-display text-2xl font-semibold mb-3">{copy.reviews}</h2>
-        {place.rating && <p class="mb-2"><a class="underline" href="https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB">{place.rating} · {copy.rating}</a></p>}
+        {place.rating && place.ratingSource && <p class="mb-2"><a class="underline" href={place.ratingSource}>{place.rating} · {copy.rating}</a></p>}
         <p>{reviews}</p>
         <a class="inline-block underline mt-3" href={map}>{copy.map}</a>
       </section>
