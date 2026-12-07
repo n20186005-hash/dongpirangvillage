@@ -25,7 +25,8 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is an independent, non-profit guide compiled by travel enthusiasts to provide the most objective information about visiting Dongpirang Mural Village. It is free, and we are affiliated with no organization."
+    "text": "This is an independent, non-profit guide compiled by travel enthusiasts to provide the most objective information about visiting Dongpirang Mural Village. It is free, and we are affiliated with no organization.",
+    "dataSource": "Historical, fortification and community renewal information draws on public materials from Tongyeong City Hall and the Korea Tourism Organization."
   },
   "mission": {
     "title": "Our Mission",
@@ -73,7 +74,16 @@
     ],
     "navCta": { "label": "📍 Get directions", "href": "#transport" },
     "photoCta": { "label": "📸 Best photo spots", "href": "#gallery" },
-    "liveInfo": { "weather": "Current weather", "sunset": "Tonight's sunset" }
+    "liveInfo": { "weather": "Current weather", "sunset": "Tonight's sunset" },
+    "sunsetPlanner": {
+      "eyebrow": "Sunset light guide",
+      "title": "Arrive about 60 minutes before sunset for the murals, warm harbour light and the blue hour.",
+      "note": "On busy weekends, allow time to pass through the narrow lanes.",
+      "seaGlare": "Look for shade in the morning and for reflected light from public harbour viewpoints in the afternoon.",
+      "arriveLabel": "Suggested arrival",
+      "blueHourLabel": "Blue-hour window",
+      "caption": "Morning shade · afternoon reflections · blue hour"
+    }
   },
   "quickFactsDashboard": {
     "title": "Dongpirang at a Glance",
@@ -208,7 +218,7 @@
         "description": "No direct KTX to Tongyeong; easiest is KTX to Busan Station or Masan, then Tongyeong intercity bus.",
         "details": [
           "KTX from Seoul to Busan Station, then Tongyeong intercity bus ~1.5–2 h.",
-          "Or short buses from Changwon/Masan to Tongyeong综合 terminal.",
+          "Or short buses from Changwon/Masan to Tongyeong Bus Terminal.",
           "Use a T-money/transit card — buses accept tap payment."
         ],
         "steps": [
@@ -224,7 +234,7 @@
         "description": "Easiest for most travelers; Seoul, Busan and more have direct Tongyeong express/intercity buses.",
         "details": [
           "From Seoul Express Bus Terminal (Gangnam) or Dong-Seoul Terminal, 'Tongyeong' bus ~3.5–4 h.",
-          "At Tongyeong综合 terminal, city bus or taxi to Gangguan (강구안), then walk uphill.",
+          "At Tongyeong Bus Terminal, city bus or taxi to Gangguan (강구안), then walk uphill.",
           "Bus takes T-money; frequent — check live arrival in a maps app."
         ],
         "steps": [
@@ -388,7 +398,8 @@
         "title": "Dongpirang Art Project & community regeneration",
         "koTitle": "동피랑 벽화마을 조성",
         "koTitleZh": "Dongpirang Mural Village creation",
-        "body": "Such signs usually give the key timeline: from an ageing slope-housing area near Gangguan, the 2008 resident-artist art project gradually painted it into an open gallery. They remind visitors the color was not 'lucky nature' but the result of local policy, art intervention and resident participation."
+        "body": "Such signs usually give the key timeline: from an ageing slope-housing area near Gangguan, the 2008 resident-artist art project gradually painted it into an open gallery. They remind visitors the color was not 'lucky nature' but the result of local policy, art intervention and resident participation.",
+        "location": "Left of the main entrance steps"
       },
       {
         "id": "signboard",
@@ -396,7 +407,8 @@
         "title": "Harbor, islands & sea ecology",
         "koTitle": "강구안 · 바다 조망",
         "koTitleZh": "Gangguan · sea view",
-        "body": "Landscape signs stress Gangguan's status as Tongyeong's representative harbor and remind visitors: half of Dongpirang's beauty is the painted walls, half is the real sea outside. Overlooking islands and returning boats from the top is the village's most underrated experience."
+        "body": "Landscape signs stress Gangguan's status as Tongyeong's representative harbor and remind visitors: half of Dongpirang's beauty is the painted walls, half is the real sea outside. Overlooking islands and returning boats from the top is the village's most underrated experience.",
+        "location": "Beside the mid-slope viewpoint"
       },
       {
         "id": "wooden",
@@ -404,9 +416,21 @@
         "title": "Stairs, corners & fairy-tale characters",
         "koTitle": "계단 · 벽화 · 캐릭터",
         "koTitleZh": "Stairs · murals · characters",
-        "body": "The guide explains 'how to use the village without disturbing residents'. Painted stairs build the ritual of climbing, corner walls guide flow on safe paths, and fairy-tale characters carry warmth and identity — together the design logic of Dongpirang becomes clear."
+        "body": "The guide explains 'how to use the village without disturbing residents'. Painted stairs build the ritual of climbing, corner walls guide flow on safe paths, and fairy-tale characters carry warmth and identity — together the design logic of Dongpirang becomes clear.",
+        "location": "On walls at turns in the lanes"
+      },
+      {
+        "id": "dongporu",
+        "badge": "Dongporu historic site marker",
+        "title": "Foundations of Dongporu Pavilion",
+        "koTitle": "동포루 역사 유적 표지",
+        "koTitleZh": "Dongporu historic site marker",
+        "body": "The hilltop marker identifies the eastern lookout of the Joseon naval headquarters defences. Look for the stone base near the pavilion.",
+        "location": "Centre of the hilltop"
       }
-    ]
+    ],
+    "locationLabel": "Location",
+    "plaqueLabel": "Plaque"
   },
   "gallery": {
     "title": "Photo Gallery",
@@ -513,7 +537,9 @@
       { "name": "Gyeongsangnam-do Tourism Guide", "url": "https://tour.gyeongnam.go.kr" },
       { "name": "Korea Tourism Organization", "url": "https://korean.visitkorea.or.kr" }
     ],
-    "disclaimer": "This website is an independent non-profit visitor information project. We are affiliated with no government agency or official organization."
+    "disclaimer": "This website is an independent non-profit visitor information project. We are affiliated with no government agency or official organization.",
+    "dataSource": "Historical, fortification and community renewal information draws on public materials from Tongyeong City Hall and the Korea Tourism Organization.",
+    "dataSourceLabel": "Sources"
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -814,7 +840,10 @@
         "resonance": "No need to go far — observe harbor old town and art village right in Tongyeong; also link buses, cable car and local food — the ideal start to understand Tongyeong's urban transition.",
         "tip": "If you can only pick one Tongyeong art landmark, Dongpirang is the best first stop for the 'community regeneration' theme."
       }
-    ]
+    ],
+    "resonanceLabel": "What to look for",
+    "sectionLabel": "Related section",
+    "tipLabel": "Tip"
   },
   "lodging": {
     "title": "Stay Guide: Near the Village, or Convenient?",
@@ -830,7 +859,8 @@
           "To Dongpirang ~5–15 min walk, least effort.",
           "Dining, shopping and nightlife extremely rich.",
           "More choices, usually better value."
-        ]
+        ],
+        "commute": "Allow a short uphill walk from the central market area to the village entrance."
       },
       {
         "icon": "🌉",
@@ -841,7 +871,8 @@
           "Harbor and bike paths at your door, good for mornings and families.",
           "Quieter than the center, good for rest.",
           "To Dongpirang ~10–20 min walk."
-        ]
+        ],
+        "commute": "Allow for a bus or taxi transfer from the bay area, followed by the uphill walk."
       }
     ],
     "peakTitle": "Peak-season warning",
