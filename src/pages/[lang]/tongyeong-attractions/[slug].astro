@@ -98,9 +98,16 @@ const breadcrumbs = {
         <h1 class="font-display text-3xl sm:text-5xl font-semibold mt-3 mb-4">{name}</h1>
         <p class="text-lg leading-relaxed">{tagline}</p>
         <p class="mt-3">{hours}</p>
-        {place.rating && <p class="mt-2"><a class="underline" href="#visitor-reviews">{place.rating}</a></p>}
+        <p class="mt-2"><a class="underline" href="#visitor-reviews">{place.rating ?? copy.reviews}</a></p>
         <a class="inline-block mt-4 underline" href={map}>{mapLabel}</a>
       </header>
+      <section id="about-attraction" aria-labelledby="about-title" class="rounded-2xl border p-5 sm:p-7" style="background: var(--card-bg); border-color: var(--border-color);">
+        <h2 id="about-title" class="font-display text-2xl font-semibold mb-3">{aboutTitle}</h2>
+        {operator && <p class="leading-relaxed mb-3">{operator.body[lang]}</p>}
+        <p class="leading-relaxed">{visit[placeType]} · {group?.title[lang]}</p>
+        <p class="mt-3 text-sm">{editorial.contact} · {management}</p>
+        {operator && <a class="inline-block mt-2 text-sm underline" href={operator.source}>{editorial.source}</a>}
+      </section>
       <section id="explore">
         <h2 class="font-display text-2xl font-semibold mb-3">{visit.explore}</h2>
         <p class="text-lg leading-relaxed">{introduction}</p>
@@ -114,13 +121,6 @@ const breadcrumbs = {
             <p class="leading-relaxed">{highlights}</p>
           </section>
         </div>
-      </section>
-      <section id="about-attraction" aria-labelledby="about-title" class="rounded-2xl border p-5 sm:p-7" style="background: var(--card-bg); border-color: var(--border-color);">
-        <h2 id="about-title" class="font-display text-2xl font-semibold mb-3">{aboutTitle}</h2>
-        {operator && <p class="leading-relaxed mb-3">{operator.body[lang]}</p>}
-        <p class="leading-relaxed">{visit[placeType]} · {group?.title[lang]}</p>
-        <p class="mt-3 text-sm">{editorial.contact} · {management}</p>
-        {operator && <a class="inline-block mt-2 text-sm underline" href={operator.source}>{editorial.source}</a>}
       </section>
       <figure>
         <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.photo} alt={name} decoding="async" />

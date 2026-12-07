@@ -647,6 +647,24 @@ export const nearbyManagement: Partial<Record<string, Management>> = {
     },
     source: 'https://dpirang.com/',
   },
+  'cheongma-literature-museum': {
+    body: {
+      zh: '统营市依据市条例设立青马文学馆，负责文学资料的收藏、保存和展示工作，并可委托具备资质的法人运营。',
+      en: 'Tongyeong established the museum by municipal ordinance to collect, preserve and exhibit Cheongma’s literary materials. The city can delegate operations to a qualified organisation.',
+      ja: '統営市は条例に基づき、青馬の文学資料を収集・保存・展示する文学館を設置しています。運営は要件を満たす法人に委託できます。',
+      ko: '통영시는 조례에 따라 청마문학관을 설치하여 문학 자료를 수집·보존·전시하며, 요건을 갖춘 법인에 운영을 맡길 수 있습니다.',
+    },
+    source: 'https://www.law.go.kr/LSW/ordinInfoP.do?chrClsCd=010202&gubun=ELIS&ordinSeq=1559625',
+  },
+  'pak-kyongni-memorial': {
+    body: {
+      zh: '统营市依据市条例设立朴景利纪念馆，负责馆舍的管理制度和纪念事业。',
+      en: 'The City of Tongyeong established the Pak Kyongni Memorial Hall by ordinance, which governs the management of the hall and its commemorative work.',
+      ja: '統営市は条例に基づき朴景利記念館を設置し、館の管理と記念事業について定めています。',
+      ko: '통영시는 조례에 따라 박경리기념관을 설치하고 시설 관리와 기념사업에 관한 사항을 정합니다.',
+    },
+    source: 'https://www.law.go.kr/ordinSc.do?menuId=3&query=%ED%86%B5%EC%98%81%EC%8B%9C+%EB%B0%95%EA%B2%BD%EB%A6%AC%EA%B8%B0%EB%85%90%EA%B4%80+%EC%84%A4%EC%B9%98+%EB%B0%8F+%EC%9A%B4%EC%98%81%EC%97%90+%EA%B4%80%ED%95%9C+%EC%A1%B0%EB%A1%80',
+  },
   'sejahtera-forest': {
     body: {
       zh: '统营市可持续发展教育财团负责教育中心和园区课程。',

@@ -6,8 +6,8 @@ export const additionalNearbyPlaces = [
     "photo": "/gallery/tongyeong/tongyeong-cable-car.webp",
     "credit": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77581",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77581",
-    "rating": "4.4 / 5 (1,754)",
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "rating": null,
+    "ratingSource": null,
     "extraPhoto": null,
     "copy": {
       "zh": [
@@ -68,7 +68,7 @@ export const additionalNearbyPlaces = [
     "credit": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90924",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90924",
     "rating": "4.7 / 5 (116)",
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "ratingSource": "https://wanderlog.com/place/details/297451/mireuksan",
     "extraPhoto": null,
     "copy": {
       "zh": [
@@ -128,8 +128,8 @@ export const additionalNearbyPlaces = [
     "photo": "/gallery/tongyeong/dara-park.webp",
     "credit": "https://v.daum.net/v/20251222150303314",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77579",
-    "rating": "4.3 / 5 (1,885)",
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "rating": null,
+    "ratingSource": null,
     "extraPhoto": null,
     "copy": {
       "zh": [
@@ -250,8 +250,8 @@ export const additionalNearbyPlaces = [
     "photo": "/gallery/tongyeong/yi-sun-sin-park.webp",
     "credit": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=78439",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=78439",
-    "rating": "4.5 / 5 (5,395)",
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "rating": "4.5 / 5 (5,380)",
+    "ratingSource": "https://wanderlog.com/place/details/297453/%EC%9D%B4%EC%88%9C%EC%8B%A0-%EA%B3%B5%EC%9B%90",
     "extraPhoto": null,
     "copy": {
       "zh": [
@@ -373,7 +373,7 @@ export const additionalNearbyPlaces = [
     "credit": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77440",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77440",
     "rating": "4.3 / 5 (468)",
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "ratingSource": "https://wanderlog.com/place/details/297456/jeon-hyuk-lim-museum-of-art",
     "extraPhoto": null,
     "copy": {
       "zh": [

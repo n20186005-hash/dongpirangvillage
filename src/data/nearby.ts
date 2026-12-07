@@ -23,7 +23,7 @@ export const nearbyLabels = {
     "q3": "需要购票吗？",
     "q4": "怎么去？",
     "q5": "从哪里开始逛？",
-    "rating": "Google 公开评分，查阅于 2026-12-04"
+    "rating": "Google 评分，由 Wanderlog 转载，查阅于 2026-12-07"
   },
   "en": {
     "nearby": "Nearby attraction guides",
@@ -45,7 +45,7 @@ export const nearbyLabels = {
     "q3": "Is there a charge?",
     "q4": "How do I get there?",
     "q5": "Where should I start?",
-    "rating": "Public Google rating, checked 2026-12-04"
+    "rating": "Google rating via Wanderlog, accessed 2026-12-07"
   },
   "ja": {
     "nearby": "周辺スポットガイド",
@@ -67,7 +67,7 @@ export const nearbyLabels = {
     "q3": "料金はかかりますか？",
     "q4": "どうやって行きますか？",
     "q5": "どこから見学しますか？",
-    "rating": "Google の公開評価、2026-12-04閲覧"
+    "rating": "Wanderlog 掲載の Google 評価、2026-12-07 閲覧"
   },
   "ko": {
     "nearby": "주변 명소 가이드",
@@ -89,7 +89,7 @@ export const nearbyLabels = {
     "q3": "요금이 있나요?",
     "q4": "어떻게 가나요?",
     "q5": "어디서부터 둘러보나요?",
-    "rating": "Google 공개 평점, 2026-12-04 조회"
+    "rating": "Wanderlog에 게시된 Google 평점, 2026-12-07 조회"
   }
 };
 
@@ -101,7 +101,7 @@ export const nearbyPlaces = [
     "photo": "/gallery/tongyeong/jungang-market.webp",
     "credit": "https://bnews.vn/photo/kham-pha-thanh-pho-tongyeong-han-quoc/151557/trang-1.html",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
-    "rating": "4.0 / 5 (11,362)",
+    "rating": "4.0 / 5 (11,315)",
     "copy": {
       "zh": [
         "统营中央传统市场",
@@ -152,7 +152,7 @@ export const nearbyPlaces = [
         "후기에서 활어 선택과 현장 손질 경험을 비교해 보세요."
       ]
     },
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "ratingSource": "https://wanderlog.com/place/details/297454/tongyeong-jungang-market",
     "extraPhoto": null
   },
   {
@@ -162,7 +162,7 @@ export const nearbyPlaces = [
     "photo": "/gallery/tongyeong/undersea-tunnel.webp",
     "credit": "https://www.tripadvisor.es/Attraction_Review-g844468-d7954492-Reviews-Undersea_Tunnel-Tongyeong_Gyeongsangnam_do.html",
     "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=4413802010000&pageNo=1_1_1_1",
-    "rating": "4.0 / 5 (975)",
+    "rating": "4.0 / 5 (970)",
     "copy": {
       "zh": [
         "统营海底隧道",
@@ -213,7 +213,7 @@ export const nearbyPlaces = [
         "도보 방문 후기를 읽고 진입 경사와 왕복 시간을 가늠하세요. 콘크리트 통로에서는 공법과 역사 안내판을 볼 수 있습니다."
       ]
     },
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "ratingSource": "https://wanderlog.com/place/details/297458/tongyeong-undersea-tunnel",
     "extraPhoto": null
   },
   {
@@ -476,8 +476,8 @@ export const nearbyPlaces = [
     "photo": "/gallery/tongyeong/sebyeonggwan-hall.webp",
     "credit": "https://www.tripadvisor.com/Attraction_Review-g844468-d7244534-Reviews-Sebyeonggwan_Hall-Tongyeong_Gyeongsangnam_do.html",
     "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=79447",
-    "rating": "4.4 / 5 (597)",
-    "ratingSource": "https://www.google.co.kr/travel/hotels/entity/ChoIpu36n_fT7bHYARoNL2cvMTFkXzhjcGhuaxAB",
+    "rating": "4.4 / 5 (593)",
+    "ratingSource": "https://wanderlog.com/place/details/4275049/sebyeonggwan-hall-tongyeong",
     "copy": {
       "zh": [
         "统营洗兵馆",
