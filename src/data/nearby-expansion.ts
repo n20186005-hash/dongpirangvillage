@@ -769,7 +769,7 @@ export const additionalNearbyPlaces = [
         "Tongyeong Fisheries Science Museum",
         "Explore marine life, aquaculture and fishing exhibits on the Sanyang-eup coast, then look for island silhouettes from the seaward edge of the grounds.",
         "Tongyeong Tourism Development Corporation · +82 55-646-5704",
-        "09:00–18:00; last tickets at 17:30. Closed Wednesdays and on Seollal and Chuseok. When Wednesday is a public holiday, the weekly closure shifts to the following day.",
+        "09:00–18:00; last tickets at 17:30. Closed Wednesdays, on Lunar New Year’s Day and on Chuseok day. When Wednesday is a public holiday, the weekly closure shifts to the following day.",
         "Adults ₩3,000; primary and secondary pupils ₩2,000. See the museum's visitor page for concessions and exemptions.",
         "Follow Cheokpo-gil to number 628-111 in Sanyang-eup. Take the signed museum turn to its car park and continue to the ticket entrance on foot.",
         "Buy tickets and enter → explore marine life and fisheries exhibits → go to the open outdoor grounds to look across the sea",
@@ -1248,7 +1248,7 @@ export const additionalNearbyPlaces = [
         "各摊位营业时间不同，早餐安排在早段。",
         "餐饮和购物按店结算。",
         "把上方的韩文地名和地址出示给司机，或用地图规划最近一段步行。",
-        "从客运码头走向新址路市场巷 → 先看鱼鲜摊 → 找早餐店 → 留足时间走回码头",
+        "从客运码头走向赛特街的市场巷 → 先看鱼鲜摊 → 找早餐店 → 留足时间走回码头",
         "从通道边缘拍摊位和招牌，拍摄摊主前先问一声。",
         "住统营旧城便于把这里与东皮郎和港湾安排在同一次旅行。",
         "在地图上阅读这处景点的近期评价，并留意评论者的到访季节。"

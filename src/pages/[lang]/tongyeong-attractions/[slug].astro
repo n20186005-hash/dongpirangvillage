@@ -4,6 +4,7 @@ import { buildAlternates, languagesList } from '../../../i18n/ui';
 import { nearbyLabels, nearbyPlaces } from '../../../data/nearby';
 import { arrivalDetails, currentVisitFees, currentVisitHours, placeFaq, placeTypes, shortRoutes, visitGuidelines, visitLabels, visitPlanningFaq } from '../../../data/nearby-visit';
 import { nearbyGroups } from '../../../data/nearby-expansion';
+import { nearbyPlanning } from '../../../data/nearby-planning';
 import { nearbyDetailNotes } from '../../../data/nearby-detail-notes';
 import { editorialLabels, nearbyEditorial, nearbyManagement, nearbyMapQueries } from '../../../data/nearby-editorial';
 
@@ -28,6 +29,12 @@ const managementLabels = {
   en: 'Management and site background',
   ja: '管理主体と施設の背景',
   ko: '관리 주체와 장소의 배경',
+};
+const planningLabels = {
+  zh: { duration: '建议停留', minutes: '分钟', shortVisit: '只安排一次短访，怎么走最合适？', more: '更多周边专页' },
+  en: { duration: 'Suggested time on site', minutes: 'minutes', shortVisit: 'How should I plan a short visit?', more: 'More nearby guides' },
+  ja: { duration: '現地での所要時間の目安', minutes: '分', shortVisit: '短時間の見学ならどう回りますか？', more: '周辺スポットの詳細ガイド' },
+  ko: { duration: '권장 체류 시간', minutes: '분', shortVisit: '짧게 들를 때는 어떻게 둘러보나요?', more: '더 많은 주변 명소 가이드' },
 };
 const observationLabels = {
   zh: '建筑、景观与观察重点',
@@ -54,15 +61,20 @@ const placeType = placeTypes[place.slug];
 const steps = shortRoutes[place.slug]?.[lang] ?? route.split(' → ');
 const highlights = history.match(/^.+?[。.!?](?=\s|$|[\p{Script=Han}\p{Script=Hiragana}])/u)?.[0] ?? history;
 const tagline = introduction.match(/^.+?[。.!?](?=\s|$|[\p{Script=Han}\p{Script=Hiragana}])/u)?.[0] ?? introduction;
+const plan = nearbyPlanning[place.slug];
+const labels = planningLabels[lang];
+const minutes = `${plan.minutes.join('–')}${lang === 'zh' || lang === 'ja' ? '' : ' '}${labels.minutes}`;
 const facts = [
-  [visit.name, name],
-  [visit.localName, place.ko],
-  [visit.type, visit[placeType]],
-  [visit.area, group?.title[lang] ?? 'Tongyeong'],
-  [copy.address, place.address],
-  [visit.contact, management],
-  [visit.hours, hours],
-  [visit.fees, cost],
+  { label: visit.name, value: name },
+  { label: visit.localName, value: place.ko, language: 'ko' },
+  { label: visit.type, value: visit[placeType] },
+  { label: visit.area, value: group?.title[lang] },
+  { label: copy.address, value: place.address, language: 'ko' },
+  { label: visit.contact, value: management },
+  { label: visit.hours, value: hours },
+  { label: visit.fees, value: cost },
+  { label: labels.duration, value: minutes },
+  { label: visit.first, value: steps[0]?.split(/[。.!?](?:\s|$)|。/u)[0] },
 ];
 const faq = [
   [copy.q1, place.address],
@@ -73,6 +85,7 @@ const faq = [
   [editorial.question, photoSpot],
   placeFaq[place.slug][lang],
   ...(fieldNotes ? [fieldNotes.faq] : []),
+  [labels.shortVisit, plan.shortVisit[lang]],
   visitPlanningFaq[placeType][lang],
 ];
 const attraction = {
@@ -118,7 +131,7 @@ const breadcrumbs = {
       </header>
       <section id="about-attraction" aria-labelledby="about-title" class="rounded-2xl border p-5 sm:p-7" style="background: var(--card-bg); border-color: var(--border-color);">
         <h2 id="about-title" class="font-display text-2xl font-semibold mb-3">{aboutTitle}</h2>
-        {fieldNotes && <h3 class="font-display text-lg font-semibold mb-2">{managementLabels[lang]}</h3>}
+        <h3 class="font-display text-lg font-semibold mb-2">{managementLabels[lang]}</h3>
         {operator && <p class="leading-relaxed mb-3">{operator.body[lang]}</p>}
         {fieldNotes && <p class="leading-relaxed mb-3">{history}</p>}
         <p class="leading-relaxed">{visit[placeType]} · {group?.title[lang]}</p>
@@ -132,6 +145,7 @@ const breadcrumbs = {
           <section>
             <h3 class="font-display text-xl font-semibold mb-2">{visit.tips}</h3>
             <p class="leading-relaxed">{placeFaq[place.slug][lang][1]}</p>
+            <p class="mt-2 text-sm"><a class="underline" href="#basic-information">{labels.duration} · {minutes}</a></p>
           </section>
           <section>
             <h3 class="font-display text-xl font-semibold mb-2">{visit.highlights}</h3>
@@ -139,25 +153,18 @@ const breadcrumbs = {
           </section>
         </div>
       </section>
-      <figure>
-        <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.photo} alt={name} decoding="async" />
-        <figcaption class="text-sm mt-2"><a class="underline" href={place.credit}>{copy.credit}</a></figcaption>
-      </figure>
-      {place.extraPhoto && (
-        <figure>
-          <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.extraPhoto.url} alt={place.extraPhoto.alt[lang]} loading="lazy" decoding="async" />
-          <figcaption class="text-sm mt-2">{place.extraPhoto.alt[lang]} · <a class="underline" href={place.extraPhoto.credit}>{copy.credit}</a></figcaption>
-        </figure>
-      )}
       <section id="basic-information">
-        <h2 class="font-display text-2xl font-semibold mb-3">{visit.basic}</h2>
-        <dl class="rounded-2xl border p-5 space-y-3" style="background: var(--card-bg); border-color: var(--border-color);">
-          {facts.map(([label, value]) => (
-            <div class="grid gap-1 sm:grid-cols-[10rem_1fr]">
-              <dt class="font-semibold">{label}</dt><dd class="break-words" lang={label === visit.localName || label === copy.address ? "ko" : undefined}>{value}</dd>
-            </div>
-          ))}
-        </dl>
+        <h2 id="basic-information-title" class="font-display text-2xl font-semibold mb-3">{visit.basic}</h2>
+        <table class="w-full table-fixed border-collapse border" style="background: var(--card-bg); border-color: var(--border-color);" aria-labelledby="basic-information-title">
+          <tbody>
+            {facts.map(({ label, value, language }) => value && (
+              <tr class="border-b" style="border-color: var(--border-color);">
+                <th scope="row" class="w-2/5 sm:w-1/3 p-3 text-left align-top font-semibold">{label}</th>
+                <td class="p-3 break-words" lang={language}>{value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
         <a class="inline-block underline mt-3" href={place.source}>{copy.source}</a>
       </section>
       <section id="opening-hours">
@@ -201,6 +208,16 @@ const breadcrumbs = {
         <p class="leading-relaxed">{photoSpot}</p>
         {photos !== photoSpot && <p class="leading-relaxed mt-2">{photos}</p>}
       </section>
+      <figure>
+        <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.photo} alt={name} decoding="async" />
+        <figcaption class="text-sm mt-2"><a class="underline" href={place.credit}>{copy.credit}</a></figcaption>
+      </figure>
+      {place.extraPhoto && (
+        <figure>
+          <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.extraPhoto.url} alt={place.extraPhoto.alt[lang]} loading="lazy" decoding="async" />
+          <figcaption class="text-sm mt-2">{place.extraPhoto.alt[lang]} · <a class="underline" href={place.extraPhoto.credit}>{copy.credit}</a></figcaption>
+        </figure>
+      )}
       <section id="where-to-stay">
         <h2 class="font-display text-2xl font-semibold mb-3">{copy.stay}</h2>
         <p class="leading-relaxed">{stay}</p>
@@ -222,12 +239,12 @@ const breadcrumbs = {
         {faq.map(([question, answer]) => (
           <details class="border-b py-3" style="border-color: var(--border-color);">
             <summary class="font-semibold cursor-pointer">{question}</summary>
-            <p class="mt-2">{answer}</p>
+            <p class="mt-2" lang={answer === place.address ? 'ko' : undefined}>{answer}</p>
           </details>
         ))}
       </section>
       <nav aria-label={copy.nearby}>
-        <h2 class="font-display text-2xl font-semibold mb-3">{copy.nearby}</h2>
+        <h2 class="font-display text-2xl font-semibold mb-3">{labels.more}</h2>
         <ul class="space-y-2">
           {related.map((item) => (
             <li><a class="underline" href={`${hub}${item.slug}/`}>{item.copy[lang][0]}</a></li>
