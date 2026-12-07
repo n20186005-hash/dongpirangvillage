@@ -4,6 +4,7 @@ import { buildAlternates, languagesList } from '../../../i18n/ui';
 import { nearbyLabels, nearbyPlaces } from '../../../data/nearby';
 import { arrivalDetails, currentVisitFees, currentVisitHours, placeFaq, placeTypes, shortRoutes, visitGuidelines, visitLabels, visitPlanningFaq } from '../../../data/nearby-visit';
 import { nearbyGroups } from '../../../data/nearby-expansion';
+import { nearbyDetailNotes } from '../../../data/nearby-detail-notes';
 import { editorialLabels, nearbyEditorial, nearbyManagement, nearbyMapQueries } from '../../../data/nearby-editorial';
 
 export function getStaticPaths() {
@@ -21,6 +22,19 @@ const copy = nearbyLabels[lang];
 const editorial = editorialLabels[lang];
 const [history, photoSpot] = nearbyEditorial[place.slug][lang];
 const operator = nearbyManagement[place.slug];
+const fieldNotes = nearbyDetailNotes[place.slug]?.[lang];
+const managementLabels = {
+  zh: '管理主体与地点背景',
+  en: 'Management and site background',
+  ja: '管理主体と施設の背景',
+  ko: '관리 주체와 장소의 배경',
+};
+const observationLabels = {
+  zh: '建筑、景观与观察重点',
+  en: 'Architecture, landscape and what to look for',
+  ja: '建築・景観と見どころ',
+  ko: '건축·경관과 관찰 포인트',
+};
 const [name, introduction, management, listedHours, listedCost, listedTransport, route, photos, stay, reviews] = place.copy[lang];
 const path = `tongyeong-attractions/${place.slug}`;
 const canonical = buildAlternates(path)[lang];
@@ -58,6 +72,7 @@ const faq = [
   [copy.q5, route],
   [editorial.question, photoSpot],
   placeFaq[place.slug][lang],
+  ...(fieldNotes ? [fieldNotes.faq] : []),
   visitPlanningFaq[placeType][lang],
 ];
 const attraction = {
@@ -103,7 +118,9 @@ const breadcrumbs = {
       </header>
       <section id="about-attraction" aria-labelledby="about-title" class="rounded-2xl border p-5 sm:p-7" style="background: var(--card-bg); border-color: var(--border-color);">
         <h2 id="about-title" class="font-display text-2xl font-semibold mb-3">{aboutTitle}</h2>
+        {fieldNotes && <h3 class="font-display text-lg font-semibold mb-2">{managementLabels[lang]}</h3>}
         {operator && <p class="leading-relaxed mb-3">{operator.body[lang]}</p>}
+        {fieldNotes && <p class="leading-relaxed mb-3">{history}</p>}
         <p class="leading-relaxed">{visit[placeType]} · {group?.title[lang]}</p>
         <p class="mt-3 text-sm">{editorial.contact} · {management}</p>
         {operator && <a class="inline-block mt-2 text-sm underline" href={operator.source}>{editorial.source}</a>}
@@ -129,7 +146,7 @@ const breadcrumbs = {
       {place.extraPhoto && (
         <figure>
           <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={place.extraPhoto.url} alt={place.extraPhoto.alt[lang]} loading="lazy" decoding="async" />
-          <figcaption class="text-sm mt-2"><a class="underline" href={place.extraPhoto.credit}>{copy.credit}</a></figcaption>
+          <figcaption class="text-sm mt-2">{place.extraPhoto.alt[lang]} · <a class="underline" href={place.extraPhoto.credit}>{copy.credit}</a></figcaption>
         </figure>
       )}
       <section id="basic-information">
@@ -159,10 +176,14 @@ const breadcrumbs = {
       </section>
       <section id="discover">
         <h2 class="font-display text-2xl font-semibold mb-3">{visit.discover}</h2>
-        <h3 class="font-display text-xl font-semibold mb-2">{visit.history}</h3>
-        <p class="leading-relaxed">{history}</p>
-        <h3 class="font-display text-xl font-semibold mt-4 mb-2">{visit.experience}</h3>
-        <p class="leading-relaxed">{steps.slice(1, 3).join(lang === 'zh' || lang === 'ja' ? ' → ' : ' · ')}</p>
+        <h3 class="font-display text-xl font-semibold mb-2">{fieldNotes ? observationLabels[lang] : visit.history}</h3>
+        <p class="leading-relaxed">{fieldNotes?.observation ?? history}</p>
+        {!fieldNotes && (
+          <>
+            <h3 class="font-display text-xl font-semibold mt-4 mb-2">{visit.experience}</h3>
+            <p class="leading-relaxed">{steps.slice(1, 3).join(lang === 'zh' || lang === 'ja' ? ' → ' : ' · ')}</p>
+          </>
+        )}
       </section>
       <section id="suggested-route">
         <h2 class="font-display text-2xl font-semibold mb-3">{copy.route}</h2>

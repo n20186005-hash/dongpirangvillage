@@ -8,7 +8,16 @@ export const additionalNearbyPlaces = [
     "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=024a72c0-17af-4122-a7ca-453e0a79faff",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/isang-yun-memorial-detail.webp",
+      "credit": "https://access.visitkorea.or.kr/ms/detail.do?cotId=024a72c0-17af-4122-a7ca-453e0a79faff",
+      "alt": {
+        "zh": "尹伊桑纪念公园里的作曲家雕像",
+        "en": "Statue of the composer in Isang Yun Memorial Park",
+        "ja": "尹伊桑記念公園に立つ作曲家像",
+        "ko": "윤이상기념공원의 작곡가 동상"
+      }
+    },
     "copy": {
       "zh": [
         "尹伊桑纪念馆",
@@ -69,7 +78,16 @@ export const additionalNearbyPlaces = [
     "source": "https://festival.ttpk.co.kr/places/1107065",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/donam-breakwater-lighthouse-detail.webp",
+      "credit": "https://festival.ttpk.co.kr/places/1107065",
+      "alt": {
+        "zh": "防波堤端的白色柱列灯塔",
+        "en": "White columned lighthouse at the breakwater tip",
+        "ja": "防波堤先端の白い柱列の灯台",
+        "ko": "방파제 끝 흰 기둥형 등대"
+      }
+    },
     "copy": {
       "zh": [
         "道南港东防波堤灯塔",
@@ -130,7 +148,16 @@ export const additionalNearbyPlaces = [
     "source": "https://festival.ttpk.co.kr/places/2763808",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/triathlon-square-detail.webp",
+      "credit": "https://tripdamoa.co.kr/domestic/place/2763808",
+      "alt": {
+        "zh": "铁人三项广场旁的红色滨水步道",
+        "en": "Red waterfront path by Triathlon Square",
+        "ja": "トライアスロン広場脇の赤い海沿いの歩道",
+        "ko": "트라이애슬론광장 옆 붉은 해안 보행로"
+      }
+    },
     "copy": {
       "zh": [
         "统营铁人三项广场",
@@ -191,7 +218,16 @@ export const additionalNearbyPlaces = [
     "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2113802180000",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/tongyeong-hyanggyo-detail.webp",
+      "credit": "https://encykorea.aks.ac.kr/Article/E0059381",
+      "alt": {
+        "zh": "统营乡校明伦堂正面",
+        "en": "Front of Myeongnyundang at Tongyeong Hyanggyo",
+        "ja": "統営郷校の明倫堂正面",
+        "ko": "통영향교 명륜당 정면"
+      }
+    },
     "copy": {
       "zh": [
         "统营乡校",
@@ -252,7 +288,16 @@ export const additionalNearbyPlaces = [
     "source": "https://www.hansanf.org/intro/loc.php",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/hansan-battle-square-detail.webp",
+      "credit": "https://infotravelog.com/places/22011",
+      "alt": {
+        "zh": "统营海岸路一侧的闲山大捷广场标柱",
+        "en": "Hansan Battle Square marker on Tongyeonghaean-ro",
+        "ja": "統営海岸路側の閑山大捷広場の標柱",
+        "ko": "통영해안로 쪽 한산대첩광장 표지"
+      }
+    },
     "copy": {
       "zh": [
         "闲山大捷广场",
@@ -313,7 +358,16 @@ export const additionalNearbyPlaces = [
     "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=4a49888e-b7f5-4511-bc04-22bbb1a183a4",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/tongyeong-marine-sports-centre-detail.webp",
+      "credit": "https://access.visitkorea.or.kr/ms/detail.do?cotId=4a49888e-b7f5-4511-bc04-22bbb1a183a4",
+      "alt": {
+        "zh": "海洋运动中心与码头浮桥",
+        "en": "Marine Sports Centre and floating docks",
+        "ja": "海洋スポーツセンターと浮桟橋",
+        "ko": "해양스포츠센터와 부잔교"
+      }
+    },
     "copy": {
       "zh": [
         "统营海洋运动中心",
@@ -374,7 +428,16 @@ export const additionalNearbyPlaces = [
     "source": "https://badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID112076&lang=ko",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/dara-ferry-port-detail.webp",
+      "credit": "https://damoat.com/place/43",
+      "alt": {
+        "zh": "从达牙港渡船码头拍摄的海面日落",
+        "en": "Sunset over the water photographed from Dara Ferry Port",
+        "ja": "達牙港の船着場から撮影した海の夕日",
+        "ko": "달아항 선착장에서 촬영한 바다 일몰"
+      }
+    },
     "copy": {
       "zh": [
         "达牙港渡船码头",
@@ -435,7 +498,16 @@ export const additionalNearbyPlaces = [
     "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=37151e4d-9f5c-4cb0-9af4-d93a9cdbc8f4",
     "rating": null,
     "ratingSource": null,
-    "extraPhoto": null,
+    "extraPhoto": {
+      "url": "/gallery/tongyeong/tongyeong-civic-cultural-centre-detail.webp",
+      "credit": "https://access.visitkorea.or.kr/ms/detail.do?cotId=37151e4d-9f5c-4cb0-9af4-d93a9cdbc8f4",
+      "alt": {
+        "zh": "市民文化会馆正门的石阶和标志",
+        "en": "Stone steps and sign at the Civic Cultural Centre",
+        "ja": "市民文化会館前の石段と標識",
+        "ko": "시민문화회관 정면 돌계단과 표지"
+      }
+    },
     "copy": {
       "zh": [
         "统营市民文化会馆",

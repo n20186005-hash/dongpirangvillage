@@ -783,12 +783,12 @@ type Management = { body: Localized<string>; source: string };
 
 export const nearbyManagement: Partial<Record<string, Management>> = {
   "isang-yun-memorial": {
-    "source": "https://timf.org/kr/sub/ticket/guide.asp",
+    "source": "https://www.timf.org/kr/sub/space/commemoration_exhibition.asp",
     "body": {
-      "zh": "统营国际音乐财团发布纪念馆及相关演出的参观资讯。",
-      "en": "The Tongyeong International Music Foundation publishes visitor information for the hall and its performances.",
-      "ja": "統営国際音楽財団が記念館の利用案内や関連公演の情報を掲載しています。",
-      "ko": "통영국제음악재단이 기념관 관람과 관련 공연 정보를 안내합니다."
+      "zh": "统营国际音乐财团负责纪念展厅的参观与展览说明。展厅于2010年开放，并在2017年尹伊桑诞辰百周年时更新。参观展厅走建筑西侧的石阶。",
+      "en": "The Tongyeong International Music Foundation provides visitor and exhibition information for the memorial. The gallery opened in 2010 and was renewed in 2017 for the centenary of Yun's birth. Reach the gallery via the west-side stone stairs.",
+      "ja": "統営国際音楽財団が記念展示館の見学と展示を案内します。展示室は2010年に開き、尹伊桑の生誕百年にあたる2017年に改装されました。建物西側の石段から展示室へ進めます。",
+      "ko": "통영국제음악재단이 기념 전시관 관람과 전시 정보를 안내합니다. 전시실은 2010년에 문을 열었고 윤이상 탄생 100주년인 2017년에 개편했습니다. 건물 서쪽 돌계단으로 전시실에 들어갑니다."
     }
   },
   "donam-breakwater-lighthouse": {
@@ -812,19 +812,19 @@ export const nearbyManagement: Partial<Record<string, Management>> = {
   "tongyeong-hyanggyo": {
     "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2113802180000",
     "body": {
-      "zh": "统营乡校列为庆尚南道有形文化遗产；参观以院门告示为准。",
-      "en": "The school is a Gyeongsangnam-do tangible heritage site. Follow the notice at the gate for courtyard access.",
-      "ja": "慶尚南道の有形文化遺産です。境内の見学は門の案内に従ってください。",
-      "ko": "경상남도 유형문화유산입니다. 마당 관람은 입구 게시를 따릅니다."
+      "zh": "韩国国家遗产门户登记的所有者及管理者为乡校财团。统营乡校列为庆尚南道有形文化遗产，进入院内需遵循门口告示。",
+      "en": "The National Heritage Portal lists the Hyanggyo Foundation as the owner and custodian. Tongyeong Hyanggyo is a Gyeongsangnam-do tangible heritage site. Follow the gate notice for courtyard access.",
+      "ja": "国家遺産ポータルでは郷校財団が所有・管理団体として登録されています。統営郷校は慶尚南道の有形文化遺産です。入場は門の掲示に従ってください。",
+      "ko": "국가유산포털에는 향교재단이 소유·관리단체로 등록되어 있습니다. 통영향교는 경상남도 유형문화유산이며, 마당 출입은 입구 안내를 따릅니다."
     }
   },
   "hansan-battle-square": {
-    "source": "https://www.hansanf.org/intro/loc.php",
+    "source": "https://www.elis.go.kr/alrpop/locgovAlrPopup?ctpvCd=48&sggCd=220",
     "body": {
-      "zh": "庆典主办方发布广场活动和停车信息；平日沿公共步行区参观。",
-      "en": "The festival organiser publishes event and parking information for the square. Use the public pedestrian area on ordinary days.",
-      "ja": "祭りの主催者が広場の行事と駐車情報を案内します。通常日は公共の歩行エリアを利用してください。",
-      "ko": "축제 주최 측이 이 광장의 행사와 주차 정보를 안내합니다. 평소에는 공용 보행 구역을 이용하세요."
+      "zh": "统营市通过《闲山大捷广场管理及运营条例》管理这座公共广场。举办庆典时，主办方另行发布活动动线和停车信息。",
+      "en": "The City of Tongyeong governs this public square under its Hansan Battle Square management ordinance. The festival organiser publishes separate event access and parking information.",
+      "ja": "統営市が閑山大捷広場の管理・運営条例に基づいてこの公共広場を管理しています。祭りの日の動線と駐車情報は主催者が別に案内します。",
+      "ko": "통영시는 한산대첩 광장 관리 및 운영 조례에 따라 이 공용 광장을 관리합니다. 축제 기간 동선과 주차 정보는 주최 측에서 따로 안내합니다."
     }
   },
   "tongyeong-marine-sports-centre": {
@@ -846,12 +846,12 @@ export const nearbyManagement: Partial<Record<string, Management>> = {
     }
   },
   "tongyeong-civic-cultural-centre": {
-    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=37151e4d-9f5c-4cb0-9af4-d93a9cdbc8f4",
+    "source": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1980773",
     "body": {
-      "zh": "会馆受理剧场与展厅的参观咨询；展演与票务按当日活动组织。",
-      "en": "The centre handles theatre and gallery enquiries. Follow the programme listing for admission and ticketing.",
-      "ja": "会館は劇場と展示室の利用案内を担当します。入場と発券は当日の催しごとに確認できます。",
-      "ko": "회관이 극장과 전시실 이용을 안내합니다. 입장과 발권은 행사별 공지를 확인하세요."
+      "zh": "统营市依据市民文化会馆管理及运营条例管理场馆。大、小剧场和展厅的入场与票务按各自活动公告。",
+      "en": "The City of Tongyeong manages this venue under its Civic Cultural Centre ordinance. Admission and tickets for the theatres and galleries follow individual event listings.",
+      "ja": "統営市が市民文化会館の管理・運営条例に基づいて施設を管理しています。大小の劇場と展示室の入場・発券は各催しの案内をご覧ください。",
+      "ko": "통영시는 시민문화회관 관리 및 운영 조례에 따라 이 시설을 관리합니다. 대극장·소극장과 전시실 입장 및 발권은 행사별 공지를 따릅니다."
     }
   },
   "traditional-craft-hall": {
@@ -1008,6 +1008,14 @@ export const editorialLabels = {
 };
 
 export const nearbyMapQueries: Partial<Record<string, string>> = {
+  'isang-yun-memorial': '윤이상기념관 전시관 경상남도 통영시 도천동 중앙로 27',
+  'donam-breakwater-lighthouse': '도남항 동방파제 등대 경상남도 통영시 도남동 도남로 269-38',
+  'triathlon-square': '트라이애슬론광장 경상남도 통영시 도남동 650-3',
+  'tongyeong-hyanggyo': '통영향교 경상남도 통영시 광도면 향교길 82',
+  'hansan-battle-square': '한산대첩광장 경상남도 통영시 항남동 통영해안로 267',
+  'tongyeong-marine-sports-centre': '통영해양스포츠센터 경상남도 통영시 도남동 도남로 269-20',
+  'dara-ferry-port': '달아항 여객선 선착장 경상남도 통영시 산양읍 산양일주로 1023',
+  'tongyeong-civic-cultural-centre': '통영시민문화회관 정문 경상남도 통영시 동호동 남망공원길 29',
   'hansando-jeseungdang': '제승당, 경상남도 통영시 한산면 한산도',
   'daemaemuldo-island': '당금항, 경상남도 통영시 한산면 대매물도',
   'saryangdo-island': '금평항, 경상남도 통영시 사량면 금평리',

@@ -3,6 +3,7 @@ import { getI18n } from '../i18n/ui';
 import { tongyeongContent } from '../data/tongyeong';
 import { nearbyPlaces, type NearbyLanguage } from '../data/nearby';
 import { editorialLabels } from '../data/nearby-editorial';
+import { nearbyDetailNotes } from '../data/nearby-detail-notes';
 
 const { lang, messages } = getI18n(Astro.url);
 const content = tongyeongContent[lang];
@@ -11,6 +12,13 @@ const locale = lang as NearbyLanguage;
 const nearbyTitle = editorialLabels[locale].homepage;
 const featured = ['gangguan-port', 'seopirang-park', 'sebyeonggwan-hall', 'hansando-jeseungdang']
   .flatMap((slug) => nearbyPlaces.filter((place) => place.slug === slug));
+const newGuides = nearbyPlaces.filter(({ slug }) => nearbyDetailNotes[slug]);
+const newGuideTitles = {
+  zh: '新增周边景点',
+  en: 'New nearby guides',
+  ja: '新着の周辺観光ガイド',
+  ko: '새로 추가된 주변 명소',
+};
 const label = `${messages.header.tongyeong} →`;
 ---
 
@@ -22,6 +30,14 @@ const label = `${messages.header.tongyeong} →`;
       <p class="text-base leading-relaxed mb-5" style="color: var(--text-secondary);">{content.subtitle}</p>
       <ul class="grid gap-3 mb-5 sm:grid-cols-2">
         {featured.map((place) => (
+          <li>
+            <a class="block rounded-lg border px-4 py-3 underline" style="border-color: var(--border-color); color: var(--text-primary);" href={`${url}${place.slug}/`}>{place.copy[locale][0]}</a>
+          </li>
+        ))}
+      </ul>
+      <h3 class="font-display text-xl font-semibold mb-3">{newGuideTitles[locale]}</h3>
+      <ul class="grid gap-3 mb-5 sm:grid-cols-2">
+        {newGuides.map((place) => (
           <li>
             <a class="block rounded-lg border px-4 py-3 underline" style="border-color: var(--border-color); color: var(--text-primary);" href={`${url}${place.slug}/`}>{place.copy[locale][0]}</a>
           </li>
