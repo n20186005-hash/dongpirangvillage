@@ -1,5 +1,493 @@
 export const additionalNearbyPlaces = [
   {
+    "slug": "isang-yun-memorial",
+    "ko": "윤이상기념관",
+    "address": "경상남도 통영시 중앙로 27",
+    "photo": "/gallery/tongyeong/isang-yun-memorial.webp",
+    "credit": "https://access.visitkorea.or.kr/ms/detail.do?cotId=024a72c0-17af-4122-a7ca-453e0a79faff",
+    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=024a72c0-17af-4122-a7ca-453e0a79faff",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "尹伊桑纪念馆",
+        "从道泉洞中央路走进纪念公园，在展厅看作曲家从统营到柏林的人生轨迹。",
+        "纪念馆 · 055-644-1210",
+        "展馆 09:00–18:00，周一休馆；公园常开。",
+        "演出及活动按节目公告。",
+        "走到中央路 27 号，从临街入口进入纪念公园，再往展厅。",
+        "公园入口 → 生平年表 → 乐器与柏林旧物 → 户外坡地广场",
+        "从坡地广场斜拍展馆外观；室内拍摄遵守馆内标识。",
+        "住道泉洞或西湖市场附近，便于接海底隧道一线。",
+        "查看最新评论中的展厅照片与参观节奏。"
+      ],
+      "en": [
+        "Isang Yun Memorial Hall",
+        "Enter the memorial park from Jungang-ro in Docheon-dong and follow the composer's life from Tongyeong to Berlin.",
+        "Memorial Hall · 055-644-1210",
+        "Hall 09:00–18:00, closed Mondays; park open daily.",
+        "See event listings for performance or programme charges.",
+        "Use the street entrance at 27 Jungang-ro and follow the path from the park into the exhibition hall.",
+        "Park entrance → life timeline → instruments and Berlin belongings → sloping outdoor plaza",
+        "Frame the hall from the sloping plaza. Follow the posted rules for indoor photography.",
+        "Stay in Docheon-dong or by Seoho Market to also visit the undersea tunnel.",
+        "Recent reviews show the displays and how long visitors spend inside."
+      ],
+      "ja": [
+        "尹伊桑記念館",
+        "道泉洞の中央路から記念公園に入り、統営からベルリンに至る作曲家の歩みを展示でたどります。",
+        "記念館 · 055-644-1210",
+        "展示館09:00～18:00、月曜休館。公園は毎日利用できます。",
+        "公演・催しの料金は各プログラムをご覧ください。",
+        "中央路27番地の道路側入口から公園に入り、展示館へ進みます。",
+        "公園入口 → 年譜 → 楽器とベルリン時代の遺品 → 傾斜広場",
+        "傾斜広場から記念館の外観を斜めに撮れます。館内では撮影表示に従ってください。",
+        "海底トンネルも訪ねるなら、道泉洞や西湖市場周辺の宿が便利です。",
+        "最近の口コミで展示の写真や館内の所要時間を確認できます。"
+      ],
+      "ko": [
+        "윤이상기념관",
+        "도천동 중앙로에서 기념공원에 들어서 통영에서 베를린으로 이어지는 작곡가의 삶을 전시에서 살펴봅니다.",
+        "기념관 · 055-644-1210",
+        "전시관 09:00~18:00, 월요일 휴관. 공원은 매일 개방합니다.",
+        "공연과 행사 요금은 프로그램별 안내를 확인하세요.",
+        "중앙로 27의 도로 쪽 입구에서 공원으로 들어가 전시관으로 이동합니다.",
+        "공원 입구 → 생애 연표 → 악기와 베를린 시절의 유품 → 야외 경사광장",
+        "경사광장에서 기념관 외관을 비스듬히 찍고 실내 촬영 표지를 따르세요.",
+        "해저터널까지 둘러보려면 도천동이나 서호시장 주변이 편합니다.",
+        "최근 후기에서 전시 사진과 관람 흐름을 확인해 보세요."
+      ]
+    }
+  },
+  {
+    "slug": "donam-breakwater-lighthouse",
+    "ko": "도남항 동방파제 등대",
+    "address": "경상남도 통영시 도남로 269-38",
+    "photo": "/gallery/tongyeong/donam-breakwater-lighthouse.webp",
+    "credit": "https://tripdamoa.co.kr/domestic/place/2638512",
+    "source": "https://festival.ttpk.co.kr/places/1107065",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "道南港东防波堤灯塔",
+        "沿港边看纤细的灯塔装在防波堤端头，背后是弥勒岛和航道。",
+        "马山地方海洋水产厅航路标志科 · 055-981-5261",
+        "从公共港边观赏；堤道通行遵循现场管制。",
+        "公共港岸免费观赏。",
+        "到道南路 269-38 号一带，从港岸步道找朝东伸出的防波堤。",
+        "道南港入口 → 港岸步道 → 朝防波堤端头观灯塔",
+        "站在港内一侧，用长焦把灯塔和对岸山脊压进同一画面。",
+        "道南洞住宿方便早晚走港边。",
+        "查看游客照片，比较风浪和平静天气下的视线。"
+      ],
+      "en": [
+        "Donam East Breakwater Lighthouse",
+        "Look across Donam Harbour to the slender light at the end of the breakwater, with Mireukdo and the navigation channel beyond.",
+        "Masan Regional Office of Oceans and Fisheries · 055-981-5261",
+        "View from the public waterfront. Follow posted restrictions on the breakwater.",
+        "Free views from the public waterfront.",
+        "Go to the waterfront near 269-38 Donam-ro and look for the east breakwater from the harbour path.",
+        "Donam harbour entrance → waterfront path → view the light at the breakwater tip",
+        "Use a longer lens from inside the harbour to frame the light against the opposite ridge.",
+        "Stay in Donam-dong for harbour walks early or late in the day.",
+        "Compare recent visitor photos for different wind and visibility conditions."
+      ],
+      "ja": [
+        "道南港東防波堤灯台",
+        "道南港の岸から防波堤の先に立つ細身の灯台を眺めます。奥には航路と弥勒島の稜線が見えます。",
+        "馬山地方海洋水産庁 航路標識課 · 055-981-5261",
+        "公共の港沿いから見学。防波堤では現地の通行規制に従ってください。",
+        "公共の港沿いから無料で見学できます。",
+        "道南路269-38番地付近へ。港沿いの道から東に伸びる防波堤を探します。",
+        "道南港の入口 → 港沿いの遊歩道 → 防波堤先端の灯台を眺める",
+        "港の内側から望遠で、灯台と対岸の稜線を重ねて撮れます。",
+        "道南洞に泊まると朝夕の港の散歩に便利です。",
+        "最近の投稿写真で風や視界による景色の変化を確認できます。"
+      ],
+      "ko": [
+        "도남항 동방파제 등대",
+        "도남항 물가에서 방파제 끝에 선 가느다란 등대를 바라봅니다. 뒤로 미륵도의 능선과 항로가 보입니다.",
+        "마산지방해양수산청 항로표지과 · 055-981-5261",
+        "공용 해안 보행로에서 관람하세요. 방파제는 현장 통제에 따릅니다.",
+        "공용 해안에서 무료로 볼 수 있습니다.",
+        "도남로 269-38 일대로 가서 항구 산책로에서 동쪽으로 뻗은 방파제를 찾으세요.",
+        "도남항 입구 → 해안 보행로 → 방파제 끝 등대 보기",
+        "항 안쪽에서 망원으로 등대와 건너편 능선을 함께 담으세요.",
+        "도남동에 묵으면 아침이나 저녁에 항구를 산책하기 좋습니다.",
+        "최근 사진에서 바람과 시야에 따라 달라지는 풍경을 비교하세요."
+      ]
+    }
+  },
+  {
+    "slug": "triathlon-square",
+    "ko": "통영 트라이애슬론광장",
+    "address": "경상남도 통영시 도남동 650-3",
+    "photo": "/gallery/tongyeong/triathlon-square.webp",
+    "credit": "https://tripdamoa.co.kr/domestic/place/2763808",
+    "source": "https://festival.ttpk.co.kr/places/2763808",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营铁人三项广场",
+        "在道南洞港湾边走一段平地，开阔广场把停船区、岸线和背后的山连起来。",
+        "广场咨询 · 055-650-2570",
+        "广场平日开放；赛事以现场分流为准。",
+        "公共广场免费；活动与停车按现场公告。",
+        "从道南洞 650-3 一带走向港岸，抵达铺装广场后沿外缘步行。",
+        "陆侧广场入口 → 赛事广场 → 港岸看停泊船只",
+        "站在广场陆侧，把铺地、船桅与山坡分成前中后三层。",
+        "道南洞适合和音乐厅一并游览。",
+        "看近期地图照片确认赛事布置和停车情况。"
+      ],
+      "en": [
+        "Tongyeong Triathlon Square",
+        "Take a level walk in Donam-dong where the open plaza connects the marina, waterfront and hills.",
+        "Square enquiries · 055-650-2570",
+        "Public plaza normally open. Follow event-day diversions.",
+        "Free public plaza. See posted notices for event and parking charges.",
+        "Head towards the quay near 650-3 Donam-dong and walk along the outside edge of the paved square.",
+        "Land-side entrance → event plaza → waterfront views of moored boats",
+        "From the landward side, use paving, masts and hillside as foreground, middle ground and background.",
+        "Stay in Donam-dong to pair the square with the concert hall.",
+        "Recent map photos help show event setups and parking conditions."
+      ],
+      "ja": [
+        "統営トライアスロン広場",
+        "道南洞の平坦な港沿いを歩き、広場から艇の係留場所、水辺、背後の山を見渡します。",
+        "広場の問い合わせ · 055-650-2570",
+        "通常は公開。大会時の通行は現地の案内に従ってください。",
+        "公共広場は無料。イベントや駐車は現地の表示をご覧ください。",
+        "道南洞650-3付近から港へ向かい、舗装広場の外周を歩きます。",
+        "陸側の入口 → 大会広場 → 水辺から係留船を見る",
+        "陸側から舗装、マスト、山の斜面を手前・中央・奥に重ねて撮れます。",
+        "音楽堂も訪ねるなら道南洞周辺が便利です。",
+        "地図の最近の投稿写真で大会の設営や駐車の様子を確認できます。"
+      ],
+      "ko": [
+        "통영 트라이애슬론광장",
+        "도남동 항구의 평탄한 광장에서 계류장과 물가, 산이 이어지는 풍경을 봅니다.",
+        "광장 문의 · 055-650-2570",
+        "평소 개방하며 대회 때는 현장 통행 안내를 따릅니다.",
+        "공용 광장은 무료입니다. 행사와 주차는 현장 안내를 보세요.",
+        "도남동 650-3 일대에서 물가로 향해 포장 광장 가장자리를 걷습니다.",
+        "육지 쪽 입구 → 대회 광장 → 물가에서 계류 선박 보기",
+        "육지 쪽에서 바닥 포장과 돛대, 산비탈이 세 겹으로 보이게 담아 보세요.",
+        "음악당과 함께 방문하기에는 도남동 숙소가 편합니다.",
+        "최근 지도 사진으로 대회 시설과 주차 상황을 살펴보세요."
+      ]
+    }
+  },
+  {
+    "slug": "tongyeong-hyanggyo",
+    "ko": "통영향교",
+    "address": "경상남도 통영시 광도면 향교길 82",
+    "photo": "/gallery/tongyeong/tongyeong-hyanggyo.webp",
+    "credit": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2113802180000",
+    "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2113802180000",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营乡校",
+        "到光道面看旧时地方儒学的校舍，重点观察入口门楼与院落的层次。",
+        "统营乡校 · 国家遗产门户",
+        "白天可从公共道路看门楼；进院前看现场开放告示。",
+        "外观从公共道路免费观赏。",
+        "到乡校街 82 号，沿乡校街走到带太极图案的红色门楼。",
+        "乡校街 → 门楼外看匾额及屋檐 → 沿原路回村道",
+        "站在公共道路宽处斜拍门柱和屋脊，给车辆留通道。",
+        "可住竹林一带，方便向光道面出行。",
+        "看近期访客照片了解门楼和坡道。"
+      ],
+      "en": [
+        "Tongyeong Hyanggyo Confucian School",
+        "Visit Gwangdo-myeon to see a former local Confucian school. Look at the entrance gate and the way the courtyards are arranged behind it.",
+        "Tongyeong Hyanggyo · National Heritage Portal",
+        "View the gate from the public road in daylight. Read the posted notice before going inside.",
+        "Free exterior view from the public road.",
+        "Follow Hyanggyo-gil to number 82 and look for the red entrance with the taegeuk symbol.",
+        "Hyanggyo-gil → view the signboard and eaves outside the gate → return by the village road",
+        "Use a wide spot on the public road to frame the pillars and roof ridge without blocking traffic.",
+        "Jukrim is a convenient base for a visit to Gwangdo-myeon.",
+        "Recent visitor photos show the entrance and approach slope."
+      ],
+      "ja": [
+        "統営郷校",
+        "光道面に残る地方の儒学教育施設を訪ね、門とその奥に続く中庭の配置を見ます。",
+        "統営郷校 · 国家遺産ポータル",
+        "日中は公道から門を見学できます。入場は門の掲示を確認してください。",
+        "公道からの外観見学は無料です。",
+        "郷校ギル82番地へ。太極の模様が描かれた赤い門が目印です。",
+        "郷校ギル → 門の外で扁額と軒を見る → 来た道を戻る",
+        "車の通行を妨げないよう、道の広い所から柱と棟を斜めに撮影しましょう。",
+        "竹林周辺に泊まると光道面に向かいやすくなります。",
+        "地図の最近の写真で入口や坂の様子を確認できます。"
+      ],
+      "ko": [
+        "통영향교",
+        "광도면에 남은 지방 유학 교육 시설입니다. 입구의 문루와 안쪽으로 이어지는 마당의 배치를 살펴보세요.",
+        "통영향교 · 국가유산포털",
+        "낮에는 공용 도로에서 문을 볼 수 있습니다. 마당 출입은 현장 게시를 확인하세요.",
+        "공용 도로에서 외관을 무료로 볼 수 있습니다.",
+        "향교길 82로 가서 태극 문양이 그려진 붉은 문을 찾으세요.",
+        "향교길 → 바깥에서 현판과 처마 살펴보기 → 마을길로 되돌아가기",
+        "공용 도로가 넓어지는 곳에서 기둥과 지붕선을 비스듬히 담으세요.",
+        "죽림에 묵으면 광도면으로 이동하기 편합니다.",
+        "최근 방문 사진에서 문루와 오르막길 모양을 확인해 보세요."
+      ]
+    }
+  },
+  {
+    "slug": "hansan-battle-square",
+    "ko": "한산대첩광장",
+    "address": "경상남도 통영시 통영해안로 267",
+    "photo": "/gallery/tongyeong/hansan-battle-square.webp",
+    "credit": "https://infotravelog.com/places/22011",
+    "source": "https://www.hansanf.org/intro/loc.php",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "闲山大捷广场",
+        "在统营海岸路看纪念雕塑与城市公共广场，可从江邱安港沿岸走过去。",
+        "闲山大捷庆典主办方 · 活动资讯",
+        "平日可步行游览，庆典按活动时段及现场分流。",
+        "公共广场免费；庆典项目按主办方公告。",
+        "到统营海岸路 267 号，从沿街步道进入广场。",
+        "江邱安港沿岸 → 广场临街入口 → 纪念雕塑 → 原路接老城",
+        "从铺地边缘斜拍雕塑，避开临时舞台和进出车辆。",
+        "中央洞和港边住宿适合步行串联。",
+        "近期评价可帮助辨认庆典布置与平日面貌。"
+      ],
+      "en": [
+        "Hansan Battle Square",
+        "View the commemorative sculpture on Tongyeonghaean-ro. The waterfront walk from Gangguan links the square with the old town.",
+        "Hansan Battle Festival organiser · event information",
+        "Public walking access on ordinary days; festival hours and diversions follow the organiser's notices.",
+        "Free public square. See festival listings for specific activities.",
+        "Use the street-side path at 267 Tongyeonghaean-ro to enter the square.",
+        "Gangguan waterfront → street entrance → commemorative sculpture → return towards the old town",
+        "Frame the sculpture diagonally from the edge of the paving, leaving clear of temporary stages and vehicle access.",
+        "Stay in Jungang-dong or near the harbour to do the route on foot.",
+        "Recent photos help distinguish everyday visits from festival setups."
+      ],
+      "ja": [
+        "閑山大捷広場",
+        "統営海岸路の公共広場で海戦の記念像を見学します。江邱安港から水辺を歩いて行けます。",
+        "統営閑山大捷祭 主催者 · 開催案内",
+        "通常は歩いて見学できます。祭りの開催時刻や動線は現地の案内に従ってください。",
+        "公共広場は無料。祭りの個別企画は主催者の案内をご覧ください。",
+        "統営海岸路267番地へ。道路沿いの歩道から広場に入ります。",
+        "江邱安港沿い → 道路側入口 → 記念像 → 旧市街へ戻る",
+        "舗装面の端から斜めに記念像を撮影。仮設舞台や車の出入口は避けましょう。",
+        "中央洞や港の近くなら徒歩で回れます。",
+        "最近の口コミ写真で平日と祭りの設営の違いを確認できます。"
+      ],
+      "ko": [
+        "한산대첩광장",
+        "통영해안로의 공용 광장에서 전투를 기리는 조형물을 봅니다. 강구안에서 물가를 따라 걸어갈 수 있습니다.",
+        "통영한산대첩축제 주최 측 · 행사 안내",
+        "평소 걸어서 둘러볼 수 있습니다. 축제 때는 행사 시간과 현장 동선을 따르세요.",
+        "공용 광장은 무료이며 개별 축제 프로그램은 주최 측 공지를 확인하세요.",
+        "통영해안로 267의 도로 쪽 보행로에서 광장으로 들어갑니다.",
+        "강구안 물가 → 도로 쪽 광장 입구 → 기념 조형물 → 구도심으로 돌아가기",
+        "포장 가장자리에서 조형물을 비스듬히 찍되 임시 무대와 차량 출입구를 비워 주세요.",
+        "중앙동이나 항구에 묵으면 걸어서 이어서 보기 좋습니다.",
+        "최근 후기 사진으로 평소 모습과 행사 시설을 비교하세요."
+      ]
+    }
+  },
+  {
+    "slug": "tongyeong-marine-sports-centre",
+    "ko": "통영해양스포츠센터",
+    "address": "경상남도 통영시 도남로 269-20",
+    "photo": "/gallery/tongyeong/tongyeong-marine-sports-centre.webp",
+    "credit": "https://tripdamoa.co.kr/domestic/place/2763808",
+    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=4a49888e-b7f5-4511-bc04-22bbb1a183a4",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营海洋运动中心",
+        "从道南洞的码头出发，可了解帆船设施并预约海上路线。",
+        "中心场地 · 055-642-6843；海上游询问 · 055-644-8082",
+        "海上游按预约班次及海况安排。",
+        "按所选船程或活动收费，向服务方确认。",
+        "到道南路 269-20 号，进入中心后按预约信息找对应集合点。",
+        "中心正门 → 确认集合与救生装备 → 按工作人员指引登船",
+        "从开放步道拍码头和桅杆，给出入水设施留空间。",
+        "提前出海时住道南洞便于到场。",
+        "查看评价时注意不同船程的出发点和实际航线。"
+      ],
+      "en": [
+        "Tongyeong Marine Sports Centre",
+        "Visit the Donam-dong waterfront centre to see the sailing facilities or arrange a trip out on the water.",
+        "Facility · 055-642-6843; boat trip enquiries · 055-644-8082",
+        "Trips follow booked departure times and sea conditions.",
+        "Charges depend on the trip or activity. Confirm with the provider.",
+        "Go to 269-20 Donam-ro and follow your booking directions to the assigned meeting point.",
+        "Centre entrance → check in and confirm safety equipment → board as directed by staff",
+        "Photograph the marina and masts from the open walkway and keep boat access clear.",
+        "Stay in Donam-dong if you have an early departure.",
+        "Compare trip reviews by boarding point and route."
+      ],
+      "ja": [
+        "統営海洋スポーツセンター",
+        "道南洞の水辺にある施設で、セーリング設備を見たり海上ツアーを予約したりできます。",
+        "施設 · 055-642-6843、海上ツアー · 055-644-8082",
+        "出航は予約枠と海況に従います。",
+        "参加する航路や体験ごとに料金が異なります。運航会社に確認してください。",
+        "道南路269-20番地へ。予約案内に記載された集合場所を確認します。",
+        "センター入口 → 受付と救命用具の確認 → 係員の案内で乗船",
+        "公開の歩道から桟橋とマストを撮影し、船の出入口は空けておきましょう。",
+        "早朝の出航なら道南洞周辺の宿が便利です。",
+        "口コミでは出航場所と航路が自分の予約と同じか確認しましょう。"
+      ],
+      "ko": [
+        "통영해양스포츠센터",
+        "도남동 물가에 있는 센터에서 요트 시설을 보거나 해상 관광을 예약할 수 있습니다.",
+        "시설 · 055-642-6843, 해상투어 문의 · 055-644-8082",
+        "해상투어는 예약 시간과 해상 상황에 따라 운항합니다.",
+        "선택한 항로나 체험에 따라 달라지므로 운영사에 확인하세요.",
+        "도남로 269-20으로 가서 예약 안내에 적힌 집결 장소를 찾습니다.",
+        "센터 입구 → 접수와 안전 장비 확인 → 직원 안내에 따라 승선",
+        "공개 보행로에서 선착장과 돛대를 담고 보트 출입 구역을 비워 주세요.",
+        "이른 시간에 출항한다면 도남동 숙소가 편합니다.",
+        "후기는 출발 선착장과 실제 운항 경로를 비교해 읽으세요."
+      ]
+    }
+  },
+  {
+    "slug": "dara-ferry-port",
+    "ko": "달아항 여객선 선착장",
+    "address": "경상남도 통영시 산양읍 미남리 822-12",
+    "photo": "/gallery/tongyeong/dara-ferry-port.webp",
+    "credit": "https://badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID112076&lang=ko",
+    "source": "https://badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID112076&lang=ko",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "达牙港渡船码头",
+        "在山阳邑走到小型客运港，从这里看联排渔船，或搭船去莲台岛与万地岛。",
+        "达牙港船务 · 055-643-3363",
+        "搭船时间以当日船班及海况为准。",
+        "船票按路线和乘客类别计价，购票时核对往返。",
+        "到山阳邑美南里 822-12，在海边找达牙港售票和候船标识。",
+        "港口入口 → 看当日船班 → 候船区看渔港 → 按指引登船或返回岸边",
+        "从公共候船区取景，把船首与两侧绿坡纳入画面。",
+        "搭早船可住山阳邑，先确定去和回的港口。",
+        "查看近期船班和候船体验，并以船务当日答复为准。"
+      ],
+      "en": [
+        "Dara Ferry Port",
+        "Visit the small Sanyang-eup passenger harbour to see working boats or take a ferry to Yeondaedo and Manjido.",
+        "Dara ferry enquiries · 055-643-3363",
+        "Sailings follow the day's timetable and sea conditions.",
+        "Fares depend on route and passenger category. Confirm the return when buying tickets.",
+        "Go to 822-12 Minam-ri, Sanyang-eup, and look for the Dara Port ticket and waiting signs by the water.",
+        "Harbour entrance → read the sailing board → look over the harbour from the waiting area → board as directed or return along the quay",
+        "From the public waiting area, frame the boat bows between the wooded slopes.",
+        "Stay in Sanyang-eup for an early sailing. Check the port of return before leaving.",
+        "Recent reviews describe the wait and boarding experience. Confirm sailings with the ferry operator on the day."
+      ],
+      "ja": [
+        "達牙港フェリー乗り場",
+        "山陽邑の小さな旅客港で漁船を眺め、蓮台島や晩地島への船に乗れます。",
+        "達牙港 船便問い合わせ · 055-643-3363",
+        "船は当日の時刻表と海況に従って運航します。",
+        "航路と乗客区分で異なります。購入時に往復便を確認してください。",
+        "山陽邑美南里822-12へ。水辺の発券と待合場所の表示が目印です。",
+        "港の入口 → 当日の便を確認 → 待合場所から港を見る → 案内に沿って乗船、または岸へ戻る",
+        "公共の待合エリアから船首と両側の緑の斜面を撮影できます。",
+        "早朝の便なら山陽邑に泊まり、帰りの到着港も確認しておきましょう。",
+        "最近の口コミで待ち時間や乗船の流れが分かります。運航は当日に船会社へ確認してください。"
+      ],
+      "ko": [
+        "달아항 여객선 선착장",
+        "산양읍의 작은 여객 항구에서 어선을 보고 연대도와 만지도로 가는 배를 탈 수 있습니다.",
+        "달아항 배편 문의 · 055-643-3363",
+        "배는 당일 운항표와 해상 상황에 따라 다닙니다.",
+        "항로와 승객 구분에 따라 요금이 다릅니다. 표를 살 때 돌아오는 편도 확인하세요.",
+        "산양읍 미남리 822-12로 가서 물가의 달아항 매표 및 대기 안내를 찾습니다.",
+        "항구 입구 → 운항표 확인 → 대기 구역에서 항구 보기 → 안내에 따라 승선하거나 육지로 돌아가기",
+        "공용 대기 구역에서 뱃머리와 양쪽 숲 비탈을 함께 담아 보세요.",
+        "이른 배를 타려면 산양읍에 묵고 돌아오는 항구를 미리 확인하세요.",
+        "후기에서 대기와 승선 경험을 보고, 운항 여부는 당일 선사에 확인하세요."
+      ]
+    }
+  },
+  {
+    "slug": "tongyeong-civic-cultural-centre",
+    "ko": "통영시 시민문화회관",
+    "address": "경상남도 통영시 남망공원길 29",
+    "photo": "/gallery/tongyeong/tongyeong-civic-cultural-centre.webp",
+    "credit": "https://access.visitkorea.or.kr/ms/detail.do?cotId=37151e4d-9f5c-4cb0-9af4-d93a9cdbc8f4",
+    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=37151e4d-9f5c-4cb0-9af4-d93a9cdbc8f4",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营市民文化会馆",
+        "从东湖洞沿南望公园街上坡，在会馆看展或听演出，再接南望山的港景。",
+        "市民文化会馆 · 055-650-4560",
+        "开放时间随展演日程。",
+        "按活动公告购票；展览与演出分别查询。",
+        "到南望公园街 29 号，沿坡道到会馆正门，核对门厅的活动指示。",
+        "沿道路上坡 → 会馆前广场 → 按票面去剧场或展厅 → 返回港口",
+        "从前广场斜拍阶梯、楼体和山坡，留出入场队列空间。",
+        "住旧城港边可步行到会馆，回程留意坡道。",
+        "读评价时区分大剧场、小剧场和户外广场。"
+      ],
+      "en": [
+        "Tongyeong Civic Cultural Centre",
+        "Walk up Nammanggongwon-gil from Dongho-dong for a show or exhibition, then look across the harbour from Nammangsan.",
+        "Civic Cultural Centre · 055-650-4560",
+        "Opening follows the performance and exhibition schedule.",
+        "See the event listing for separate show or exhibition tickets.",
+        "Go to 29 Nammanggongwon-gil. Follow the hill road to the main entrance and read the lobby's event directions.",
+        "Walk up the road → entrance plaza → follow your ticket to the theatre or gallery → return towards the harbour",
+        "Frame the stairs, building and slope diagonally from the plaza. Leave space for entrance queues.",
+        "Stay by the old-town harbour for a walkable visit and expect the hill on the way back down.",
+        "Distinguish reviews of the large theatre, small theatre and outdoor plaza."
+      ],
+      "ja": [
+        "統営市民文化会館",
+        "東湖洞から南望公園ギルの坂を上り、会館で展示や公演を楽しみ、南望山から港を眺めます。",
+        "市民文化会館 · 055-650-4560",
+        "開館時間は公演・展示の日程によります。",
+        "公演や展示の入場券は各イベントの案内をご覧ください。",
+        "南望公園ギル29番地へ。坂道から会館正面入口を目指し、ロビーの催し案内を確認します。",
+        "坂道を上る → 正面広場 → チケットに従い劇場や展示室へ → 港へ戻る",
+        "正面広場から階段と建物、斜面を斜めに撮影。入場待ちの列を妨げないようにしましょう。",
+        "旧市街の港近くに泊まれば徒歩で訪ねられます。帰りの坂道にもご注意ください。",
+        "口コミは大劇場、小劇場、屋外広場を区別して読みましょう。"
+      ],
+      "ko": [
+        "통영시민문화회관",
+        "동호동에서 남망공원길 오르막을 올라 공연과 전시를 보고 남망산에서 항구를 내려다보세요.",
+        "시민문화회관 · 055-650-4560",
+        "공연과 전시 일정에 따라 개방합니다.",
+        "해당 공연과 전시의 행사별 관람료를 확인하세요.",
+        "남망공원길 29로 가서 오르막을 따라 회관 정문에 도착한 뒤 현관의 행사 안내를 확인합니다.",
+        "도로 오르막 → 회관 앞 광장 → 표에 적힌 극장이나 전시실 → 항구 방향으로 돌아가기",
+        "광장에서 계단과 건물, 산비탈을 비스듬히 담고 관객 대기 줄을 비워 주세요.",
+        "구도심 항구 쪽 숙소에서 걸어갈 수 있습니다. 돌아올 때는 내리막에 주의하세요.",
+        "대극장과 소극장, 야외 광장 후기를 구분해서 읽어 보세요."
+      ]
+    }
+  },
+  {
     "slug": "traditional-craft-hall",
     "ko": "통영전통공예관",
     "address": "경상남도 통영시 도남로 281",
@@ -1728,7 +2216,10 @@ export const nearbyGroups = [
       "yi-sun-sin-park",
       "seoho-market",
       "cheongma-literature-museum",
-      "tongyeong-city-museum"
+      "tongyeong-city-museum",
+      "isang-yun-memorial",
+      "hansan-battle-square",
+      "tongyeong-civic-cultural-centre"
     ]
   },
   {
@@ -1750,7 +2241,11 @@ export const nearbyGroups = [
       "traditional-craft-hall",
       "tongyeong-concert-hall",
       "yonghwasa-temple",
-      "fisheries-science-museum"
+      "fisheries-science-museum",
+      "donam-breakwater-lighthouse",
+      "triathlon-square",
+      "tongyeong-marine-sports-centre",
+      "dara-ferry-port"
     ]
   },
   {
@@ -1782,7 +2277,8 @@ export const nearbyGroups = [
     "slugs": [
       "ottchil-art-museum",
       "sejahtera-forest",
-      "tongyeong-ecological-forest"
+      "tongyeong-ecological-forest",
+      "tongyeong-hyanggyo"
     ]
   }
 ];

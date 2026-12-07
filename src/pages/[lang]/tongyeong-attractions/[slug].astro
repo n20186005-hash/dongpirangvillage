@@ -178,7 +178,7 @@ const breadcrumbs = {
       <section id="photo-spots">
         <h2 class="font-display text-2xl font-semibold mb-3">{editorial.spots}</h2>
         <p class="leading-relaxed">{photoSpot}</p>
-        <p class="leading-relaxed mt-2">{photos}</p>
+        {photos !== photoSpot && <p class="leading-relaxed mt-2">{photos}</p>}
       </section>
       <section id="where-to-stay">
         <h2 class="font-display text-2xl font-semibold mb-3">{copy.stay}</h2>

@@ -3,6 +3,150 @@ import type { NearbyLanguage } from './nearby';
 type Localized<T> = Record<NearbyLanguage, T>;
 
 export const nearbyEditorial: Record<string, Localized<[history: string, photoSpot: string]>> = {
+  "isang-yun-memorial": {
+    "zh": [
+      "这里在尹伊桑故居旁，柏林时期的乐器及个人物件让作曲家的旅居经历具体可见。",
+      "从坡地广场斜拍展馆外观；室内拍摄遵守馆内标识。"
+    ],
+    "en": [
+      "The site adjoins Yun's birthplace. Instruments and personal belongings from his Berlin years connect the composer to the places where he lived and worked.",
+      "Frame the hall from the sloping plaza. Follow the posted rules for indoor photography."
+    ],
+    "ja": [
+      "生家に隣接した施設です。楽器やベルリン時代の遺品に、作曲家が暮らし制作した環境が伝わります。",
+      "傾斜広場から記念館の外観を斜めに撮れます。館内では撮影表示に従ってください。"
+    ],
+    "ko": [
+      "생가 옆에 조성된 시설입니다. 베를린 시절에 쓰던 물건과 악기를 보며 작곡가가 살고 작업했던 환경을 떠올릴 수 있습니다.",
+      "경사광장에서 기념관 외관을 비스듬히 찍고 실내 촬영 표지를 따르세요."
+    ]
+  },
+  "donam-breakwater-lighthouse": {
+    "zh": [
+      "灯塔最早于 1986 年点亮，柱列式外形让它兼有航标和港口建筑的辨识度。",
+      "站在港内一侧，用长焦把灯塔和对岸山脊压进同一画面。"
+    ],
+    "en": [
+      "First lit in 1986, the lighthouse has a columned design that gives the navigation marker a distinctive harbour profile.",
+      "Use a longer lens from inside the harbour to frame the light against the opposite ridge."
+    ],
+    "ja": [
+      "1986年に初点灯。柱が並ぶ外観が港から見ても目を引く航路標識です。",
+      "港の内側から望遠で、灯台と対岸の稜線を重ねて撮れます。"
+    ],
+    "ko": [
+      "1986년에 처음 불을 밝혔습니다. 기둥이 나란히 솟은 형태라 항구 안쪽에서도 한눈에 알아볼 수 있습니다.",
+      "항 안쪽에서 망원으로 등대와 건너편 능선을 함께 담으세요."
+    ]
+  },
+  "triathlon-square": {
+    "zh": [
+      "广场以铁人三项比赛用途兴建。宽阔的铺装让赛事集结与日常滨水活动共存。",
+      "站在广场陆侧，把铺地、船桅与山坡分成前中后三层。"
+    ],
+    "en": [
+      "Built for triathlon events, the plaza's broad paving serves race assembly and everyday waterfront use.",
+      "From the landward side, use paving, masts and hillside as foreground, middle ground and background."
+    ],
+    "ja": [
+      "トライアスロン大会のため整備された広場です。広い舗装面は大会の集合にも日常の散歩にも使われます。",
+      "陸側から舗装、マスト、山の斜面を手前・中央・奥に重ねて撮れます。"
+    ],
+    "ko": [
+      "철인 3종 경기를 위해 조성된 광장으로, 넓은 포장 공간을 대회 집결과 일상 산책에 함께 씁니다.",
+      "육지 쪽에서 바닥 포장과 돛대, 산비탈이 세 겹으로 보이게 담아 보세요."
+    ]
+  },
+  "tongyeong-hyanggyo": {
+    "zh": [
+      "乡校承担地方教育与祭礼。门楼、讲学空间和祭祀空间的顺序反映出这两种用途。",
+      "站在公共道路宽处斜拍门柱和屋脊，给车辆留通道。"
+    ],
+    "en": [
+      "Hyanggyo combined local education and ritual. The progression from gate to teaching and ceremonial space reflects those roles.",
+      "Use a wide spot on the public road to frame the pillars and roof ridge without blocking traffic."
+    ],
+    "ja": [
+      "郷校は教育と祭礼の場でした。門、講学施設、祭祀施設へと続く配置に二つの役割が表れています。",
+      "車の通行を妨げないよう、道の広い所から柱と棟を斜めに撮影しましょう。"
+    ],
+    "ko": [
+      "향교는 지역 교육과 제례를 함께 맡았습니다. 문과 강학 공간, 제례 공간이 이어지는 배치에서 두 역할을 읽을 수 있습니다.",
+      "공용 도로가 넓어지는 곳에서 기둥과 지붕선을 비스듬히 담으세요."
+    ]
+  },
+  "hansan-battle-square": {
+    "zh": [
+      "广场纪念闲山岛海战胜利，亦作为统营闲山大捷庆典的活动场地。",
+      "从铺地边缘斜拍雕塑，避开临时舞台和进出车辆。"
+    ],
+    "en": [
+      "The square commemorates the victory at Hansan Island and serves as a venue for the Tongyeong Hansan Battle Festival.",
+      "Frame the sculpture diagonally from the edge of the paving, leaving clear of temporary stages and vehicle access."
+    ],
+    "ja": [
+      "閑山島の海戦での勝利を記念する広場で、統営閑山大捷祭の会場にもなります。",
+      "舗装面の端から斜めに記念像を撮影。仮設舞台や車の出入口は避けましょう。"
+    ],
+    "ko": [
+      "한산도 해전의 승리를 기리고 통영한산대첩축제 행사장으로도 쓰이는 광장입니다.",
+      "포장 가장자리에서 조형물을 비스듬히 찍되 임시 무대와 차량 출입구를 비워 주세요."
+    ]
+  },
+  "tongyeong-marine-sports-centre": {
+    "zh": [
+      "艇库、帆船协会办公空间和水边设施集中在这里，让训练与港湾观光使用同一海岸。",
+      "从开放步道拍码头和桅杆，给出入水设施留空间。"
+    ],
+    "en": [
+      "The site brings a boat store, sailing association offices and launch facilities together, supporting training as well as sightseeing.",
+      "Photograph the marina and masts from the open walkway and keep boat access clear."
+    ],
+    "ja": [
+      "艇庫とヨット協会の事務所、発着設備が集まり、練習と観光に使われています。",
+      "公開の歩道から桟橋とマストを撮影し、船の出入口は空けておきましょう。"
+    ],
+    "ko": [
+      "정고장과 요트협회 사무실, 선박 출입 시설이 있어 훈련과 항구 관광이 한 해안에서 이루어집니다.",
+      "공개 보행로에서 선착장과 돛대를 담고 보트 출입 구역을 비워 주세요."
+    ]
+  },
+  "dara-ferry-port": {
+    "zh": [
+      "达牙港服务山阳邑外侧多处离岛。港区的工作节奏以靠泊、补给和岛上居民往返为主。",
+      "从公共候船区取景，把船首与两侧绿坡纳入画面。"
+    ],
+    "en": [
+      "Dara Port serves several islands off Sanyang-eup. Berthing, supplies and regular island travel shape the harbour's daily activity.",
+      "From the public waiting area, frame the boat bows between the wooded slopes."
+    ],
+    "ja": [
+      "達牙港は山陽邑沖の島々を結び、接岸や物資の運搬、住民の往来を支える港です。",
+      "公共の待合エリアから船首と両側の緑の斜面を撮影できます。"
+    ],
+    "ko": [
+      "달아항은 산양읍 바깥의 섬들을 잇습니다. 접안과 물자 운송, 주민들의 오가는 길이 항구의 일상을 이룹니다.",
+      "공용 대기 구역에서 뱃머리와 양쪽 숲 비탈을 함께 담아 보세요."
+    ]
+  },
+  "tongyeong-civic-cultural-centre": {
+    "zh": [
+      "会馆于 1997 年建成，设大小剧场与展厅，依南望山坡而建，与同一山坡上的夜间灯光步道分属不同场地。",
+      "从前广场斜拍阶梯、楼体和山坡，留出入场队列空间。"
+    ],
+    "en": [
+      "Built in 1997, the centre occupies the Nammangsan slope with two performance halls and exhibition rooms. The night light trail on the hillside has its own operation.",
+      "Frame the stairs, building and slope diagonally from the plaza. Leave space for entrance queues."
+    ],
+    "ja": [
+      "1997年に開館し、南望山の斜面に大小の劇場と展示室を備えています。同じ斜面の夜間ライトアップ散策路は別の企画です。",
+      "正面広場から階段と建物、斜面を斜めに撮影。入場待ちの列を妨げないようにしましょう。"
+    ],
+    "ko": [
+      "1997년에 건립되어 남망산 비탈에 대극장과 소극장, 전시실을 갖췄습니다. 같은 산에 있는 야간 조명 산책 코스와는 별도로 운영됩니다.",
+      "광장에서 계단과 건물, 산비탈을 비스듬히 담고 관객 대기 줄을 비워 주세요."
+    ]
+  },
   "traditional-craft-hall": {
     "zh": [
       "统营的螺钿工艺以鲍鱼、海螺等贝壳制成薄片，在深色漆面上拼出纹样。馆内也介绍统制营十二工房，适合把海港物产和手艺的分工联系起来。",
@@ -638,6 +782,78 @@ export const nearbyEditorial: Record<string, Localized<[history: string, photoSp
 type Management = { body: Localized<string>; source: string };
 
 export const nearbyManagement: Partial<Record<string, Management>> = {
+  "isang-yun-memorial": {
+    "source": "https://timf.org/kr/sub/ticket/guide.asp",
+    "body": {
+      "zh": "统营国际音乐财团发布纪念馆及相关演出的参观资讯。",
+      "en": "The Tongyeong International Music Foundation publishes visitor information for the hall and its performances.",
+      "ja": "統営国際音楽財団が記念館の利用案内や関連公演の情報を掲載しています。",
+      "ko": "통영국제음악재단이 기념관 관람과 관련 공연 정보를 안내합니다."
+    }
+  },
+  "donam-breakwater-lighthouse": {
+    "source": "https://festival.ttpk.co.kr/places/1107065",
+    "body": {
+      "zh": "航标咨询由马山地方海洋水产厅航路标志科受理。",
+      "en": "The Masan Regional Office of Oceans and Fisheries handles navigation-aid enquiries.",
+      "ja": "航路標識については馬山地方海洋水産庁の航路標識課が案内します。",
+      "ko": "항로표지 관련 문의는 마산지방해양수산청 항로표지과에서 받습니다."
+    }
+  },
+  "triathlon-square": {
+    "source": "https://festival.ttpk.co.kr/places/2763808",
+    "body": {
+      "zh": "场地参观与活动咨询可拨旅游资料所列的广场电话。",
+      "en": "Use the square's visitor information number for site and event enquiries.",
+      "ja": "広場やイベントについては観光案内に掲載された電話番号へ問い合わせできます。",
+      "ko": "시설 이용과 행사 관련 문의는 관광 안내의 광장 연락처에서 받습니다."
+    }
+  },
+  "tongyeong-hyanggyo": {
+    "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2113802180000",
+    "body": {
+      "zh": "统营乡校列为庆尚南道有形文化遗产；参观以院门告示为准。",
+      "en": "The school is a Gyeongsangnam-do tangible heritage site. Follow the notice at the gate for courtyard access.",
+      "ja": "慶尚南道の有形文化遺産です。境内の見学は門の案内に従ってください。",
+      "ko": "경상남도 유형문화유산입니다. 마당 관람은 입구 게시를 따릅니다."
+    }
+  },
+  "hansan-battle-square": {
+    "source": "https://www.hansanf.org/intro/loc.php",
+    "body": {
+      "zh": "庆典主办方发布广场活动和停车信息；平日沿公共步行区参观。",
+      "en": "The festival organiser publishes event and parking information for the square. Use the public pedestrian area on ordinary days.",
+      "ja": "祭りの主催者が広場の行事と駐車情報を案内します。通常日は公共の歩行エリアを利用してください。",
+      "ko": "축제 주최 측이 이 광장의 행사와 주차 정보를 안내합니다. 평소에는 공용 보행 구역을 이용하세요."
+    }
+  },
+  "tongyeong-marine-sports-centre": {
+    "source": "https://corp.ttdc.kr/sports/sports01_6.aspx",
+    "body": {
+      "zh": "统营观光开发公社发布中心设施资料；海上活动由对应服务方安排。",
+      "en": "Tongyeong Tourism Development Corporation publishes the facility details. Individual providers arrange their sea activities.",
+      "ja": "統営観光開発公社が施設情報を掲載し、個々の体験は各事業者が運営します。",
+      "ko": "통영관광개발공사가 시설 정보를 안내하고, 해상 체험은 해당 운영사가 진행합니다."
+    }
+  },
+  "dara-ferry-port": {
+    "source": "https://badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID112076&lang=ko",
+    "body": {
+      "zh": "码头的班次、售票和登船规则由该班船务人员解释。",
+      "en": "Ferry staff advise on ticketing, sailings and boarding for the relevant departure.",
+      "ja": "発券、運航時刻、乗船方法は利用する便の係員が案内します。",
+      "ko": "이용하는 배편의 관계자가 운항, 매표와 승선 방법을 안내합니다."
+    }
+  },
+  "tongyeong-civic-cultural-centre": {
+    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=37151e4d-9f5c-4cb0-9af4-d93a9cdbc8f4",
+    "body": {
+      "zh": "会馆受理剧场与展厅的参观咨询；展演与票务按当日活动组织。",
+      "en": "The centre handles theatre and gallery enquiries. Follow the programme listing for admission and ticketing.",
+      "ja": "会館は劇場と展示室の利用案内を担当します。入場と発券は当日の催しごとに確認できます。",
+      "ko": "회관이 극장과 전시실 이용을 안내합니다. 입장과 발권은 행사별 공지를 확인하세요."
+    }
+  },
   "traditional-craft-hall": {
     "source": "https://www.gne.go.kr/e-nanumi/user/bbs/BD_selectBbs.do?q_bbsDocNo=3571&q_bbsSn=1103",
     "body": {

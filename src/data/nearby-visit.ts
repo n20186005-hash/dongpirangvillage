@@ -1,6 +1,150 @@
 import type { NearbyLanguage } from './nearby';
 
 export const placeFaq: Record<string, Record<NearbyLanguage, [question: string, answer: string]>> = {
+  "isang-yun-memorial": {
+    "zh": [
+      "周一还能参观吗？",
+      "周一可走户外公园；想看室内展览，请安排其他日期。"
+    ],
+    "en": [
+      "Can I visit on Monday?",
+      "Visit the outdoor park on Monday. Plan a different day to see the exhibition."
+    ],
+    "ja": [
+      "月曜日にも訪ねられますか？",
+      "屋外の公園には入れます。館内展示は月曜以外にご覧ください。"
+    ],
+    "ko": [
+      "월요일에도 방문할 수 있나요?",
+      "야외 공원은 둘러볼 수 있습니다. 실내 전시를 보려면 월요일을 피하세요."
+    ]
+  },
+  "donam-breakwater-lighthouse": {
+    "zh": [
+      "风大时还值得去吗？",
+      "可以从港岸看灯塔轮廓。遇管制时留在岸边公共步行区。"
+    ],
+    "en": [
+      "Is it worth visiting when it is windy?",
+      "Yes. View the outline from the shore and stay on the public waterfront path when access is restricted."
+    ],
+    "ja": [
+      "風の強い日でも楽しめますか？",
+      "岸から灯台の輪郭を見られます。通行制限時は港沿いの公共歩道から眺めてください。"
+    ],
+    "ko": [
+      "바람이 강한 날에도 볼 만한가요?",
+      "육지에서 등대 윤곽을 볼 수 있습니다. 통제 중에는 공용 해안 보행로에 머무르세요."
+    ]
+  },
+  "triathlon-square": {
+    "zh": [
+      "可以推婴儿车逛吗？",
+      "可从陆侧入口走平坦铺地；赛事期间避开围栏和集结区。"
+    ],
+    "en": [
+      "Is it suitable for a pushchair?",
+      "Use the level paved approach from the landward side. Steer clear of barriers and assembly areas on race days."
+    ],
+    "ja": [
+      "ベビーカーで歩けますか？",
+      "陸側から平らな舗装路を利用できます。大会時は柵や集合場所を避けましょう。"
+    ],
+    "ko": [
+      "유모차로 걸을 수 있나요?",
+      "육지 쪽의 평탄한 포장길을 이용하세요. 대회가 열릴 때는 펜스와 집결 장소를 피해 이동하세요."
+    ]
+  },
+  "tongyeong-hyanggyo": {
+    "zh": [
+      "遇到院门关闭怎么办？",
+      "在道路一侧看门额和屋脊；遇祭礼布置时保持入口畅通。"
+    ],
+    "en": [
+      "What if the gate is shut?",
+      "Read the signboard and look at the roofline from the street. Keep the gate clear when preparations for a ceremony are under way."
+    ],
+    "ja": [
+      "門が閉じていたらどうすればよいですか？",
+      "公道から扁額や屋根を見学しましょう。祭礼準備中は入口を空けてください。"
+    ],
+    "ko": [
+      "문이 닫혀 있으면 어떻게 하나요?",
+      "길에서 현판과 지붕선을 살펴보세요. 제례 준비 중에는 입구를 비워 둡니다."
+    ]
+  },
+  "hansan-battle-square": {
+    "zh": [
+      "这里和江邱安文化广场是同一个活动地点吗？",
+      "主办方将两处分别列出。去闲山大捷广场请使用统营海岸路 267 号。"
+    ],
+    "en": [
+      "Is it the same event site as Gangguan Culture Plaza?",
+      "The organiser lists them as separate venues. For Hansan Battle Square, use 267 Tongyeonghaean-ro."
+    ],
+    "ja": [
+      "江邱安文化広場と同じ会場ですか？",
+      "主催者の案内では別会場です。閑山大捷広場へは統営海岸路267番地を目指してください。"
+    ],
+    "ko": [
+      "강구안 문화마당과 같은 행사장인가요?",
+      "주최 측 안내에 두 장소가 따로 표시됩니다. 한산대첩광장은 통영해안로 267로 찾아가세요."
+    ]
+  },
+  "tongyeong-marine-sports-centre": {
+    "zh": [
+      "到中心后可以直接到任意码头上船吗？",
+      "到预约提供的集合点签到，由工作人员带到本班次的登船位置。"
+    ],
+    "en": [
+      "Can I board from any pier here?",
+      "Check in at the meeting point in your booking. Staff will direct you to the berth for your departure."
+    ],
+    "ja": [
+      "どの桟橋からでも乗船できますか？",
+      "予約に記載された集合場所で受付し、係員に指定された乗船場所へ進んでください。"
+    ],
+    "ko": [
+      "아무 선착장에서나 바로 탈 수 있나요?",
+      "예약 안내에 적힌 장소에서 먼저 접수하세요. 직원이 해당 편의 승선 위치를 안내합니다."
+    ]
+  },
+  "dara-ferry-port": {
+    "zh": [
+      "去达牙公园拍日落，导航可以共用吗？",
+      "搭船用达牙港码头，拍日落用达牙公园。两处是不同的到达点。"
+    ],
+    "en": [
+      "Should I use the same map pin for Dara Park at sunset?",
+      "Use Dara Port for the ferry and Dara Park for sunset. They are separate destinations."
+    ],
+    "ja": [
+      "夕日を見に達牙公園へ行くときも同じ地図ですか？",
+      "船に乗る場合は達牙港、夕日を見る場合は達牙公園を目的地に設定してください。"
+    ],
+    "ko": [
+      "일몰을 보러 달아공원에 갈 때도 같은 곳으로 가나요?",
+      "배를 탈 때는 달아항, 일몰은 달아공원을 목적지로 잡으세요. 도착 지점이 다릅니다."
+    ]
+  },
+  "tongyeong-civic-cultural-centre": {
+    "zh": [
+      "音乐厅、灯光夜游和这个会馆是同一张票吗？",
+      "按活动分别买票。会馆、道南洞国际音乐厅与 DPIRANG 是各自独立的场地或项目。"
+    ],
+    "en": [
+      "Does one ticket cover the concert hall, the night light trail and this centre?",
+      "Book each activity separately. The cultural centre, the concert hall in Donam-dong and DPIRANG have separate programmes."
+    ],
+    "ja": [
+      "音楽堂、夜のライトアップと市民文化会館は共通券ですか？",
+      "市民文化会館、道南洞の国際音楽堂、DPIRANGはそれぞれの催しごとにチケットを手配してください。"
+    ],
+    "ko": [
+      "음악당과 야간 조명 코스까지 같은 표로 이용하나요?",
+      "시민문화회관, 도남동 통영국제음악당, 디피랑은 프로그램별로 각각 예매합니다."
+    ]
+  },
   "traditional-craft-hall": {
     "zh": [
       "有时间只细看一种工艺，选什么？",
@@ -743,6 +887,14 @@ export const visitLabels = {
 type PlaceType = 'harbour' | 'culture' | 'outdoors' | 'experienceType' | 'islands';
 
 export const placeTypes: Record<string, PlaceType> = {
+  'isang-yun-memorial': 'culture',
+  'donam-breakwater-lighthouse': 'harbour',
+  'triathlon-square': 'outdoors',
+  'tongyeong-hyanggyo': 'culture',
+  'hansan-battle-square': 'outdoors',
+  'tongyeong-marine-sports-centre': 'experienceType',
+  'dara-ferry-port': 'harbour',
+  'tongyeong-civic-cultural-centre': 'culture',
   'traditional-craft-hall': 'culture',
   'tongyeong-concert-hall': 'culture',
   'yonghwasa-temple': 'culture',
