@@ -1,5 +1,249 @@
 export const additionalNearbyPlaces = [
   {
+    "slug": "traditional-craft-hall",
+    "ko": "통영전통공예관",
+    "address": "경상남도 통영시 도남로 281",
+    "photo": "/gallery/tongyeong/traditional-craft-hall.webp",
+    "credit": "https://www.ktourmap.com/spotDetails.jsp?contentId=132612",
+    "source": "https://www.gne.go.kr/e-nanumi/user/bbs/BD_selectBbs.do?q_bbsDocNo=3571&q_bbsSn=1103",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营传统工艺馆",
+        "在道南港边看螺钿漆器、统营扇和小木家具。把展品放在一起看，更容易分辨贝壳镶嵌、扇骨与木作各自的工序。",
+        "统营传统工艺馆 · +82 55-645-3266",
+        "夏季 09:30–17:30，冬季 09:00–17:00。春节、中秋及劳动节休馆，节日期间可先致电。",
+        "选购工艺品按标价付款。体验项目和费用请向馆方询问。",
+        "到道南路 281 号，从橙色屋顶下的正门进入。从道南港滨水步道回到道南路即可步行到馆。",
+        "正门入馆 → 对照螺钿漆面和木胎 → 看扇骨与木工展品 → 回到道南港滨水步道",
+        "在正门前的广场拍入口招牌和橙色屋顶，室内先询问能否拍照。",
+        "住道南洞便于串联工艺馆和音乐厅。",
+        "查看地图评价里的近期展陈照片和手作体验。"
+      ],
+      "en": [
+        "Tongyeong Traditional Craft Hall",
+        "By Donam Harbour, compare mother-of-pearl lacquerware, local fans and small wooden furnishings. Side by side, the pieces make it easier to distinguish shell inlay, fan ribs and joinery.",
+        "Traditional Craft Hall · +82 55-645-3266",
+        "Summer 09:30–17:30; winter 09:00–17:00. Closed for Seollal, Chuseok and Labour Day. Call ahead around holidays.",
+        "Crafts are priced individually. Ask the hall about workshop availability and fees.",
+        "Walk from the Donam waterfront to 281 Donam-ro. Enter under the orange roof facing the forecourt.",
+        "Enter from the forecourt → compare lacquer finish and wooden bases → examine fans and woodwork → return to the Donam waterfront",
+        "Frame the sign and orange roof from the forecourt. Ask before photographing indoors.",
+        "Stay in Donam-dong to pair the hall with the concert venue.",
+        "Use the map reviews for recent display photos and workshop experiences."
+      ],
+      "ja": [
+        "統営伝統工芸館",
+        "道南港のそばで螺鈿漆器、統営の扇や小型の木工家具を見比べます。貝の象嵌、扇の骨、木組みの違いを近くで観察できます。",
+        "統営伝統工芸館 · +82 55-645-3266",
+        "夏季 09:30～17:30、冬季 09:00～17:00。旧正月・秋夕・勤労者の日は休館。祝日前後は電話で確認できます。",
+        "工芸品は商品ごとの価格です。体験の実施日や料金は工芸館へお問い合わせください。",
+        "道南港の遊歩道から道南路281番地へ。前庭に面したオレンジ色の屋根の下に正面入口があります。",
+        "前庭から入館 → 漆面と木地を見比べる → 扇と木工品を見る → 道南港の遊歩道へ戻る",
+        "前庭から看板とオレンジ色の屋根を一緒に撮れます。館内撮影は先にお尋ねください。",
+        "道南洞に泊まると、工芸館と音楽堂を回りやすくなります。",
+        "地図の口コミで最近の展示写真や工芸体験の感想を確認できます。"
+      ],
+      "ko": [
+        "통영전통공예관",
+        "도남항 옆에서 나전칠기, 통영 부채와 소반을 비교해 보세요. 나전 문양과 부챗살, 짜맞춤을 한자리에서 살펴볼 수 있습니다.",
+        "통영전통공예관 · 055-645-3266",
+        "하절기 09:30~17:30, 동절기 09:00~17:00. 설·추석과 근로자의 날에 쉽니다. 명절 전후에는 전화로 확인하세요.",
+        "공예품은 표시된 가격으로 구매할 수 있습니다. 체험 일정과 요금은 공예관에 문의하세요.",
+        "도남항 산책로에서 도남로 281로 이동합니다. 앞마당에서 주황색 지붕 아래 정문으로 들어가세요.",
+        "앞마당에서 입장 → 나전칠기 표면과 목재 바탕 비교 → 부채와 목공예 관람 → 도남항 산책로로 돌아가기",
+        "앞마당에서 주황색 지붕과 간판을 함께 담고, 실내 촬영은 먼저 문의하세요.",
+        "도남동에 묵으면 공예관과 음악당을 한 번에 둘러보기 편합니다.",
+        "지도 후기에서 최근 전시 사진과 공예 체험 이야기를 살펴보세요."
+      ]
+    }
+  },
+  {
+    "slug": "tongyeong-concert-hall",
+    "ko": "통영국제음악당",
+    "address": "경상남도 통영시 큰발개1길 38",
+    "photo": "/gallery/tongyeong/tongyeong-concert-hall.webp",
+    "credit": "https://tripdamoa.co.kr/domestic/place/2638512",
+    "source": "https://timf.org/kr/sub/timf/map_01.asp",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营国际音乐厅",
+        "在道南洞半岛尽头看临海建筑，或挑一场音乐会走进主厅。广场上能同时看清挑出的屋顶、玻璃幕墙和海面。",
+        "统营国际音乐财团 · +82 55-650-0400",
+        "厅内随演出安排开放。入场时间以节目及票务页面为准。",
+        "票价按场次和座席公布，经统营国际音乐财团购票。",
+        "到大钵介一街 38 号，从临街入口进入音乐厅广场。看演出时按票面区分主音乐厅和黑盒剧场。",
+        "广场看建筑 → 走到公共海景一侧 → 按票面到对应剧场入口",
+        "从广场斜拍玻璃墙与悬挑屋顶；演出拍摄遵循节目规定。",
+        "晚场结束后回程方便的话，可选道南洞住宿。",
+        "对照当前节目表查看评价里的座位视角和散场交通。"
+      ],
+      "en": [
+        "Tongyeong Concert Hall",
+        "See the waterfront architecture at the tip of Donam-dong or choose a concert in the main hall. The plaza gives you a clear view of the projecting roof, glass facade and sea.",
+        "Tongyeong International Music Foundation · +82 55-650-0400",
+        "Auditoriums open according to the performance schedule. Check the event listing for admission times.",
+        "Prices vary by performance and seat. Book through the Tongyeong International Music Foundation.",
+        "Go to 38 Keunbalgae 1-gil and enter the plaza from the road. Check whether your ticket is for the Concert Hall or Black Box.",
+        "See the building from the plaza → walk to the public seaward side → follow your ticket to the correct auditorium",
+        "Shoot across the plaza to frame the glass facade and projecting roof. Follow the event's photography rules during performances.",
+        "Choose Donam-dong lodging for an easier return after an evening performance.",
+        "Check visitor reports for seat views and transport after concerts alongside the current programme."
+      ],
+      "ja": [
+        "統営国際音楽堂",
+        "道南洞の岬の先で海辺の建築を眺め、演奏会に合わせてホールへ。広場からは張り出した屋根、ガラスの外壁と海を一度に見渡せます。",
+        "統営国際音楽財団 · +82 55-650-0400",
+        "ホール内は公演日程に合わせて開場します。開場時刻は各公演の案内をご覧ください。",
+        "公演と席種で異なります。統営国際音楽財団で購入できます。",
+        "クンバルゲ1ギル38番地へ。道路側から広場に入り、チケットに記載されたコンサートホールまたはブラックボックスに向かいます。",
+        "広場から建物を見る → 海側の公開エリアへ → チケットに記載された会場入口に向かう",
+        "広場の斜め方向からガラスの外壁と屋根を撮影。公演中はイベントごとの撮影ルールに従いましょう。",
+        "夜公演の後は道南洞周辺に泊まると戻りやすくなります。",
+        "最新の公演情報と合わせて、口コミで座席からの見え方や終演後の交通を確認できます。"
+      ],
+      "ko": [
+        "통영국제음악당",
+        "도남동 곶 끝에서 해안 건축을 보고, 공연 일정에 맞춰 객석에 들어가 보세요. 광장에서 돌출된 지붕과 유리 외벽, 바다를 한눈에 볼 수 있습니다.",
+        "통영국제음악재단 · 055-650-0400",
+        "공연장 내부는 공연 일정에 맞춰 개방합니다. 입장 시간은 공연별 안내를 확인하세요.",
+        "공연과 좌석에 따라 다릅니다. 통영국제음악재단에서 예매할 수 있습니다.",
+        "큰발개1길 38로 찾아가 도로 쪽에서 광장으로 들어갑니다. 표에 적힌 콘서트홀 또는 블랙박스 입구로 가세요.",
+        "광장에서 외관 보기 → 바다 쪽 공개 공간 걷기 → 표에 적힌 공연장 입구로 이동",
+        "광장 모서리에서 지붕과 유리 외벽을 비스듬히 담고, 공연 중에는 해당 공연의 촬영 규정을 따르세요.",
+        "저녁 공연 뒤에는 도남동 주변 숙소로 돌아가기 편합니다.",
+        "공연 일정과 함께 좌석 시야와 공연 뒤 교통에 관한 후기를 살펴보세요."
+      ]
+    }
+  },
+  {
+    "slug": "yonghwasa-temple",
+    "ko": "미륵산 용화사",
+    "address": "경상남도 통영시 봉수로 107-82",
+    "photo": "/gallery/tongyeong/yonghwasa-temple.webp",
+    "credit": "https://ncms.nculture.org/temples-in-korea/story/12706",
+    "source": "https://encykorea.aks.ac.kr/Article/E0039747",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "弥勒山龙华寺",
+        "从凤寿路上坡走到弥勒山林间寺院。由山门进院，在普光殿和龙华殿之间看木构屋檐与山谷地势。",
+        "龙华寺寺务处",
+        "沿开放院路在白天参观，法会期间遵循寺院现场指引。",
+        "沿公共参观路线游览，随喜捐献自愿。",
+        "导航到凤寿路 107-82 号，沿坡道走到龙华寺山门。计划接着爬弥勒山时，从寺院外围的登山指示牌找路。",
+        "从山门上坡 → 在院中看普光殿 → 沿开放步道看龙华殿 → 回山门或接弥勒山步道",
+        "从院边斜拍屋檐和山林，给礼佛者留出通行空间。",
+        "住凤平洞或道南洞，早晨上山可避开午间赶路。",
+        "阅读评价时留意上坡路段和台阶的描述。"
+      ],
+      "en": [
+        "Yonghwasa Temple on Mireuksan",
+        "Walk uphill from Bongsu-ro to the wooded temple grounds. Pass through the entrance and compare the timber eaves and valley setting of Bogwangjeon and Yonghwajeon.",
+        "Yonghwasa temple office",
+        "Visit along the open courtyard paths in daylight. Follow the temple's posted directions during ceremonies.",
+        "Use the public visitor paths. Donations are voluntary.",
+        "Set your map to 107-82 Bongsu-ro, then follow the uphill lane to the temple gate. For Mireuksan, pick up the signed trail outside the temple grounds.",
+        "Walk uphill through the gate → view Bogwangjeon from the courtyard → follow the open path to Yonghwajeon → return to the gate or join the Mireuksan trail",
+        "Photograph the eaves and wooded hillside from the edge of the courtyard, keeping worshippers' routes clear.",
+        "Stay in Bongpyeong-dong or Donam-dong for a morning start up the hill.",
+        "Look through reviews for descriptions of the slope and steps."
+      ],
+      "ja": [
+        "弥勒山 龍華寺",
+        "鳳寿路から坂を上り、弥勒山の森に包まれた寺へ。山門から境内に入り、普光殿と龍華殿の木造の軒や谷に沿った配置を見比べます。",
+        "龍華寺 寺務所",
+        "日中に公開されている境内の道を見学します。法要の際は現地の案内に従ってください。",
+        "公開されている参観路を利用します。お布施は任意です。",
+        "鳳寿路107-82番地を目印に坂を上って山門へ。弥勒山に登る場合は境内の外にある登山道の標識を探してください。",
+        "山門から坂を上る → 中庭から普光殿を見る → 公開通路を通り龍華殿へ → 山門に戻るか弥勒山登山道へ",
+        "境内の端から軒と森を斜めに撮影し、参拝者が通れるようにしましょう。",
+        "午前中に上るなら鳳平洞や道南洞周辺の宿が便利です。",
+        "口コミでは坂道と階段の様子が参考になります。"
+      ],
+      "ko": [
+        "미륵산 용화사",
+        "봉수로에서 오르막을 올라 미륵산 숲속에 자리한 절을 찾아갑니다. 입구를 지나 보광전과 용화전 사이에서 목조 처마와 골짜기의 지형을 살펴보세요.",
+        "용화사 종무소",
+        "낮에 공개된 경내 길을 둘러보세요. 법회 중에는 현장 안내를 따릅니다.",
+        "공개 관람로를 이용합니다. 시주는 자율입니다.",
+        "봉수로 107-82를 목적지로 삼아 절 입구까지 오르막을 올라갑니다. 미륵산을 함께 오를 때는 경내 바깥의 등산로 표지를 확인하세요.",
+        "입구에서 오르막 걷기 → 마당에서 보광전 보기 → 공개 통로를 따라 용화전 보기 → 입구로 돌아오거나 미륵산 등산로로 이동",
+        "마당 가장자리에서 처마와 숲을 함께 담고 예불하러 오는 사람들의 통로를 비워 주세요.",
+        "아침에 오르려면 봉평동이나 도남동에 묵기 편합니다.",
+        "후기에서 경사와 계단에 대한 설명을 살펴보세요."
+      ]
+    }
+  },
+  {
+    "slug": "fisheries-science-museum",
+    "ko": "통영수산과학관",
+    "address": "경상남도 통영시 산양읍 척포길 628-111",
+    "photo": "/gallery/tongyeong/fisheries-science-museum.webp",
+    "credit": "https://muse.ttdc.kr/",
+    "source": "https://muse.ttdc.kr/sub01/sub01_02.aspx",
+    "rating": null,
+    "ratingSource": null,
+    "extraPhoto": null,
+    "copy": {
+      "zh": [
+        "统营水产科学馆",
+        "在山阳邑海边把海洋生物、水产养殖和渔业展品串起来看，再到室外沿海一侧辨认岛屿轮廓。",
+        "统营观光开发公社水产科学馆 · +82 55-646-5704",
+        "09:00–18:00，17:30 停止售票。每周三及春节、中秋当天休馆，周三逢公休日顺延。",
+        "成人 ₩3,000，中小学生 ₩2,000。优惠和免票条件见场馆参观页。",
+        "沿山阳邑尺浦路开往 628-111 号，按水产科学馆指示转入馆区停车场，再步行到售票入口。",
+        "售票后入馆 → 看海洋生物与渔业展品 → 走到开放的室外庭院看海",
+        "在馆舍外临海一侧取景，把海湾和岛影一起纳入画面。",
+        "想慢走山阳邑海岸可住弥勒岛；想兼顾夜间餐饮可住旧城港边。",
+        "查看近期评价中的亲子参观体验及室外海景照片。"
+      ],
+      "en": [
+        "Tongyeong Fisheries Science Museum",
+        "Explore marine life, aquaculture and fishing exhibits on the Sanyang-eup coast, then look for island silhouettes from the seaward edge of the grounds.",
+        "Tongyeong Tourism Development Corporation · +82 55-646-5704",
+        "09:00–18:00; last tickets at 17:30. Closed Wednesdays and on Seollal and Chuseok. When Wednesday is a public holiday, the weekly closure shifts to the following day.",
+        "Adults ₩3,000; primary and secondary pupils ₩2,000. See the museum's visitor page for concessions and exemptions.",
+        "Follow Cheokpo-gil to number 628-111 in Sanyang-eup. Take the signed museum turn to its car park and continue to the ticket entrance on foot.",
+        "Buy tickets and enter → explore marine life and fisheries exhibits → go to the open outdoor grounds to look across the sea",
+        "Frame the bay and island silhouettes from the seaward side of the museum.",
+        "Stay on Mireukdo for more time along the Sanyang-eup coast or by the old-town harbour for evening dining.",
+        "Browse recent visitor reports for family experiences and photos of the view outside."
+      ],
+      "ja": [
+        "統営水産科学館",
+        "山陽邑の海辺で海洋生物、養殖、漁業の展示を見てから、屋外の海側に出て島影を探しましょう。",
+        "統営観光開発公社 水産科学館 · +82 55-646-5704",
+        "09:00～18:00、発券は17:30まで。水曜と旧正月・秋夕の当日は休館。水曜が祝日の場合は翌日が休館です。",
+        "大人 ₩3,000、小・中・高校生 ₩2,000。割引と免除の条件は館の利用案内をご覧ください。",
+        "山陽邑のチョクポギル628-111番地へ。科学館の標識から駐車場に入り、発券入口まで歩きます。",
+        "発券して入館 → 海洋生物と漁業の展示を見る → 屋外の公開スペースから海を眺める",
+        "建物の海側から湾と島影を一緒に撮影できます。",
+        "山陽邑の海岸をゆっくり回るなら弥勒島、夕食の選択肢を広げるなら旧市街の港周辺が便利です。",
+        "最近の口コミで子ども連れの体験や屋外からの海の写真を確認できます。"
+      ],
+      "ko": [
+        "통영수산과학관",
+        "산양읍 바닷가에서 해양 생물과 양식, 어업 전시를 살펴보고 야외마당 바다 쪽에서 섬의 윤곽을 찾아보세요.",
+        "통영관광개발공사 수산과학관 · 055-646-5704",
+        "09:00~18:00, 매표는 17:30까지. 수요일과 설날·추석 당일 휴관하며, 수요일이 공휴일이면 다음 날 쉽니다.",
+        "어른 3,000원, 초·중·고교생 2,000원. 할인과 면제 조건은 과학관 이용안내를 확인하세요.",
+        "산양읍 척포길 628-111로 가서 수산과학관 표지를 따라 주차장으로 진입한 뒤 매표 입구까지 걷습니다.",
+        "매표 후 입장 → 해양 생물과 어업 전시 관람 → 공개된 야외마당에서 바다 보기",
+        "건물 바다 쪽에서 만과 섬의 윤곽을 함께 담아 보세요.",
+        "산양읍 해안을 여유롭게 볼 때는 미륵도에, 저녁 식당을 고르기 편한 곳을 원하면 구도심 항구 주변에 묵으세요.",
+        "최근 후기에서 어린이 동반 관람 경험과 야외 바다 사진을 볼 수 있습니다."
+      ]
+    }
+  },
+  {
     "slug": "tongyeong-cable-car",
     "ko": "통영케이블카",
     "address": "경상남도 통영시 발개로 205",
@@ -1502,7 +1746,11 @@ export const nearbyGroups = [
       "jeon-hyuck-lim-museum",
       "suryuk-beach",
       "samchingi-coastal-path",
-      "pak-kyongni-memorial"
+      "pak-kyongni-memorial",
+      "traditional-craft-hall",
+      "tongyeong-concert-hall",
+      "yonghwasa-temple",
+      "fisheries-science-museum"
     ]
   },
   {

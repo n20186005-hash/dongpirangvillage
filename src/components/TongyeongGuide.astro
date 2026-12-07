@@ -18,6 +18,14 @@ const walkingRouteTitles = {
 };
 const walkingRoute = ['gangguan-port', 'sebyeonggwan-hall', 'seopirang-park', 'chungnyeolsa-shrine']
   .flatMap((slug) => nearbyPlaces.filter((place) => place.slug === slug));
+const mireukdoRouteTitles = {
+  zh: '道南洞工艺与音乐 → 弥勒山龙华寺 → 山阳邑海洋展馆',
+  en: 'Donam crafts and music → Yonghwasa Temple → Sanyang coast',
+  ja: '道南洞の工芸と音楽 → 弥勒山の龍華寺 → 山陽邑の海岸',
+  ko: '도남동 공예와 음악 → 미륵산 용화사 → 산양읍 해안',
+};
+const mireukdoRoute = ['traditional-craft-hall', 'tongyeong-concert-hall', 'yonghwasa-temple', 'fisheries-science-museum']
+  .flatMap((slug) => nearbyPlaces.filter((place) => place.slug === slug));
 const homeHref = `/${lang}/`;
 ---
 
@@ -51,14 +59,19 @@ const homeHref = `/${lang}/`;
     </ol>
 
     <h2 class="font-display text-2xl sm:text-3xl font-semibold mt-12 mb-4" style="color: var(--text-primary);">{nearbyLabels[locale].nearby}</h2>
-    <div class="rounded-2xl border p-5 mb-6" style="background: var(--card-bg); border-color: var(--border-color);">
-      <h3 class="font-display text-xl font-semibold mb-3">{walkingRouteTitles[locale]}</h3>
-      <ol class="list-decimal space-y-2 pl-6">
-        {walkingRoute.map((place) => (
-          <li><a class="underline" href={`/${lang}/tongyeong-attractions/${place.slug}/`}>{place.copy[locale][0]}</a></li>
-        ))}
-      </ol>
-    </div>
+    {[
+      { title: walkingRouteTitles[locale], places: walkingRoute },
+      { title: mireukdoRouteTitles[locale], places: mireukdoRoute },
+    ].map(({ title, places }) => (
+      <div class="rounded-2xl border p-5 mb-6" style="background: var(--card-bg); border-color: var(--border-color);">
+        <h3 class="font-display text-xl font-semibold mb-3">{title}</h3>
+        <ol class="list-decimal space-y-2 pl-6">
+          {places.map((place) => (
+            <li><a class="underline" href={`/${lang}/tongyeong-attractions/${place.slug}/`}>{place.copy[locale][0]}</a></li>
+          ))}
+        </ol>
+      </div>
+    ))}
     {nearbyGroups.map((group) => (
       <section class="mb-8">
         <h3 class="font-display text-xl font-semibold mb-3" style="color: var(--text-primary);">{group.title[locale]}</h3>

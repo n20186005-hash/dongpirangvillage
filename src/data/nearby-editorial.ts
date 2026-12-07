@@ -3,6 +3,78 @@ import type { NearbyLanguage } from './nearby';
 type Localized<T> = Record<NearbyLanguage, T>;
 
 export const nearbyEditorial: Record<string, Localized<[history: string, photoSpot: string]>> = {
+  "traditional-craft-hall": {
+    "zh": [
+      "统营的螺钿工艺以鲍鱼、海螺等贝壳制成薄片，在深色漆面上拼出纹样。馆内也介绍统制营十二工房，适合把海港物产和手艺的分工联系起来。",
+      "先从道南路一侧找橙顶正门，再走向前庭。"
+    ],
+    "en": [
+      "Tongyeong inlay uses thin pieces of shells such as abalone and conch to form patterns on dark lacquer. The displays on the naval headquarters' twelve workshops link local materials to different trades.",
+      "From Donam-ro, pick out the orange-roofed entrance before crossing the forecourt."
+    ],
+    "ja": [
+      "統営の螺鈿では、アワビや巻貝などの薄片を並べて濃色の漆面に模様を作ります。統制営の十二工房の展示から、港の材料と職人の仕事のつながりも見えてきます。",
+      "道南路からオレンジ色の屋根を目印に正面入口を探し、前庭に入ります。"
+    ],
+    "ko": [
+      "통영 나전은 전복이나 소라 등의 얇은 껍데기 조각을 짙은 옻칠 바탕 위에 배열해 무늬를 만듭니다. 통제영 열두 공방 전시를 보면 항구의 재료와 각 장인의 일이 어떻게 이어지는지 알 수 있습니다.",
+      "도남로에서 주황색 지붕의 정문을 찾아 앞마당으로 들어가세요."
+    ]
+  },
+  "tongyeong-concert-hall": {
+    "zh": [
+      "音乐厅于 2014 年开放，为统营国际音乐节提供固定场地。主音乐厅设 1,309 席，黑盒剧场采用另一种空间布局。",
+      "先从道路一侧进入广场，退到广场边缘看两座厅的体量。"
+    ],
+    "en": [
+      "Opened in 2014, the waterfront venue gives the Tongyeong International Music Festival a permanent home. The main hall seats 1,309; the Black Box has a different layout.",
+      "Start at the road-side plaza entrance and step back to see how the two wings sit together."
+    ],
+    "ja": [
+      "2014年に開館し、統営国際音楽祭の拠点になりました。主ホールは1,309席で、ブラックボックスは異なる空間構成です。",
+      "道路側から広場に入り、広場の端から二つの棟の形を見比べましょう。"
+    ],
+    "ko": [
+      "2014년에 개관한 통영국제음악제의 상설 거점입니다. 콘서트홀은 1,309석이며 블랙박스는 공간 구성이 다릅니다.",
+      "도로 쪽에서 광장으로 들어와 가장자리에서 두 건물의 형태를 비교해 보세요."
+    ]
+  },
+  "yonghwasa-temple": {
+    "zh": [
+      "寺院在 18 世纪迁至现址并以龙华寺之名重建。普光殿与供奉弥勒佛的龙华殿，提供了两处观察朝鲜时代佛寺格局的视角。",
+      "自山门上行，先看各座殿宇怎样沿坡分层。"
+    ],
+    "en": [
+      "The complex moved to its present site and was rebuilt under the name Yonghwasa in the 18th century. Bogwangjeon and Yonghwajeon, which enshrines Maitreya, offer two perspectives on the layout of a Joseon-era temple.",
+      "From the gate, look uphill to see how the halls are set at different levels."
+    ],
+    "ja": [
+      "18世紀に現在地へ移り、龍華寺の名で再建されました。普光殿と弥勒仏を祀る龍華殿から、朝鮮時代の寺院の配置を観察できます。",
+      "山門から上を見て、斜面に沿って異なる高さに並ぶ堂宇を眺めましょう。"
+    ],
+    "ko": [
+      "18세기에 절을 현재 자리로 옮겨 용화사라는 이름으로 중창했습니다. 보광전과 미륵불을 모신 용화전에서 조선시대 사찰의 공간 배치를 살펴볼 수 있습니다.",
+      "입구에서 위를 올려다보면 여러 전각이 경사에 맞춰 층층이 놓인 모습이 보입니다."
+    ]
+  },
+  "fisheries-science-museum": {
+    "zh": [
+      "展览把当地海里的生物、水产养殖与渔业放到同一条参观线上。看完展品后到室外庭院，从岸上观察展览所讲的海域。",
+      "参观后走到面海的室外庭院，从这里可先观察近岸和外侧岛屿的层次。"
+    ],
+    "en": [
+      "The exhibitions bring together local marine species, aquaculture and fisheries. After exploring the displays, step outside to look over the waters they describe.",
+      "After the exhibits, start at the outdoor grounds to see the shore and outer islands in layers."
+    ],
+    "ja": [
+      "地元の海にすむ生き物、養殖、漁業をまとめて見学できます。展示の後に屋外へ出ると、紹介された海域を岸から見渡せます。",
+      "展示の後は海側の屋外広場へ。近くの岸と沖の島が重なる眺めを楽しめます。"
+    ],
+    "ko": [
+      "전시는 통영 바다의 생물과 양식, 어업을 한 동선에 담습니다. 관람을 마치고 밖으로 나가면 전시에서 소개한 바다를 육지에서 내려다볼 수 있습니다.",
+      "전시를 보고 바다 쪽 야외마당으로 나와 가까운 해안과 먼 섬이 겹쳐 보이는 지점을 찾아보세요."
+    ]
+  },
   "jungang-market": {
     "zh": [
       "江邱安港的渔业贸易塑造了市场。活鱼摊的水槽、干货巷的吊架和港边的装卸空间，展示了海产从船上到餐桌的不同环节。",
@@ -566,6 +638,42 @@ export const nearbyEditorial: Record<string, Localized<[history: string, photoSp
 type Management = { body: Localized<string>; source: string };
 
 export const nearbyManagement: Partial<Record<string, Management>> = {
+  "traditional-craft-hall": {
+    "source": "https://www.gne.go.kr/e-nanumi/user/bbs/BD_selectBbs.do?q_bbsDocNo=3571&q_bbsSn=1103",
+    "body": {
+      "zh": "工艺馆集中展示并销售统营工艺品；参观及体验咨询由馆方受理。",
+      "en": "The hall displays and sells Tongyeong crafts and handles enquiries about visits and workshops.",
+      "ja": "統営の工芸品を展示・販売する施設で、見学や体験の問い合わせは工芸館が受け付けます。",
+      "ko": "통영 공예품을 전시·판매하는 시설로, 관람과 체험 문의는 공예관에서 받습니다."
+    }
+  },
+  "tongyeong-concert-hall": {
+    "source": "https://www.timf.org/kr/sub/space/music_concert.asp",
+    "body": {
+      "zh": "统营国际音乐财团管理演出、票务与场地租用，主音乐厅和黑盒剧场各有节目安排。",
+      "en": "The Tongyeong International Music Foundation handles performances, ticketing and venue hire. The Concert Hall and Black Box have separate programmes.",
+      "ja": "統営国際音楽財団が公演、発券、施設貸出を担当します。コンサートホールとブラックボックスでは別々に公演を行います。",
+      "ko": "통영국제음악재단이 공연과 예매, 대관을 맡습니다. 콘서트홀과 블랙박스의 프로그램은 따로 편성됩니다."
+    }
+  },
+  "yonghwasa-temple": {
+    "source": "https://encykorea.aks.ac.kr/Article/E0039747",
+    "body": {
+      "zh": "龙华寺是大韩佛教曹溪宗第十三教区双磎寺的末寺，仍是日常礼佛场所。",
+      "en": "Yonghwasa is an active temple of the Jogye Order, affiliated with Ssanggyesa in the order's 13th district.",
+      "ja": "大韓仏教曹渓宗第13教区の双磎寺の末寺で、現在も礼拝の場です。",
+      "ko": "대한불교조계종 제13교구 본사인 쌍계사의 말사로, 지금도 예불이 이어집니다."
+    }
+  },
+  "fisheries-science-museum": {
+    "source": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2111535",
+    "body": {
+      "zh": "统营市通过条例规范馆务，统营观光开发公社提供参观、售票和展览资讯。",
+      "en": "Tongyeong sets museum governance by municipal ordinance. The Tongyeong Tourism Development Corporation provides visitor, ticketing and exhibition information.",
+      "ja": "統営市が条例で館の管理を定め、統営観光開発公社が見学・発券・展示の案内を行います。",
+      "ko": "통영시가 조례로 과학관의 관리 기준을 정하고, 통영관광개발공사가 관람·매표·전시 정보를 제공합니다."
+    }
+  },
   'jungang-market': {
     body: {
       zh: '统营中央传统市场商人会负责市场联络，各摊位自行安排营业和餐饮。',

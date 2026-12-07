@@ -1,6 +1,78 @@
 import type { NearbyLanguage } from './nearby';
 
 export const placeFaq: Record<string, Record<NearbyLanguage, [question: string, answer: string]>> = {
+  "traditional-craft-hall": {
+    "zh": [
+      "有时间只细看一种工艺，选什么？",
+      "选螺钿。先正面看图案，再斜着观察同一片贝壳如何随着光线变色。"
+    ],
+    "en": [
+      "Which craft should I focus on if time is short?",
+      "Start with the inlay. Look straight at the pattern, then move to one side to see how the same shell changes colour in the light."
+    ],
+    "ja": [
+      "時間が限られるときは何を重点的に見ればよいですか？",
+      "螺鈿がおすすめです。正面から模様を見たら、位置を少し変え、同じ貝片の色が光で変わる様子を観察しましょう。"
+    ],
+    "ko": [
+      "시간이 짧으면 어떤 공예품을 먼저 볼까요?",
+      "나전부터 보세요. 정면에서 문양을 보고 옆으로 움직여 같은 자개가 빛에 따라 어떻게 달라지는지 살펴보세요."
+    ]
+  },
+  "tongyeong-concert-hall": {
+    "zh": [
+      "没有买票，可以怎样安排参观？",
+      "先在公共广场看建筑与海景。想进演出厅时，按当天节目和入场安排购票。"
+    ],
+    "en": [
+      "How should I visit without a ticket?",
+      "Start with the architecture and sea view from the public plaza. For auditorium access, book a performance and follow its admission schedule."
+    ],
+    "ja": [
+      "チケットなしで訪れる場合はどこを回れますか？",
+      "公開広場から建築と海を眺めましょう。ホールに入る場合は、当日の公演と入場案内に沿ってチケットを購入してください。"
+    ],
+    "ko": [
+      "공연 표 없이 방문하면 어디를 둘러볼 수 있나요?",
+      "공개 광장에서 건축과 바다를 볼 수 있습니다. 객석에 들어가려면 당일 공연의 예매 및 입장 안내를 확인하세요."
+    ]
+  },
+  "yonghwasa-temple": {
+    "zh": [
+      "从山门上来就能接弥勒山步道吗？",
+      "可以把寺院与登山合计划。参观后从外围标示的登山路上山，提前留好折返时间，穿防滑鞋。"
+    ],
+    "en": [
+      "Can I combine the temple with a Mireuksan hike?",
+      "Yes. Follow the signed path outside the temple grounds after your visit, leave time for the descent and wear shoes with good grip."
+    ],
+    "ja": [
+      "寺の見学と弥勒山登山を組み合わせられますか？",
+      "はい。見学後は境内の外にある登山道の標識に従い、下山の時間を確保して滑りにくい靴で歩きましょう。"
+    ],
+    "ko": [
+      "절을 둘러본 뒤 미륵산에도 오를 수 있나요?",
+      "경내 바깥의 등산로 표지를 따라 이어서 오를 수 있습니다. 하산할 시간을 남겨 두고 미끄럽지 않은 신발을 신으세요."
+    ]
+  },
+  "fisheries-science-museum": {
+    "zh": [
+      "什么时候到馆，能先看展再拍海景？",
+      "17:30 停止售票。想从容看展并在户外停留，建议下午较早到馆。"
+    ],
+    "en": [
+      "When should I arrive to see the exhibits and photograph the coast?",
+      "Ticket sales end at 17:30. Arrive earlier in the afternoon to allow time for the exhibits and outdoor grounds."
+    ],
+    "ja": [
+      "展示を見て海も撮るには何時ごろ着けばよいですか？",
+      "発券は17:30までです。展示と屋外の両方をゆっくり回るなら、午後の早めの時間がおすすめです。"
+    ],
+    "ko": [
+      "전시를 먼저 보고 바다도 찍으려면 언제 도착하면 좋나요?",
+      "매표는 17:30에 끝납니다. 전시와 야외마당 모두 여유 있게 둘러보려면 오후 일찍 도착하세요."
+    ]
+  },
   "jungang-market": {
     "zh": [
       "海鲜可以带走吗？",
@@ -671,6 +743,10 @@ export const visitLabels = {
 type PlaceType = 'harbour' | 'culture' | 'outdoors' | 'experienceType' | 'islands';
 
 export const placeTypes: Record<string, PlaceType> = {
+  'traditional-craft-hall': 'culture',
+  'tongyeong-concert-hall': 'culture',
+  'yonghwasa-temple': 'culture',
+  'fisheries-science-museum': 'culture',
   'jungang-market': 'harbour', 'gangguan-port': 'harbour', 'seoho-market': 'harbour',
   'undersea-tunnel': 'culture', 'chungnyeolsa-shrine': 'culture', 'sebyeonggwan-hall': 'culture',
   'ottchil-art-museum': 'culture', 'jeon-hyuck-lim-museum': 'culture', 'cheongma-literature-museum': 'culture',
