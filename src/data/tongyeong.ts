@@ -1,5 +1,5 @@
 // Tongyeong destination guide content.
-// Neutral, non-commercial descriptions. We intentionally avoid fabricating
+// Neutral visitor information. We intentionally avoid fabricating
 // opening hours / ticket prices; visitors are pointed to official tourism
 // resources instead. Attraction #1 is the anchor Dongpirang page.
 

@@ -25,7 +25,7 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is an independent, non-profit guide compiled by travel enthusiasts to provide the most objective information about visiting Dongpirang Mural Village. It is free, and we are affiliated with no organization.",
+    "text": "This is an independent guide compiled by travel enthusiasts to provide the most objective information about visiting Dongpirang Mural Village. It is free, and we are affiliated with no organization.",
     "dataSource": "Historical, fortification and community renewal information draws on public materials from Tongyeong City Hall and the Korea Tourism Organization."
   },
   "mission": {
@@ -518,7 +518,7 @@
   },
   "footer": {
     "siteName": "Dongpirang Mural Village",
-    "rights": "© 2026 Dongpirang Mural Village Guide — an independent non-profit attraction information project. All rights reserved.",
+    "rights": "© 2026 Dongpirang Mural Village Guide — an independent attraction information project. All rights reserved.",
     "mission": {
       "title": "Our Mission",
       "text": "So that every traveler who visits Tongyeong does not miss this seaside art village brought back to life by residents and artists, we have gathered scattered official information into this guide — purely to give you the most authentic alleys, art and sea views."
@@ -537,7 +537,7 @@
       { "name": "Gyeongsangnam-do Tourism Guide", "url": "https://tour.gyeongnam.go.kr" },
       { "name": "Korea Tourism Organization", "url": "https://korean.visitkorea.or.kr" }
     ],
-    "disclaimer": "This website is an independent non-profit visitor information project. We are affiliated with no government agency or official organization.",
+    "disclaimer": "This website is an independent visitor information project. We are affiliated with no government agency or official organization.",
     "dataSource": "Historical, fortification and community renewal information draws on public materials from Tongyeong City Hall and the Korea Tourism Organization.",
     "dataSourceLabel": "Sources"
   },
@@ -573,7 +573,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent non-profit visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+        "content": "This website is an independent visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
@@ -807,7 +807,7 @@
         "text": "Dongpirang did not erase the fishing-village and old-slope past, but through walls and signs lets the public realize what the land went through while enjoying the art.",
         "items": [
           "Story depth and art experience complete in one place.",
-          "This is exactly the value a non-profit science site should amplify."
+          "This is exactly the value an independent science site should amplify."
         ]
       }
     ]
@@ -887,7 +887,7 @@
   },
   "sources": {
     "title": "Sources & References",
-    "intro": "This guide compiles official, public information about Dongpirang Mural Village from the government tourism portals and regional authorities listed below. We are an independent, non-profit project affiliated with no organization; visitor figures such as the 4.0 / 7,775 rating are referenced from public Google Maps listings."
+    "intro": "This guide compiles official, public information about Dongpirang Mural Village from the government tourism portals and regional authorities listed below. We are an independent project affiliated with no organization; visitor figures such as the 4.0 / 7,775 rating are referenced from public Google Maps listings."
   },
   "weather": {
     "title": "Live Weather & Best Time to Go",
@@ -936,7 +936,7 @@
   },
   "facilities": {
     "title": "Visitor Services & Nearby Facilities",
-    "subtitle": "What you'll actually find around the village — listed by type, not by brand. We are a non-profit guide and recommend categories, never specific businesses.",
+    "subtitle": "What you'll actually find around the village — listed by type, not by brand. We are an independent guide and recommend categories, never specific businesses.",
     "disclaimer": "Neutral guide: we describe facility TYPES and where they cluster (Gangguan harbor, the village foot, Tongyeong city), not individual shops or vendors.",
     "categories": [
       { "icon": "🚻", "title": "Restrooms", "text": "Public restrooms concentrate around Gangguan Harbor and the village foot; inside the alleys facilities are minimal. Use them before you start climbing.", "tip": "Plan a restroom stop at Gangguan before the uphill walk." },
@@ -986,7 +986,7 @@
       { "icon": "🧭", "title": "Stay on low-impact paths", "text": "The painted stairs and signed lanes are the intended route — wandering off-path erodes slopes and disturbs homes." },
       { "icon": "⚠️", "title": "Stay safe on slopes", "text": "Stone stairs get slick after rain or fog. Wear grippy shoes, hold the railings, and keep children close near edges." }
     ],
-    "footnote": "As a non-profit guide, we share practical, neutral information so every visitor can enjoy Dongpirang responsibly — we are not affiliated with any business."
+    "footnote": "As an independent guide, we share practical, neutral information so every visitor can enjoy Dongpirang responsibly — we are not affiliated with any business."
   },
   "stories": {
     "title": "Stories & Local Lore",
