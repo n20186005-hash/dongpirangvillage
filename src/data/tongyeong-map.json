@@ -1,0 +1,370 @@
+{
+  "ko": {
+    "title": "통영 여행 지도 | 포구에서 산마을까지 다섯 코스",
+    "description": "동피랑부터 미륵산과 산양 해안까지 통영 명소 15곳을 잇는 코스를 골라 보세요. 이동 시간과 케이블카 하행 막차, 아이와 쉬어 갈 곳까지 짚어 드립니다.",
+    "intro": "두 시간이면 운하 북쪽에 머무세요. 반나절이면 다리를 건너 미륵도에서 숲길과 바닷길, 아이와 놀 곳 중 하나를 고를 수 있어요. 남쪽 어촌까지 간다면 돌아올 차부터 잡고 점심시간도 비워 두세요.",
+    "labels": [
+      "방문 순서만 표시한 그림으로 실제 축척과 다릅니다",
+      "동피랑 벽화마을",
+      "통영 명소 전체 보기",
+      "떠나기 전에",
+      "자주 묻는 질문",
+      "시내버스",
+      "케이블카",
+      "해안길",
+      "루지 운영일",
+      "과학관 관람 시간"
+    ],
+    "routes": [
+      {
+        "name": "인문 · 옛 항구 걷기",
+        "time": "2~3시간",
+        "tip": "아침 고깃배부터 시장 좌판까지 따라가다 언덕에서 지붕을 내려다보세요. 개별 방문으로 충분합니다.",
+        "notes": [
+          "아침에 공용 산책로에서 출발해 난간 안쪽에서 무료로 배를 구경하세요.",
+          "시장 쪽으로 걸어서 5~10분. 입장료는 없고 가게마다 여는 시간이 달라요. 간식 먹을 시간도 남겨 두세요.",
+          "점심 전에 오르막을 10~15분 걸어요. 골목은 무료예요. 사유지 계단은 피하고 주민 사진은 허락을 구하세요."
+        ]
+      },
+      {
+        "name": "생태 · 미륵산 숲길",
+        "time": "4~5시간",
+        "tip": "계단에 익숙한 분께 권해요. 왕복권을 사기 전에 정비 일정과 마지막 하행 시간을 확인하세요. 안개가 짙으면 산 아래에 머무세요.",
+        "notes": [
+          "아침 일찍 하부역에 도착해 매표와 대기 시간을 잡으세요. 유료이며 편도 약 9분 걸립니다.",
+          "상부역에서 개방된 계단을 15~30분 올라 같은 길로 돌아오세요. 오르는 시간은 체류 시간에 포함하며 탐방로는 따로 예약하지 않아요.",
+          "케이블카로 내려와 절 진입로까지 택시로 15~25분. 밝을 때 조용히 걸으세요. 경내 바깥길은 법회 신청 없이 둘러볼 수 있어요."
+        ]
+      },
+      {
+        "name": "바다 · 도남에서 수륙까지",
+        "time": "3~4시간",
+        "tip": "배 구경을 좋아한다면 낮에 공용 해안길을 걸으세요. 무료이며 승선권이나 공연표가 필요 없어요.",
+        "notes": [
+          "아침 식사 후 음악당 밖에서 출발해 공용 통로에서 마리나를 찾아보세요.",
+          "마리나와 수륙 입구 쪽으로 15~30분 걸어요. 해안길 일부만 걷고 자전거에 주의하세요.",
+          "수륙 쪽에서 해변 입구까지 도보 5~15분. 점심 전에 백사장 위쪽에서 쉬고 물에는 들어가지 마세요."
+        ]
+      },
+      {
+        "name": "가족 · 아이 속도에 맞춘 도남",
+        "time": "4~5시간",
+        "tip": "결제 전에 키와 동반 탑승 기준을 확인하세요. 아이가 탈 수 없다면 공예관부터 시작해 느긋하게 점심을 드세요.",
+        "notes": [
+          "개장 때 맞춰 가서 헬멧 착용과 대기 시간도 잡으세요. 유료이며 궂은 날에는 운행을 멈출 수 있어요.",
+          "탑승 후 택시로 5~15분. 문을 여는지 확인하고 전시 판매장에서 자개 무늬를 찾아보세요. 물건값과 체험비는 별도예요.",
+          "점심 후 걸어서 10~20분. 물가에서 떨어진 무료 공간을 이용하고 행사로 통제하면 지나가세요."
+        ]
+      },
+      {
+        "name": "시골 · 산양 어촌 드라이브",
+        "time": "5~6시간",
+        "tip": "천천히 운전하고 싶은 분께 권해요. 시내에서 편도 35~55분과 점심시간을 잡으세요. 귀가 택시는 미리 정하고 배는 타지 않아요.",
+        "notes": [
+          "오전 느지막이 표를 사서 어구를 살펴보세요. 보통 수요일과 설날·추석 당일에 쉬어요.",
+          "점심 후 차로 10~20분. 공용 공간에서 무료로 마을 배를 구경하되 짐 싣는 길을 비워 두세요.",
+          "해 질 무렵이 되기 전에 차로 5~15분 이동하세요. 전망은 예약 없이 즐겨요. 주차 시간도 잡고 길이 젖었다면 해 지기 전에 나오세요."
+        ]
+      }
+    ],
+    "tips": [
+      "장소 옆 분 단위 숫자는 머무는 시간이며 이동 시간은 예상치예요. 당일 정류장과 돌아오는 막차를 확인하고 한글 주소를 휴대전화에 저장하세요.",
+      "봄가을은 바깥을 걷기 좋아요. 여름에는 일찍 나서고 겨울에는 해안 구간을 줄이세요. 만조나 너울 때는 갯바위를 피하고 파도가 길까지 오면 돌아서세요.",
+      "카드와 시장에서 쓸 원화 현금, 필요하면 220V 원형 플러그 어댑터를 챙기세요. 여권과 보험 사본을 저장하고 국적별 입국 요건을 확인하세요. 보통 팁은 주지 않아요. 경찰 112, 화재·구급 119."
+    ],
+    "faq": [
+      [
+        "동피랑부터 걸어도 될까요?",
+        "1번을 거꾸로 걸으면 다리를 건너지 않고 항구에서 마쳐요."
+      ],
+      [
+        "차 없이 갈 만한 곳은요?",
+        "1번을 걷거나 도남까지 버스를 타세요. 더 남쪽으로 가기 전에 돌아올 차편을 확인하세요."
+      ],
+      [
+        "케이블카가 쉬면 어떻게 할까요?",
+        "정상은 생략하고 공예관이 열렸다면 전시를 보세요. 통제 직전에 무리해 올라가지 마세요."
+      ],
+      [
+        "간조에 맞춰야 하나요?",
+        "갯벌을 건너는 코스는 없어요. 표시된 길로만 다니고 현장 통제를 따르세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Tongyeong travel map | Five routes from harbour to hills",
+    "description": "Choose a Tongyeong walk or day trip. Compare 15 stops, cable car timing, family rides and the Sanyang coast before you set off.",
+    "intro": "In two hours, stay north of the channel. With half a day, cross to Mireukdo for woodland, the shore or a family outing. Save the southern villages for a longer day with a ride back arranged.",
+    "labels": [
+      "Route order only · not to scale",
+      "Dongpirang Mural Village",
+      "All Tongyeong sights",
+      "Before you leave",
+      "Questions",
+      "Local buses",
+      "Cable car",
+      "Coastal path",
+      "Luge calendar",
+      "Museum hours"
+    ],
+    "routes": [
+      {
+        "name": "Culture · Old port on foot",
+        "time": "2–3 h",
+        "tip": "Follow the morning catch from boat to stall, then look back at the roofs from above. No tour needed.",
+        "notes": [
+          "Start on the public quay in the morning. Watch the boats from behind the rail, free.",
+          "Walk 5–10 min inland. Allow time for a snack. Entry is free and stalls set their own hours.",
+          "Walk uphill 10–15 min before lunch. The lanes are free. Skip private stairs and ask before photographing residents."
+        ]
+      },
+      {
+        "name": "Nature · Mireuk forest",
+        "time": "4–5 h",
+        "tip": "For steady walkers. Check maintenance and the last descent before buying a return ticket. In fog, stay below.",
+        "notes": [
+          "Start at the lower station early. Allow for tickets and queues. The paid ride takes about nine minutes each way.",
+          "From the upper station allow 15–30 min uphill within this stop. Follow open steps back the same way. No extra trail booking.",
+          "After descending, take a taxi 15–25 min to the temple approach. Walk quietly in daylight. No ritual booking needed for the outer grounds."
+        ]
+      },
+      {
+        "name": "Coast · Donam to Suryuk",
+        "time": "3–4 h",
+        "tip": "For walkers who like watching boats. Use the public waterfront in daylight, free without a cruise or concert ticket.",
+        "notes": [
+          "Start outside the hall after breakfast. Look for the marina from the public approach.",
+          "Allow 15–30 min on foot toward the marina and Suryuk access. Take a short seafront section and give way to bikes.",
+          "Walk 5–15 min from the Suryuk end to the beach entrance. Rest above the sand before lunch. Stay ashore."
+        ]
+      },
+      {
+        "name": "Family · Donam at a child's pace",
+        "time": "4–5 h",
+        "tip": "Check height and tandem rules before buying rides. If a child cannot ride, start with crafts and leave time for lunch.",
+        "notes": [
+          "At opening, budget for helmets and the queue. Paid rides can stop in poor weather.",
+          "Taxi 5–15 min after riding. Look for shell inlay in the display shop. Check opening first. Purchases and classes are separate.",
+          "Walk 10–20 min after lunch. Use the free open space away from the water. Leave if an event closes it."
+        ]
+      },
+      {
+        "name": "Countryside · Sanyang by road",
+        "time": "5–6 h",
+        "tip": "For a slow drive. Allow 35–55 min each way from town plus lunch. Arrange a return taxi first. No ferry needed.",
+        "notes": [
+          "Start midmorning. Pay at the museum and look at local fishing gear. Normally closed Wednesdays and on Seollal and Chuseok days.",
+          "Drive 10–20 min after lunch. Watch village boats from the public side free of charge. Keep the loading lane clear.",
+          "Drive 5–15 min before dusk. The lookout needs no booking. Allow for parking and leave before dark if the path is wet."
+        ]
+      }
+    ],
+    "tips": [
+      "Minutes beside each name cover the visit. Transfers are estimates. Check bus stops and the last return on the day. Save Korean addresses offline.",
+      "Spring and autumn suit exposed walks. In summer go early. In winter shorten the coast. At high tide or in heavy swell stay off rocks and turn back if waves reach the path.",
+      "Carry a card and some won for stalls, a 220 V round-pin adapter and offline copies of travel documents and insurance. Check entry rules for your passport. Tipping is uncommon. Police 112, fire or ambulance 119."
+    ],
+    "faq": [
+      [
+        "Can I walk from Dongpirang?",
+        "Yes. Reverse route 1 to finish at the harbour without crossing the channel."
+      ],
+      [
+        "Which route works without a car?",
+        "Walk route 1 or take a bus to Donam. Confirm the ride back before continuing south."
+      ],
+      [
+        "What if the cable car stops?",
+        "Skip the summit. Visit the craft displays if open. Never rush to beat a closure."
+      ],
+      [
+        "Do I need a low tide window?",
+        "None of these routes crosses a tidal flat. Stay on signed paths and follow local closures."
+      ]
+    ]
+  },
+  "ja": {
+    "title": "統営観光マップ｜港から山里までの5コース",
+    "description": "統営の15スポットを巡る5コースから、持ち時間で行き先を選ぼう。東ピランの坂道、ケーブルカーの下り最終便、子連れの移動も確認。",
+    "intro": "2時間なら水路の北側を歩きましょう。半日あれば橋を渡って弥勒島へ。森や海辺を歩くか、子どもと遊ぶかを選べます。南端の漁村へは帰りの車を確保し、昼食の時間も取りましょう。",
+    "labels": [
+      "巡る順番の略図・縮尺不同",
+      "東ピラン壁画村",
+      "統営の観光スポット一覧",
+      "出発前に",
+      "よくある質問",
+      "市内バス",
+      "ケーブルカー",
+      "海岸遊歩道",
+      "リュージュ営業日",
+      "科学館の開館時間"
+    ],
+    "routes": [
+      {
+        "name": "文化・旧港を歩く",
+        "time": "2〜3時間",
+        "tip": "朝の漁船から魚の並ぶ店先へ。坂の上で屋根を見渡して締めくくります。個人で回れます。",
+        "notes": [
+          "朝は公共の岸辺から。柵の内側で無料で船を眺めます。",
+          "街の中へ徒歩5〜10分。入場無料で開店時間は店ごとに違います。軽い朝食にも。",
+          "昼前に坂を徒歩10〜15分。路地は無料です。私有の階段には入らず、住民を撮る前に許可を得ましょう。"
+        ]
+      },
+      {
+        "name": "自然・弥勒山の森",
+        "time": "4〜5時間",
+        "tip": "階段に慣れた人向き。往復券を買う前に整備日と下り最終便を確認。濃霧なら麓で過ごします。",
+        "notes": [
+          "朝早く山麓駅へ。購入と乗車待ちに余裕を。乗車は有料で片道約9分です。",
+          "山上駅から開放中の階段を15〜30分上り、同じ道で戻ります。上りは滞在時間に含み、登山道の別予約は不要です。",
+          "下りの便を降りて寺の参道までタクシーで15〜25分。明るいうちに静かに散策。境内の外周なら法要の予約は不要です。"
+        ]
+      },
+      {
+        "name": "海辺・道南から水陸へ",
+        "time": "3〜4時間",
+        "tip": "船を眺めたい人に。日中の公共の海辺は無料で、乗船券も公演の券も不要です。",
+        "notes": [
+          "朝食後に音楽堂の外から出発。公共の通路からマリーナを探します。",
+          "マリーナと水陸の入口方面へ徒歩15〜30分。海沿いの道を少し歩き、自転車に注意。",
+          "水陸側から浜の入口へ徒歩5〜15分。昼前に砂浜の手前で一休み。海には入りません。"
+        ]
+      },
+      {
+        "name": "親子・道南でのんびり",
+        "time": "4〜5時間",
+        "tip": "購入前に身長と同乗条件を確認。乗れない場合は工芸館から始めて昼食に時間を使いましょう。",
+        "notes": [
+          "営業開始に合わせ、ヘルメットと順番待ちの時間も確保。乗車は有料で荒天時は休止もあります。",
+          "乗車後タクシーで5〜15分。営業を確認し、展示販売所で螺鈿の模様を探します。買い物や体験は別料金です。",
+          "昼食後に徒歩10〜20分。水際から離れた無料の広場へ。催事で閉鎖中は立ち寄りません。"
+        ]
+      },
+      {
+        "name": "里の風景・山陽ドライブ",
+        "time": "5〜6時間",
+        "tip": "漁村を車でゆっくり巡りたい人に。市街から片道35〜55分と昼食を見込み、帰りの車を手配。船には乗りません。",
+        "notes": [
+          "午前遅めに入館券を買って漁具を見学。通常は水曜、旧正月と秋夕の当日が休館です。",
+          "昼食後に車で10〜20分。公共の場所から無料で漁船を眺めます。荷役の通路は空けておきます。",
+          "夕暮れ前に車で5〜15分。展望は予約不要。駐車時間も見込み、道が濡れていたら明るいうちに戻ります。"
+        ]
+      }
+    ],
+    "tips": [
+      "各地点の分数は滞在時間、移動は目安です。当日にバス停と帰りの最終便を確認し、韓国語の住所を端末に保存しましょう。",
+      "春秋は屋外散策向き。夏は朝早く、冬は海辺を短めに。満潮時やうねりの強い日は岩場を避け、波が遊歩道に届いたら引き返します。",
+      "カード、屋台用のウォン、220V用丸ピン変換プラグを用意。旅券や保険の控えを端末に保存し、国籍別の入国条件を確認。チップは通常不要。警察112、消防・救急119。"
+    ],
+    "faq": [
+      [
+        "壁画村から歩けますか？",
+        "1を逆に歩くと橋を渡らず港で終われます。"
+      ],
+      [
+        "車なしで行くなら？",
+        "1を徒歩で回るか道南までバスで。さらに南へ行く前に帰りの便を確認します。"
+      ],
+      [
+        "ケーブルカーが運休なら？",
+        "山頂は見送り、工芸館が開いていれば展示へ。閉鎖前に無理に登らないでください。"
+      ],
+      [
+        "干潮に合わせますか？",
+        "干潟を渡る区間はありません。標識のある道を歩き、通行止めに従いましょう。"
+      ]
+    ]
+  },
+  "zh": {
+    "title": "统营旅行地图｜从渔港到山村的五条路线",
+    "description": "按时间挑选统营五条路线，串起东陂浪、弥勒山和山阳海岸等15站。出发前看接驳、缆车末班和亲子安排。",
+    "intro": "只有两小时，就留在水道北岸。腾出半天再过桥去弥勒岛，爬山、看海或带孩子玩。想慢逛南端渔村，先约好返程车，再留出午餐时间。",
+    "labels": [
+      "仅示游览顺序，非等比例",
+      "东陂浪壁画村",
+      "统营景点目录",
+      "出门前",
+      "常见问题",
+      "市内公交",
+      "缆车",
+      "滨海步道",
+      "滑车日历",
+      "科学馆开放时间"
+    ],
+    "routes": [
+      {
+        "name": "人文 · 步行老港",
+        "time": "2–3 小时",
+        "tip": "清早从渔船看到鱼摊，最后上坡回望屋顶。全程可自助。",
+        "notes": [
+          "早晨从公共岸边出发，隔栏看船，免费。",
+          "往街里走5–10分钟。入场免费，摊位各自开门，留点时间吃早点。",
+          "午饭前上坡走10–15分钟。巷子免费，别踏入私人楼梯，拍居民前先征得同意。"
+        ]
+      },
+      {
+        "name": "生态 · 弥勒山林间",
+        "time": "4–5 小时",
+        "tip": "适合走得惯台阶的人。买往返票前先查检修和末班下山时间。浓雾天留在山下。",
+        "notes": [
+          "早到下站，预留买票排队时间。缆车收费，单程约9分钟。",
+          "从上站沿开放台阶上行15–30分钟，已计入停留时间。原路折返，山径无需另约。",
+          "坐缆车下山后打车15–25分钟至寺前路口。趁天亮安静步行，走外围无需预约法事。"
+        ]
+      },
+      {
+        "name": "滨海 · 道南到水陆",
+        "time": "3–4 小时",
+        "tip": "喜欢看船就白天走公共岸线，免费，不必买船票或演出票。",
+        "notes": [
+          "早餐后从音乐厅外出发，在公共通道望向游艇港。",
+          "向游艇港和水陆入口步行15–30分钟。选一小段海边步道，留意自行车。",
+          "从水陆一端步行5–15分钟到沙滩入口，午前在沙滩上方休息，不下水。"
+        ]
+      },
+      {
+        "name": "亲子 · 道南慢游",
+        "time": "4–5 小时",
+        "tip": "购票前看身高和同乘规定。不适合玩滑车就从工艺馆开始，午餐慢慢吃。",
+        "notes": [
+          "开场时到，留出戴头盔和排队时间。滑车收费，恶劣天气可能停运。",
+          "玩完打车5–15分钟。先查展售馆是否营业，找找贝壳镶嵌的纹样。购物与课程另计。",
+          "午后步行10–20分钟。选远离水边的免费空地活动，遇活动封场就离开。"
+        ]
+      },
+      {
+        "name": "乡野 · 山阳渔村公路线",
+        "time": "5–6 小时",
+        "tip": "适合慢慢开车。市区往返每程预留35–55分钟，另留午餐时间。先约回程车，无需乘船。",
+        "notes": [
+          "上午稍晚到馆购票看渔具。通常周三、农历正月初一和中秋当天休馆。",
+          "午饭后开车10–20分钟。在公共区域免费看村里的船，让出装卸通道。",
+          "傍晚前开车5–15分钟。观景无需预约，预留停车时间，路湿就趁天亮离开。"
+        ]
+      }
+    ],
+    "tips": [
+      "各站标的是停留分钟数，接驳为估算。当天查公交站和回程末班，离线保存韩文地址。",
+      "春秋适合露天步行，夏天趁早，冬天缩短滨海段。涨潮或浪大时远离礁石，浪打上步道立即折返。",
+      "带银行卡、买小吃的韩元现金、220伏圆脚转换插头，离线备份证件和保险单。按护照核对入境要求。一般不用给小费。报警112，火警或急救119。"
+    ],
+    "faq": [
+      [
+        "能从壁画村起步吗？",
+        "可以，反走第1线，在港口结束，不用过桥。"
+      ],
+      [
+        "没车怎么选？",
+        "步行第1线或搭公交到道南。继续南下前先确认回程。"
+      ],
+      [
+        "缆车停开怎么办？",
+        "放弃登顶，工艺馆有开就看展。不要赶在封闭前强行上山。"
+      ],
+      [
+        "要等退潮吗？",
+        "五线都不穿越潮滩。走标示步道，服从现场封闭安排。"
+      ]
+    ]
+  }
+}

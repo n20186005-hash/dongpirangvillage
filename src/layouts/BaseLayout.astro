@@ -95,7 +95,7 @@ const jsonLd = {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Google tag (gtag.js) -->
+    {path !== "tongyeong-map" && (
     <script is:inline>
       (function () {
         var hostname = window.location.hostname;
@@ -112,7 +112,7 @@ const jsonLd = {
         script.src = 'https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP';
         document.head.appendChild(script);
       })();
-    </script>
+    </script>)}
 
     <title>{title}</title>
     <meta name="description" content={description} />

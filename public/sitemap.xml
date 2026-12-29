@@ -260,4 +260,36 @@
   <url><loc>https://dongpirangvillage.com/en/tongyeong-attractions/tongyeong-civic-cultural-centre/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dongpirangvillage.com/ja/tongyeong-attractions/tongyeong-civic-cultural-centre/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dongpirangvillage.com/ko/tongyeong-attractions/tongyeong-civic-cultural-centre/</loc><lastmod>2026-12-07</lastmod></url>
+    <url>
+      <loc>https://dongpirangvillage.com/zh/tongyeong-map/</loc>
+      <xhtml:link rel="alternate" hreflang="zh" href="https://dongpirangvillage.com/zh/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dongpirangvillage.com/en/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://dongpirangvillage.com/ja/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+    </url>
+    <url>
+      <loc>https://dongpirangvillage.com/en/tongyeong-map/</loc>
+      <xhtml:link rel="alternate" hreflang="zh" href="https://dongpirangvillage.com/zh/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dongpirangvillage.com/en/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://dongpirangvillage.com/ja/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+    </url>
+    <url>
+      <loc>https://dongpirangvillage.com/ja/tongyeong-map/</loc>
+      <xhtml:link rel="alternate" hreflang="zh" href="https://dongpirangvillage.com/zh/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dongpirangvillage.com/en/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://dongpirangvillage.com/ja/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+    </url>
+    <url>
+      <loc>https://dongpirangvillage.com/ko/tongyeong-map/</loc>
+      <xhtml:link rel="alternate" hreflang="zh" href="https://dongpirangvillage.com/zh/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dongpirangvillage.com/en/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://dongpirangvillage.com/ja/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dongpirangvillage.com/ko/tongyeong-map/"/>
+    </url>
 </urlset>

@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { languagesList, getI18n } from '../../i18n/ui';
+import { nearbyPlaces } from '../../data/nearby';
+import copy from '../../data/tongyeong-map.json';
+
+export function getStaticPaths() {
+  return languagesList.map(lang => ({ params: { lang } }));
+}
+const { lang } = getI18n(Astro.url);
+const t = copy[lang];
+const [caption, village, directory, tips, questions, ...sources] = t.labels;
+const hub = '/' + lang + '/tongyeong-attractions/';
+const links = [
+  'https://bms.tongyeong.go.kr/',
+  'https://access.visitkorea.or.kr/ms/detail.do?cotId=59bb8349-458c-4321-a6b7-576d153e3e26',
+  'https://access.visitkorea.or.kr/ms/detail.do?cotId=8769cfcb-b0b4-482d-a6e5-0635d985406e',
+  'https://tongyeong.skylineluge.kr/en/visiting-us/open-hours/',
+  'https://muse.ttdc.kr/sub01/sub01_02.aspx',
+];
+const stops = [
+  ['gangguan-port','jungang-market',''],
+  ['tongyeong-cable-car','mireuksan-mountain','yonghwasa-temple'],
+  ['tongyeong-concert-hall','samchingi-coastal-path','suryuk-beach'],
+  ['skyline-luge','traditional-craft-hall','triathlon-square'],
+  ['fisheries-science-museum','dara-ferry-port','dara-park'],
+];
+const minutes = [['20–30','25–40','45–60'],['40–60','50–75','30–45'],['15–25','50–75','20–30'],['60–90','30–45','25–40'],['60–80','20–30','30–45']];
+const colors = ['#a34026','#236549','#106892','#824782','#936009'];
+const unit = {ko:'분',ja:'分',zh:'分钟',en:' min'}[lang];
+const routes = t.routes.map((route,i) => ({
+  ...route,
+  places: stops[i].map((slug,j) => ({
+    name: slug ? nearbyPlaces.find(p => p.slug === slug)!.copy[lang][0] : village,
+    href: slug ? hub + slug + '/' : '/' + lang + '/',
+    stay: minutes[i][j] + unit,
+    note: route.notes[j],
+  })),
+}));
+const faq = {
+  '@context':'https://schema.org', '@type':'FAQPage',
+  mainEntity:t.faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))
+};
+---
+<BaseLayout title={t.title} description={t.description} path="tongyeong-map" guidePage>
+  <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(faq)}></script>
+  <article class="atlas max-w-4xl mx-auto px-4 section-padding">
+    <a href={hub}>← {directory}</a>
+    <h1 class="font-display text-3xl sm:text-5xl font-semibold my-6">{t.title}</h1>
+    <p>{t.intro}</p>
+    <figure>
+      <figcaption>{caption}</figcaption>
+      {routes.map((r,i) => (
+        <a class="line" href={'#route-'+i} style={{'--ink':colors[i]}}>
+          <strong>{i+1} · {r.name}</strong>
+          <svg viewBox="0 0 300 28" aria-hidden="true">
+            <path d="M50 14 C82 37 115 -7 150 14 S216 -8 250 14" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
+            {[50,150,250].map(x=><circle cx={x} cy="14" r="6" fill="currentColor"/>)}
+          </svg>
+          <span class="key">{r.places.map(p=><span>{p.name}</span>)}</span>
+        </a>
+      ))}
+    </figure>
+    {routes.map((r,i)=>(
+      <section id={'route-'+i} style={{'--ink':colors[i]}}>
+        <h2>{i+1} · {r.name} <small>{r.time}</small></h2>
+        <p>{r.tip}</p>
+        <ol>
+          {r.places.map(p=><li><a href={p.href}>{p.name}</a> · {p.stay}<p>{p.note}</p></li>)}
+        </ol>
+      </section>
+    ))}
+    <h2>{tips}</h2>
+    {t.tips.map(tip=><p>{tip}</p>)}
+    <nav>{links.map((href,i)=><a href={href}>{sources[i]}</a>)}</nav>
+    <h2>{questions}</h2>
+    {t.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+  </article>
+</BaseLayout>
+<style>
+  .atlas {line-height:1.8; overflow-wrap:anywhere; color:var(--text-primary)}
+  h2 {font-size:1.45rem; font-weight:700; margin:2rem 0 .6rem}
+  small {white-space:nowrap; font-weight:400}
+  section {scroll-margin-top:7rem}
+  p,li {margin:.6rem 0 1rem}
+  ol {list-style:decimal; padding-left:2rem; border-left:3px dashed var(--ink)}
+  a {text-decoration:underline; text-underline-offset:.22em}
+  a:focus-visible,summary:focus-visible {outline:3px solid currentColor; outline-offset:3px}
+  figure {background:#fff9eb; color:#263939; border-radius:1rem; padding:1rem; text-align:center}
+  .line {display:block; padding:.9rem 0; color:var(--ink); text-decoration:none; border-top:1px solid #ded7c6}
+  .line:hover strong {text-decoration:underline}
+  svg {width:100%; display:block}
+  .key {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.25rem; font-size:.92rem}
+  nav {display:flex; flex-wrap:wrap; gap:1rem}
+  summary {cursor:pointer; font-weight:600; padding:.65rem 0}
+</style>
