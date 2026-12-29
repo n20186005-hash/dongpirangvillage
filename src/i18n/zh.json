@@ -25,7 +25,7 @@
     "toggleTheme": "切换主题"
   },
   "nonprofitBanner": {
-    "text": "这是由热心旅行者整理的独立指南，旨在提供最客观的东陂浪壁画村游览信息，不收取任何费用，也不隶属于任何机构。",
+    "text": "这份免费的独立指南提供东陂浪壁画村的实用游览信息。部分行程页面会明确标注可选付费游的预订链接。",
     "dataSource": "历史、军事遗迹及社区再生背景参考统营市厅与韩国旅游发展局的公开资料。"
   },
   "mission": {
@@ -533,7 +533,7 @@
     "legalLinksTitle": "隐私与条款",
     "privacy": "隐私政策",
     "terms": "服务条款",
-    "cookies": "Cookie 设置",
+    "cookies": "Cookie 和访问分析",
     "officialResourcesTitle": "官方与参考资源",
     "mapsLabel": "Google 地图 →",
     "mapsUrl": "https://maps.app.goo.gl/LsderVJqMpJYF4PM8",
@@ -550,7 +550,7 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "最后更新：2026 年 6 月",
+    "lastUpdated": "最后更新：2026 年 12 月 29 日",
     "sections": [
       {
         "heading": "1. 信息收集",
@@ -558,21 +558,25 @@
       },
       {
         "heading": "2. 信息使用",
-        "content": "我们收集的信息仅用于提供、维护和改进我们的服务，并与您沟通。我们不会出于营销目的将您的个人信息出售或分享给第三方。"
+        "content": "我们使用网站分析了解游客如何使用指南，并据此改进内容。"
       },
       {
         "heading": "3. Cookie 与追踪",
-        "content": "我们使用 Cookie 及类似的追踪技术来记录网站上的活动并保存某些信息。您可以指示浏览器拒绝所有 Cookie，或在发送 Cookie 时发出提醒。"
+        "content": "正式域上的页面打开时会加载 Google Analytics，它可能使用 Cookie 衡量访问和互动情况。正式站也可能加载 Cloudflare Web Analytics 的数据采集脚本，衡量页面流量与性能。你可以通过浏览器设置限制 Cookie 和追踪。"
       },
       {
         "heading": "4. 数据安全",
         "content": "您的数据安全对我们很重要。我们采用商业上可接受的措施来保护您的个人数据，尽管任何通过互联网传输的方式都无法做到 100% 安全。"
+      },
+      {
+        "heading": "5. 联盟链接",
+        "content": "点击带标识的 Klook 链接后，Klook 可能使用链接中的推荐参数及其自身的追踪技术（包括 Cookie）识别预订来源。你在预订时提供的信息由 Klook 根据其隐私政策处理。"
       }
     ]
   },
   "terms": {
     "title": "服务条款",
-    "lastUpdated": "最后更新：2026 年 6 月",
+    "lastUpdated": "最后更新：2026 年 12 月 29 日",
     "sections": [
       {
         "heading": "1. 条款接受",
@@ -589,27 +593,28 @@
       {
         "heading": "4. 责任限制",
         "content": "对于因使用或无法使用本网站或其中包含的信息而导致的任何直接、间接、附带或后果性损害，我们不承担任何责任。"
+      },
+      {
+        "heading": "5. 可选付费行程",
+        "content": "本指南可免费使用。Klook 链接指向可选付费行程，余位、付款、改期和退款由 Klook 与行程运营方按预订时显示的条款处理。通过这些链接预订时，本站可能获得佣金。"
       }
     ]
   },
   "cookieSettings": {
-    "title": "Cookie 设置",
-    "description": "管理您的 Cookie 偏好。",
-    "essential": {
-      "title": "严格必要的 Cookie",
-      "description": "网站基本功能所需。",
-      "badge": "始终活跃"
+    "title": "Cookie 和访问分析",
+    "description": "本页说明指南如何使用网站数据，以及你可以在浏览器中管理哪些内容。",
+    "preferences": {
+      "title": "本站偏好",
+      "description": "本站不会保存你对 Cookie 或分析工具的选择。浏览器可能会保存你选择的显示主题。"
     },
     "analytics": {
-      "title": "分析 Cookie",
-      "description": "帮助我们了解访客如何与网站交互。"
+      "title": "正式站的访问分析",
+      "description": "Google Analytics 会在 dongpirangvillage.com 和 www.dongpirangvillage.com 自动加载，并可能使用 Cookie 衡量访问和互动。Cloudflare Web Analytics 也可能在正式站运行。"
     },
-    "marketing": {
-      "title": "营销 Cookie",
-      "description": "用于跨网站追踪访客。"
-    },
-    "save": "保存偏好",
-    "saved": "偏好已保存！"
+    "browser": {
+      "title": "浏览器设置",
+      "description": "你可以通过浏览器设置或内容拦截功能管理 Cookie 或阻止分析脚本。可用的控制选项因浏览器而异。"
+    }
   },
   "faq": {
     "title": "常见问题",
@@ -894,7 +899,7 @@
   },
   "sources": {
     "title": "资料来源与参考",
-    "intro": "本指南从下列政府旅游门户与地区主管机关的公开信息中整理东陂浪壁画村相关资料。本站为独立项目，不与任何机构结盟；4.0 / 7,775 等访客评分数据引自公开的 Google 地图信息。"
+    "intro": "本指南从下列政府旅游门户与地区主管机关的公开信息中整理东陂浪壁画村相关资料。本站是独立项目，与此处列出的公共机构无隶属关系；4.0 / 7,775 等访客评分数据引自公开的 Google 地图信息。"
   },
   "weather": {
     "title": "实时天气与最佳出行时间",

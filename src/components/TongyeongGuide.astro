@@ -26,6 +26,32 @@ const mireukdoRouteTitles = {
 };
 const mireukdoRoute = ['traditional-craft-hall', 'tongyeong-concert-hall', 'yonghwasa-temple', 'fisheries-science-museum']
   .flatMap((slug) => nearbyPlaces.filter((place) => place.slug === slug));
+const busanTour = {
+  zh: {
+    title: '从釜山出发的统营一日游',
+    description: '这个可选付费行程约 12 小时，包含釜山往返巴士、统营缆车和螺钿工艺体验。行程在东陂浪壁画村留约 1 小时自由参观，午餐自费。壁画村免费开放，也可以自行前往。',
+    label: '在 Klook 查看日期和价格',
+    disclosure: '这是联盟链接。如果你通过此链接预订，本站可能获得佣金。',
+  },
+  en: {
+    title: 'Tongyeong day trip from Busan',
+    description: 'This optional paid tour takes about 12 hours and includes a round-trip bus from Busan, the Tongyeong Cable Car and a mother-of-pearl craft workshop. It allows about an hour to explore Dongpirang on your own. Lunch costs extra. The mural village is free to visit independently.',
+    label: 'Check dates and prices on Klook',
+    disclosure: 'This is an affiliate link. We may earn a commission if you book through it.',
+  },
+  ja: {
+    title: '釜山発の統営日帰りツアー',
+    description: '所要約12時間の有料ツアーです。釜山からの往復バス、統営ケーブルカー、螺鈿（らでん）細工体験が含まれます。東陂浪壁画村では約1時間の自由散策があり、昼食は別料金です。壁画村は個人でも無料で見学できます。',
+    label: 'Klookで日程と料金を確認',
+    disclosure: 'このリンクはアフィリエイトリンクです。リンク経由で予約すると、当サイトが紹介料を受け取る場合があります。',
+  },
+  ko: {
+    title: '부산 출발 통영 당일 투어',
+    description: '약 12시간 동안 진행되는 유료 투어로 부산 왕복 버스, 통영 케이블카, 나전 공예 체험이 포함됩니다. 동피랑 벽화마을에서는 약 1시간 동안 자유롭게 둘러볼 수 있고, 점심은 별도입니다. 벽화마을은 개별 방문 시에도 무료입니다.',
+    label: '클룩에서 날짜와 요금 확인',
+    disclosure: '이 링크는 제휴 링크입니다. 링크를 통해 예약하면 이 사이트가 수수료를 받을 수 있습니다.',
+  },
+}[locale];
 const homeHref = `/${lang}/`;
 ---
 
@@ -36,6 +62,18 @@ const homeHref = `/${lang}/`;
     <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: var(--text-secondary);">{content.subtitle}</p>
 
     <p class="text-base leading-relaxed mb-10" style="color: var(--text-secondary);">{content.intro}</p>
+
+    <section class="rounded-2xl border p-5 mb-10" style="background: var(--card-bg); border-color: var(--border-color);" aria-labelledby="busan-tour-title">
+      <h2 id="busan-tour-title" class="font-display text-xl sm:text-2xl font-semibold mb-2" style="color: var(--text-primary);">{busanTour.title}</h2>
+      <p class="text-base leading-relaxed mb-4" style="color: var(--text-secondary);">{busanTour.description}</p>
+      <a
+        class="affiliate-button"
+        href="https://affiliate.klook.com/redirect?aid=151057&amp;aff_adid=1720254&amp;k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F236788-busan-tongyeong-cable-car-najeon-craft-full-day-tour%2F"
+        rel="sponsored"
+        aria-describedby="busan-tour-disclosure"
+      >{busanTour.label}</a>
+      <p id="busan-tour-disclosure" class="text-sm leading-relaxed mt-2" style="color: var(--text-secondary);">{busanTour.disclosure}</p>
+    </section>
 
     <h2 class="font-display text-2xl sm:text-3xl font-semibold mb-6" style="color: var(--text-primary);">{content.listTitle}</h2>
     <ol class="space-y-5">
@@ -106,3 +144,40 @@ const homeHref = `/${lang}/`;
     </div>
   </div>
 </section>
+
+<style>
+  .affiliate-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 64px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: #28533c;
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .affiliate-button:hover {
+    background: #1e3f2d;
+  }
+
+  .affiliate-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 7px #162f22;
+  }
+
+  @media (min-width: 640px) {
+    .affiliate-button {
+      width: auto;
+      min-width: 280px;
+      max-width: 100%;
+    }
+  }
+</style>

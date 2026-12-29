@@ -25,7 +25,7 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is an independent guide compiled by travel enthusiasts to provide the most objective information about visiting Dongpirang Mural Village. It is free, and we are affiliated with no organization.",
+    "text": "This free, independent guide shares practical information about visiting Dongpirang Mural Village. Some trip-planning pages include clearly marked links to optional paid tours.",
     "dataSource": "Historical, fortification and community renewal information draws on public materials from Tongyeong City Hall and the Korea Tourism Organization."
   },
   "mission": {
@@ -526,7 +526,7 @@
     "legalLinksTitle": "Privacy & Terms",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
-    "cookies": "Cookie Settings",
+    "cookies": "Cookies & Analytics",
     "officialResourcesTitle": "Official & Reference Resources",
     "mapsLabel": "Google Maps →",
     "mapsUrl": "https://maps.app.goo.gl/LsderVJqMpJYF4PM8",
@@ -543,7 +543,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: June 2026",
+    "lastUpdated": "Last updated: December 29, 2026",
     "sections": [
       {
         "heading": "1. Information Collection",
@@ -551,21 +551,25 @@
       },
       {
         "heading": "2. Use of Information",
-        "content": "Information we collect is used only to provide, maintain and improve our services and to communicate with you. We will not sell or share your personal information with third parties for marketing purposes."
+        "content": "We use site analytics to understand how visitors use the guide and improve it."
       },
       {
         "heading": "3. Cookies & Tracking",
-        "content": "We use cookies and similar tracking technologies to record activity on the site and store certain information. You can instruct your browser to refuse all cookies or to alert you when a cookie is sent."
+        "content": "Google Analytics loads when pages open on the live domains and may use cookies to measure visits and interactions. Cloudflare may also load its Web Analytics beacon on the live site to measure page traffic and performance. You can use your browser settings to limit cookies and tracking."
       },
       {
         "heading": "4. Data Security",
         "content": "Your data security matters to us. We take commercially reasonable measures to protect your personal data, though no internet transmission is 100% secure."
+      },
+      {
+        "heading": "5. Affiliate links",
+        "content": "When you follow a marked Klook link, Klook may use the link’s referral parameters and its own tracking, including cookies, to attribute bookings. Klook handles the data you provide during booking under its privacy policy."
       }
     ]
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: June 2026",
+    "lastUpdated": "Last updated: December 29, 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -582,27 +586,28 @@
       {
         "heading": "4. Limitation of Liability",
         "content": "We are not liable for any direct, indirect, incidental or consequential damages arising from the use or inability to use this website or the information it contains."
+      },
+      {
+        "heading": "5. Optional paid tours",
+        "content": "This guide is free to use. Klook links lead to optional paid tours. Klook and the tour operator handle availability, payment, changes and refunds under the terms shown when you book. We may earn a commission from bookings made through these links."
       }
     ]
   },
   "cookieSettings": {
-    "title": "Cookie Settings",
-    "description": "Manage your cookie preferences.",
-    "essential": {
-      "title": "Strictly Necessary Cookies",
-      "description": "Required for basic site functionality.",
-      "badge": "Always active"
+    "title": "Cookies & Analytics",
+    "description": "This page explains how the guide uses site data and what you can manage in your browser.",
+    "preferences": {
+      "title": "Site preferences",
+      "description": "This site does not save a cookie or analytics choice. It may remember your display theme in your browser."
     },
     "analytics": {
-      "title": "Analytics Cookies",
-      "description": "Help us understand how visitors interact with the site."
+      "title": "Analytics on the live site",
+      "description": "Google Analytics loads automatically on dongpirangvillage.com and www.dongpirangvillage.com and may use cookies to measure visits and interactions. Cloudflare Web Analytics may also run on the live site."
     },
-    "marketing": {
-      "title": "Marketing Cookies",
-      "description": "Used to track visitors across websites."
-    },
-    "save": "Save preferences",
-    "saved": "Preferences saved!"
+    "browser": {
+      "title": "Browser controls",
+      "description": "Use your browser’s settings or content-blocking features to manage cookies or block analytics scripts. The controls available depend on your browser."
+    }
   },
   "faq": {
     "title": "Frequently Asked Questions",
@@ -887,7 +892,7 @@
   },
   "sources": {
     "title": "Sources & References",
-    "intro": "This guide compiles official, public information about Dongpirang Mural Village from the government tourism portals and regional authorities listed below. We are an independent project affiliated with no organization; visitor figures such as the 4.0 / 7,775 rating are referenced from public Google Maps listings."
+    "intro": "This guide compiles official, public information about Dongpirang Mural Village from the government tourism portals and regional authorities listed below. We are an independent project with no affiliation to the public bodies listed here; visitor figures such as the 4.0 / 7,775 rating are referenced from public Google Maps listings."
   },
   "weather": {
     "title": "Live Weather & Best Time to Go",
